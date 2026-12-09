@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="72" viewBox="0 0 1000 72" role="img" aria-label="04 STACK">
+<title>04 STACK</title>
+<style>
+@font-face{font-family:'Orb9';src:url(data:font/woff2;base64,d09GMgABAAAAAAKkAA8AAAAABZAAAAJKAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgP1NUQVQqAEQRCAqBIIEqATYCJAMQCwoABCAFhBAHIAwHG4oEERWcPyh+HthtyDnIjuoovNssOQjdESo5wftrYPP+boGQLTAIA6yaaqIjy76gLtkA6BMU0F77r9dhWvI6CdNh8gjPRb6KFDy6qQWUSMeUyEXn0QJZm9IJXGIvnk1PqE2QRYTpNhHPEPaExpDRIVEMVxUoq76GYvjI8dOVlkNRAAJltdRaotgqrl+yfaPa7DDI0+5svxKko2k2xm0ssVDXmA9CUEDHD/VSY92zb0UF2TffCEjD0wc0loRQWqC6QH1p16rV2wOSgCiZ7QcJGarLBKrLdUZppSU01ln3ogjEZv4sPhbvBIAQRaESyEFplEA3DAXkgEyiRqlS5fNyR3/5JbI9v/5arsKxr1+l3V++lC0/Kyrs2RPZ4lhV3pdWiCgfq8qlcspaGeXidesh7RnZqtYMG9LaW5m81Na1KrBEv8Lsuwah/OlDBpYbBE88unfkxbkj+xZfXfxo4nhPzwOBZOjly51fVKn/j9JZ9h+8yip0gX8HVX2kJOn/9AElJRC83hyqpPZMiwArj++q2wv6pD+UjKEI5JrJQEBfGVtlIi+DnxII9f2EpGJUhUzXaNzMSSihbkwVS6of6zNB+Thsf1dJZYN0/kTV3EguOgj9YAMfgXBvYtk1VMKjIYVJB4e+E9S0oIuuq9qd53HZiT52Eyq8TmCOEe+RmEd3s4YNo+jL4YUtNgOmcKWyg1tU4A60AV2aOyp/zKMk0xu8T5NN6PpPUfe3NvPtsremI+F/XtNKPUXxLvenP9DJWEOquC6MP4/iwP38BAAAAA==) format('woff2');}
+@font-face{font-family:'Orb7';src:url(data:font/woff2;base64,d09GMgABAAAAAANgABAAAAAABxAAAAMFAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhobVhwqBmA/U1RBVCoAVBEICoMggk4BNgIkAxwLEAAEIAWECgcgDAcblAVRVC4OAX4exsbKxpeR2F2SRjV2myp7ZZz8ZlZd6hQP/z9Xdd+vpChVAwBpO4yqhRkmxQ6IVwOxArJ7/IBGm/1f07SskPOqgEZMOaDfA3JuwqiN6WDMpxzMEpLjqVM12USPEYhFPGJzU2jZa9K5hF6woK3latO6qVzuFbSAFSt8v7q2jYvSrD9mH6G7Py7QAYSQCYEQaJtkSnDF3skNJPZ9WhokZFBVArGXDA3iCIRM0hSaQkeGMEBAqAlRPRVoK7XJbEmXLWTpaPB7OeliWgWg93iZ2ABTvYAIg/R/yG8Nv8a52YvvUnvhBQLSiuB/GCcohKbAIAGMEjzCC1YAkoDI0vcgoYZBQgKDhC0BOpqSzDibth27+QoHu/6selL9XP1UfV19IsjjQ1SVvqAB+qCO07gKyABJLNdT718M6TuvVeQnfvu36F76+xdZOzraa7tx4m67c/E2xcV/fo1apruvPhfflo6/U9UVeZGKtYVt27XXtFNwTRSO3ym6l+4FQLJ1Nkal2oJSv/7xn/9qdyPvRF+dbN7KcsPj8pvy1YZy5ZnnPz996tC/54fzD/Md+e9+Kx9vKL/dj1p+pqff+P7H+03o13PG3P/OeOdV18vu0j5LyxtV8c5kP8eT2aenzjU/GuGFfHv+uR313CbY3wZ4Z9gvXsc8veWZ/87oBQLJsjdvfPX/xr4LXjVXe+YOf4S6UwFP1wd8ZhCotdN/Ql0CwddirtiwLEIQ2IiXBrXTljZnYXWLWzJ7/wY1BQQa5hHnyKaW/UIia+E1NQj9/IGkGXVQM6UEyIxoDc/pB7xOGZygE5ftjPW85Zgxn0HEE1jQlAmTFqAbAoLOGb6ILAZGgy6qK0vINwvaZLMIGIMJtQksljHTkpERHqNOYPsy9I1RjdzvIgryiWcjDGeEXbW5ow+5nF+OrhATMTjID7SH0VjQmU8qsgS17h/dMvRXb2EUP6YMTTwBuOzM+Yjetdy8wZzZZ1kcvkMMJnHV6YsS03v0JuIQEaveME3566ozH2dXAAAA) format('woff2');}
+.run{animation:run 3.5s linear infinite}@keyframes run{from{transform:translateX(0)}to{transform:translateX(636px)}}
+</style>
+<defs>
+<filter id="glowS" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="224" x2="1000" y1="0" y2="0"><stop offset="0" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00f0ff" stop-opacity=".1"/></linearGradient>
+</defs>
+<text x="6.0" y="50.0" font-family="Orb9" font-size="40" fill="none" xml:space="preserve" stroke="#ff2bd6" stroke-width="1.4" filter="url(#glowS)">04</text>
+<text x="86.6" y="47.0" font-family="Orb7" font-size="26" fill="#f5f3ff" letter-spacing="2" xml:space="preserve" filter="url(#glowS)">STACK</text>
+<line x1="224" y1="38" x2="994" y2="38" stroke="url(#ln)" stroke-width="2"/>
+<g class="run"><rect x="224" y="36" width="60" height="4" rx="2" fill="#00f0ff" filter="url(#glowS)" opacity=".9"/></g>
+<rect x="880" y="34" width="8" height="8" fill="#00f0ff" transform="rotate(45 884 38)" opacity=".7"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="72" viewBox="0 0 1000 72" role="img" aria-label="01 QUEM SOU">
+<title>01 QUEM SOU</title>
+<style>
+@font-face{font-family:'Orb9';src:url(data:font/woff2;base64,d09GMgABAAAAAAKgAA8AAAAABXQAAAJJAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGyAcKgZgP1NUQVQqADwRCAqBDIEYATYCJAMQCwoABCAFhBAHIAwHG3AECC6Pd5gnw9UM9rB04bRYvAiNUMl5+G8c330z87ECm9Go5ORqlqq4IcunC0maq7WdYIlMYnY+GZ4seTLLti92zP0+0hs10UNGn7LyBAU0JYI++8FG1Ff+cxYe3dR/oBfpmBL56DxaIGtTOoFL7MRrgwWcURaYBarZzpw9ZxxTc5IeySJ4qUBLvdXxufOXR1ZRoAIEWhrKJDRaddcWSllNPgclHcxHNZBOp9WYJTclNurFeiSCTjr+POynv27+UtuQv/iCgDQ3PUR/QgjNAp1x9CYObPWJQxIQjfkoSMjoTAp0VjAc06gISX/dCv11qvqyPhKAEJV2oIBmFIzCTMJAAWRBl6am5lannz+PfOjFi1Ztzjx7Jh18+rRl61XR5tChyJtja2usbRV5ast1rcqd4Y3msIdjllmmto3hD/OkL9eNV2cGpvXFE6a3moHx2dvmO687/BAIJLN/+LVNTP3WnPM7uJ3bTMB4O8OC9Dc9RKMEgomd2biQBgRyS3zVGQ8YxAkRszGBYhAJAqZa2E2K0gLfsSD09oekbXSEbGL07xcVGvSMpUqj3rGrFLSOk/i7GrWMq+ZQnr60gMdHQE9HVx848iGwod0EiKakwJamhNAdAWM54lO0DDD5CHnKDLW1eQLEl7tpuVMSbcSHYujKk0OKq00Vly0N4J315mAPZZD2gh7AgpIiYO0qgYaA0WHM0OpVnYhd3UUFtie381pPS2cWY2QdJ1ubG6HfzOHnUMsEBXjqh9kFP4FPm0RqdRNlb0XtZjkH) format('woff2');}
+@font-face{font-family:'Orb7';src:url(data:font/woff2;base64,d09GMgABAAAAAANkABAAAAAAB8QAAAMKAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbWhwqBmA/U1RBVCoAZBEICoQ4gzwBNgIkAyALEgAEIAWECgcgDAcbHAYgHge5KfOOKGL36huIeHh+f///Y669z32gqsAEuILM9lfyKeU7qq6/H3MTsfhuSVSaiL2J/Q2VOiiBFPCWuM4RyZGfzalTNdkgAX3KRSAW8YjNTdn8F0q6tVehF6yHngu2udfzghZbsIKWanNt4s9oMQO806z9+/sC9QFJEkIo1AiBurpzoI2fOH0+0ablu7YQKSFngdi4escWHARCKakt1BbqKxGaogohSfkvRf5boK6edOS85hgAynSXPqqQTqTFKKbd7hNLOKLDlEH7SeSTveisWvyThRT/+AcBaXyqovMji2sLNP8l2qPtXbtuV0ASECXtFSQUaI4u0BzDbBSNSdDRWVpWXlFZNefga/Pv+TW/yi/zi/w8PxPkKUPkrBGoDRqjqIM3+A5QAkJICiGoX1/RuEbReGirekwxpaEG6mukXoWPa+uVPOZkTVnv8PM3UTx++0u9Bk8/fS3t++rHuisanLx6wit16x8uyaSXG0UdX8PBOmERfIqjJanQozayUTcQBFM0Mh0sVPgMzdESN6sfqF493PTe/SP37zU9bHD1fDmw8FyoHm7ceHyTcY183fPXJT3f91zya2/J3MtDjyt7Ko1aM72TLec1qB1+vPeZLgYd6hNxn1R4vLK68jKa97qE1fOyw/wrY0HFhEMdGmk16vAE2KOBQDK2+n21ztJGw/+rXdB/4PuigR2F30c1fW4ASrEqVYUaCQSfqnuvEhoEKtusHb+ap39DBw0HFyGe4uQqA9zuZ4QDRaC2oegg2KE6dqCLkkvhfwoIjf2BpHawQKF3iECpbUTICtsga5gjCZWifjz7DKr7jUPsXDqyMDN3AjjY2PmAijkE8o6MLJw4QmyBgvZLaAwr4k4VN0ccOQZ0dPgTO8cCrKxmFMXcqeIsxogNq5NJ3mkNDc2cQsSUFZl0Uc8EnNN8c1CCjqEjZ9AEyCC2ToCcoQ0UALTLR2tZwvgEYm3CwcK2ATAoJ9+h04IlMkO2J3moanAzwoXa5LsSdnX4InI6U8u39DV+G/nw0/I0AA==) format('woff2');}
+.run{animation:run 3.5s linear infinite}@keyframes run{from{transform:translateX(0)}to{transform:translateX(588px)}}
+</style>
+<defs>
+<filter id="glowS" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="272" x2="1000" y1="0" y2="0"><stop offset="0" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00f0ff" stop-opacity=".1"/></linearGradient>
+</defs>
+<text x="6.0" y="50.0" font-family="Orb9" font-size="40" fill="none" xml:space="preserve" stroke="#ff2bd6" stroke-width="1.4" filter="url(#glowS)">01</text>
+<text x="73.0" y="47.0" font-family="Orb7" font-size="26" fill="#f5f3ff" letter-spacing="2" xml:space="preserve" filter="url(#glowS)">QUEM SOU</text>
+<line x1="272" y1="38" x2="994" y2="38" stroke="url(#ln)" stroke-width="2"/>
+<g class="run"><rect x="272" y="36" width="60" height="4" rx="2" fill="#00f0ff" filter="url(#glowS)" opacity=".9"/></g>
+<rect x="880" y="34" width="8" height="8" fill="#00f0ff" transform="rotate(45 884 38)" opacity=".7"/>
+</svg>
