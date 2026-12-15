@@ -19,6 +19,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:24px;color-scheme:dark}
+html,body{overflow-x:clip}
 body{margin:0;background:var(--ink);color:var(--texto);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 ::selection{background:rgb(0 240 255/.28);color:#fff}
 :focus-visible{outline:2px solid var(--ciano);outline-offset:3px;border-radius:8px}
@@ -77,7 +78,6 @@ section{padding-top:88px}
 .titulo{display:flex;align-items:center;gap:24px;margin:0 0 28px}
 .titulo h2{margin:0;font-size:clamp(28px,4vw,36px);font-weight:650;letter-spacing:-.02em;white-space:nowrap}
 .titulo hr{flex:1;border:0;border-top:1px solid var(--linha-forte);margin:0}
-.titulo code{font:400 14px var(--mono);color:var(--apagado)}
 
 /* terminal */
 .term{font:400 16px/1.5 var(--mono)}
@@ -160,7 +160,13 @@ section{padding-top:88px}
   .grade{gap:4px}
   .grade .d{padding:4px 5px;font-size:12px}
   .grade .d i b{width:6px;height:6px;border-radius:2px}
-  .titulo code{display:none}
+  .topo{padding-top:28px}
+  .topo .papel{margin:10px 0 20px}
+  .busca{height:56px}
+  .lista{padding:6px}
+  .lista a{padding:6px 10px}
+  .contatos{gap:8px;margin-top:12px}
+  .botao{min-height:56px;padding:8px 16px}
   .servicos .item{padding:20px 16px;gap:14px}
   .servicos .tecla{display:none}
   .lista a .tecla{display:none}
@@ -201,7 +207,7 @@ section{padding-top:88px}
 </header>
 
 <section id="quem-sou">
-  <div class="titulo"><h2>Quem sou</h2><hr><code>~/quem-sou</code></div>
+  <div class="titulo"><h2>Quem sou</h2><hr></div>
   <div class="janela">
     <div class="barra"><i></i><i></i><i></i><span>kaique@ukezaraa: ~</span></div>
     <div class="term" id="term">
@@ -218,12 +224,12 @@ section{padding-top:88px}
 </section>
 
 <section id="servicos">
-  <div class="titulo"><h2>O que eu faço</h2><hr><code>~/servicos</code></div>
+  <div class="titulo"><h2>O que eu faço</h2><hr></div>
   <div class="janela servicos" id="servicos-lista"></div>
 </section>
 
 <section id="hub">
-  <div class="titulo"><h2>Projeto em destaque</h2><hr><code>~/projetos/ukezaraa-hub</code></div>
+  <div class="titulo"><h2>Projeto em destaque</h2><hr></div>
   <div class="janela">
     <div class="barra"><i></i><i></i><i></i><span>hub / agenda</span></div>
     <div class="hub">
@@ -253,18 +259,18 @@ section{padding-top:88px}
 </section>
 
 <section id="stack">
-  <div class="titulo"><h2>Stack</h2><hr><code>~/stack</code></div>
+  <div class="titulo"><h2>Stack</h2><hr></div>
   <ul class="techs" id="techs"></ul>
   <ul class="capac" id="capac"></ul>
 </section>
 
 <section id="atividade">
-  <div class="titulo"><h2>Atividade</h2><hr><code>~/atividade</code></div>
+  <div class="titulo"><h2>Atividade</h2><hr></div>
   <img class="cobrinha" src="https://raw.githubusercontent.com/UkeZeraa/UkeZeraa/output/cobrinha-neon.svg" alt="Cobrinha neon comendo as contribuições" loading="lazy">
 </section>
 
 <section id="contato">
-  <div class="titulo"><h2>Bora conversar</h2><hr><code>~/contato</code></div>
+  <div class="titulo"><h2>Bora conversar</h2><hr></div>
   <div class="fim-card">
     <h2>Tem uma ideia? <em>Bora tirar do papel.</em></h2>
     <p>UKEZARAA // KAIQUE PIRES // ASCEND DIGITAL</p>

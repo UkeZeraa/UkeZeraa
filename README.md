@@ -2,10 +2,10 @@
 
 <img src="./assets/banner.svg" width="100%" alt="UkeZaraa · Kaique Pires · Dev" />
 
-<a href="https://wa.me/5511969567522"><img src="./assets/botao-whatsapp.svg" width="49%" alt="WhatsApp (11) 96956-7522" /></a>
-<a href="mailto:kaique_09@live.com"><img src="./assets/botao-email.svg" width="49%" alt="E-mail kaique_09@live.com" /></a>
-<a href="https://www.linkedin.com/in/kaique-pires-galvao/"><img src="./assets/botao-linkedin.svg" width="49%" alt="LinkedIn Kaique Pires" /></a>
-<a href="https://www.instagram.com/ascenddigitaloficial/"><img src="./assets/botao-instagram.svg" width="49%" alt="Instagram @ascenddigitaloficial" /></a>
+<a href="https://wa.me/5511969567522"><img src="./assets/botao-whatsapp.svg" width="400" alt="WhatsApp (11) 96956-7522" /></a>
+<a href="mailto:kaique_09@live.com"><img src="./assets/botao-email.svg" width="400" alt="E-mail kaique_09@live.com" /></a>
+<a href="https://www.linkedin.com/in/kaique-pires-galvao/"><img src="./assets/botao-linkedin.svg" width="400" alt="LinkedIn Kaique Pires" /></a>
+<a href="https://www.instagram.com/ascenddigitaloficial/"><img src="./assets/botao-instagram.svg" width="400" alt="Instagram @ascenddigitaloficial" /></a>
 
 </div>
 
@@ -35,8 +35,8 @@ Também toco o **UkeZaraa**, um canal de histórias animadas, e construí do zer
 
 <div align="center">
 
-<a href="https://github.com/UkeZeraa/tiktok"><img src="./assets/cta-codigo.svg" width="49%" alt="Ver o código" /></a>
-<a href="https://tiktok-ten-kappa.vercel.app"><img src="./assets/cta-site.svg" width="49%" alt="Abrir o site" /></a>
+<a href="https://github.com/UkeZeraa/tiktok"><img src="./assets/cta-codigo.svg" width="400" alt="Ver o código" /></a>
+<a href="https://tiktok-ten-kappa.vercel.app"><img src="./assets/cta-site.svg" width="400" alt="Abrir o site" /></a>
 
 </div>
 
@@ -64,9 +64,9 @@ Também toco o **UkeZaraa**, um canal de histórias animadas, e construí do zer
 
 <img src="./assets/rodape.svg" width="100%" alt="Tem uma ideia? Bora tirar do papel." />
 
-<a href="https://wa.me/5511969567522?text=Oi%20Kaique!%20Vi%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><img src="./assets/cta-whatsapp.svg" width="32%" alt="Chamar no WhatsApp" /></a>
-<a href="mailto:kaique_09@live.com"><img src="./assets/cta-email.svg" width="32%" alt="Mandar e-mail" /></a>
-<a href="https://www.linkedin.com/in/kaique-pires-galvao/"><img src="./assets/cta-linkedin.svg" width="32%" alt="Conectar no LinkedIn" /></a>
+<a href="https://wa.me/5511969567522?text=Oi%20Kaique!%20Vi%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><img src="./assets/cta-whatsapp.svg" width="270" alt="Chamar no WhatsApp" /></a>
+<a href="mailto:kaique_09@live.com"><img src="./assets/cta-email.svg" width="270" alt="Mandar e-mail" /></a>
+<a href="https://www.linkedin.com/in/kaique-pires-galvao/"><img src="./assets/cta-linkedin.svg" width="270" alt="Conectar no LinkedIn" /></a>
 
 <sub>Feito à mão pelo Dev UkeZaraa · SP, Brasil</sub>
 

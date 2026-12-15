@@ -210,9 +210,9 @@ def tile(x, y, tam, nome, cor):
 # ---------------------------------------------------------------- banner
 def banner():
     W, H = 1200, 640
-    c = f'<rect width="{W}" height="{H}" fill="{INK}"/>'
+    c = f'<rect width="{W}" height="{H}" rx="24" fill="{INK}"/>'
     c += (f'<radialGradient id="aura" cx="50%" cy="62%" r="50%"><stop offset="0" stop-color="{VIOLETA}" stop-opacity=".22"/>'
-          f'<stop offset="1" stop-color="{VIOLETA}" stop-opacity="0"/></radialGradient><rect width="{W}" height="{H}" fill="url(#aura)"/>')
+          f'<stop offset="1" stop-color="{VIOLETA}" stop-opacity="0"/></radialGradient><rect width="{W}" height="{H}" rx="24" fill="url(#aura)"/>')
     c += t(W / 2, 112, "UkeZaraa", 88, TEXTO, 700, anc="middle", track=-.035)
     c += t(W / 2, 156, "KAIQUE PIRES  //  DEV", 20, SUAVE, 500, anc="middle", track=.18)
 
@@ -246,6 +246,19 @@ def banner():
     fy = y + h - 52
     c += f'<line x1="{x}" y1="{fy}" x2="{x + w}" y2="{fy}" stroke="{LINHA}"/>'
     c += t(x + 28, fy + 33, "SÃO PAULO  //  BRASIL", 16, APAGADO, 500, track=.14)
+    # atalhos de teclado (direita para a esquerda)
+    hx = x + w - 28
+    for rot, eh_tecla in [("abrir", False), ("Enter", True), ("navegar", False), ("↓", True), ("↑", True)]:
+        if eh_tecla:
+            kw = max(26, largura(rot, 14, 500) + 16)
+            hx -= kw
+            k, _ = tecla(hx, fy + 13, rot, 14, minw=26, h=26)
+            c += k
+            hx -= 6
+        else:
+            hx -= largura(rot, 15, 500)
+            c += t(hx, fy + 31, rot, 15, APAGADO, 500)
+            hx -= 10
     css = (".caret{animation:pisca 1.1s steps(1) infinite}@keyframes pisca{50%{opacity:0}}"
            f".sel{{animation:sel 10s cubic-bezier(.16,1,.3,1) infinite}}"
            f"@keyframes sel{{0%,22%{{transform:translateY(0)}}25%,47%{{transform:translateY({rh}px)}}"
@@ -255,23 +268,23 @@ def banner():
 
 # ---------------------------------------------------------------- títulos de seção
 SECOES = [
-    ("secao-01.svg", "Quem sou", "~/quem-sou"),
-    ("secao-02.svg", "O que eu faço", "~/servicos"),
-    ("secao-03.svg", "Projeto em destaque", "~/projetos/ukezaraa-hub"),
-    ("secao-04.svg", "Stack", "~/stack"),
-    ("secao-05.svg", "Atividade", "~/atividade"),
-    ("secao-06.svg", "Bora conversar", "~/contato"),
+    ("secao-01.svg", "Quem sou"),
+    ("secao-02.svg", "O que eu faço"),
+    ("secao-03.svg", "Projeto em destaque"),
+    ("secao-04.svg", "Stack"),
+    ("secao-05.svg", "Atividade"),
+    ("secao-06.svg", "Bora conversar"),
 ]
 
 
 def secoes():
-    for nome, titulo, caminho in SECOES:
-        W, H = 1200, 112
-        c = t(4, 74, titulo, 40, TEXTO, 650, track=-.02)
-        tw = largura(titulo, 40, 650, track=-.02)
-        cw = largura(caminho, 17, 400, mono=True)
-        c += f'<line x1="{tw + 32:.1f}" y1="60" x2="{W - cw - 32:.1f}" y2="60" stroke="{LINHA_FORTE}"/>'
-        c += t(W - 4, 66, caminho, 17, APAGADO, 400, mono=True, anc="end")
+    for nome, titulo in SECOES:
+        W, H = 1200, 104
+        # fundo próprio: o título continua legível no tema claro do GitHub
+        c = f'<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="18" fill="{INK}" stroke="{LINHA}"/>'
+        c += t(36, 66, titulo, 38, TEXTO, 650, track=-.02)
+        tw = largura(titulo, 38, 650, track=-.02)
+        c += f'<line x1="{36 + tw + 28:.1f}" y1="53" x2="{W - 36}" y2="53" stroke="{LINHA_FORTE}"/>'
         svg(nome, W, H, titulo, c)
 
 
@@ -313,16 +326,13 @@ def terminal():
 def servicos():
     W = 1200
     rh = [170, 170, 170, 196]
-    H = 8 + 76 + sum(rh) + 24 + 70
+    H = 8 + 24 + sum(rh) + 8 + 70
     c = janela(0, 8, W, H - 70, barra=False)
-    c += icone("lu-search", 28, 34, 24, APAGADO)
-    c += t(68, 54, "O que eu faço", 22, SUAVE, 500)
-    k, kw = tecla(W - 28 - 64, 30, "Ctrl K", 15, h=30)
-    c += k
-    c += f'<line x1="0" y1="84" x2="{W}" y2="84" stroke="{LINHA}"/>'
-    y = 100
+    c += (f'<rect x="12" y="20" width="{W - 24}" height="{rh[0] - 8}" rx="12" fill="{CIANO}" fill-opacity=".07" '
+          f'stroke="{CIANO}" stroke-opacity=".35"/>')
+    y = 24
     for i, (_, titulo, ic, cor, desc, tags) in enumerate(SERVICOS):
-        if i:
+        if i > 1:
             c += f'<line x1="28" y1="{y - 8}" x2="{W - 28}" y2="{y - 8}" stroke="{LINHA}"/>'
         c += tile(28, y + 14, 56, ic, cor)
         c += t(108, y + 42, titulo, 26, TEXTO, 650, track=-.01)
