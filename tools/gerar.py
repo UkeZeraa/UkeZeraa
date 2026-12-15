@@ -227,7 +227,7 @@ def banner():
     pw = largura("ONLINE", 15, 600, track=.12) + 44
     px = x + w - 28 - pw
     c += (f'<rect x="{px:.1f}" y="{y + 22}" width="{pw:.1f}" height="32" rx="16" fill="{VERDE}" fill-opacity=".1" stroke="{VERDE}" stroke-opacity=".4"/>'
-          f'<circle class="pulso" cx="{px + 17:.1f}" cy="{y + 38}" r="4.5" fill="{VERDE}"/>'
+          f'<circle cx="{px + 17:.1f}" cy="{y + 38}" r="4.5" fill="{VERDE}"/>'
           + t(px + 30, y + 43.5, "ONLINE", 15, VERDE, 600, track=.12))
     c += f'<line x1="{x}" y1="{y + 76}" x2="{x + w}" y2="{y + 76}" stroke="{LINHA}"/>'
     # lista
@@ -410,7 +410,7 @@ def hub():
             c += f'<rect x="{x + 11 + k_ * 15:.1f}" y="{y + 38}" width="11" height="11" rx="3" fill="{cor}"/>'
     by = cy + ch_ - 40
     c += f'<line x1="{cx}" y1="{by - 18}" x2="{cx + cw_}" y2="{by - 18}" stroke="{LINHA}"/>'
-    c += f'<circle class="pulso" cx="{cx + 30}" cy="{by + 6}" r="5" fill="{VERDE}"/>'
+    c += f'<circle cx="{cx + 30}" cy="{by + 6}" r="5" fill="{VERDE}"/>'
     c += t(cx + 46, by + 12, "publicação automática a cada 5 min", 16, SUAVE, 500)
     svg("ukezaraa-hub.svg", W, H, "UkeZaraa Hub: estúdio de publicação e agendamento para TikTok, Instagram e YouTube com servidor MCP", c)
 
