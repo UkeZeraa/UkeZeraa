@@ -446,6 +446,7 @@ def stack():
         col, lin = i % 3, i // 3
         x = col * (pw + gap)
         yy = y + lin * 76
+        c += f'<rect x="{x + .5:.1f}" y="{yy + .5}" width="{pw - 1:.1f}" height="63" rx="12" fill="{PAINEL}"/>'
         c += (f'<rect x="{x + .5:.1f}" y="{yy + .5}" width="{pw - 1:.1f}" height="63" rx="12" fill="{cor}" fill-opacity=".06" '
               f'stroke="{cor}" stroke-opacity=".3"/>')
         c += icone_marca(ic, x + 22, yy + 20, 24, cor)

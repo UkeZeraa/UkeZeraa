@@ -68,6 +68,8 @@ Também toco o **UkeZaraa**, um canal de histórias animadas, e construí do zer
 <a href="mailto:kaique_09@live.com"><img src="./assets/cta-email.svg" width="270" alt="Mandar e-mail" /></a>
 <a href="https://www.linkedin.com/in/kaique-pires-galvao/"><img src="./assets/cta-linkedin.svg" width="270" alt="Conectar no LinkedIn" /></a>
 
+<br />
+
 <sub>Feito à mão pelo Dev UkeZaraa · SP, Brasil</sub>
 
 </div>
