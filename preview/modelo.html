@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UkeZaraa · Kaique Pires · Dev</title>
+<meta name="description" content="Kaique Pires, o Dev UkeZaraa, da Ascend Digital: IA que atende no WhatsApp, sistemas que organizam e sites que vendem.">
+<style>
+@font-face{font-family:"Geist";font-weight:100 900;font-display:swap;src:url("../assets/fonts/geist-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Geist";font-weight:100 900;font-display:swap;src:url("../assets/fonts/geist-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url("../assets/fonts/jetbrains-mono-latin.woff2") format("woff2")}
+:root{
+  --ink:#0b0518;--painel:#120a24;--painel-2:#180e30;--linha:#2a1d4a;--linha-forte:#3b2a66;
+  --texto:#f1ecff;--suave:#b4a8d6;--apagado:#9284bd;
+  --ciano:#00f0ff;--magenta:#ff2bd6;--violeta:#8b5cf6;--verde:#39ff88;--vermelho:#ff4d6d;
+  --sans:"Geist",ui-sans-serif,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+  --raio:16px;--sombra:0 12px 28px rgb(0 0 0/.5),0 2px 4px rgb(0 0 0/.35);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px;color-scheme:dark}
+body{margin:0;background:var(--ink);color:var(--texto);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:rgb(0 240 255/.28);color:#fff}
+:focus-visible{outline:2px solid var(--ciano);outline-offset:3px;border-radius:8px}
+a{color:inherit}
+html{scrollbar-color:var(--linha-forte) var(--ink)}
+.pagina{max-width:1040px;margin:0 auto;padding:0 24px 64px}
+.ico{width:1em;height:1em;flex:none}
+.ico.traco{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ico.marca{fill:currentColor}
+
+/* janela */
+.janela{background:var(--painel);border:1px solid var(--linha);border-radius:var(--raio);box-shadow:var(--sombra),inset 0 0 0 1px rgb(255 255 255/.03);overflow:hidden}
+.barra{display:flex;align-items:center;gap:8px;height:48px;padding:0 18px;border-bottom:1px solid var(--linha);position:relative}
+.barra i{width:11px;height:11px;border-radius:50%;background:var(--linha-forte)}
+.barra span{position:absolute;inset:0;display:grid;place-items:center;font-size:14px;font-weight:500;color:var(--apagado);pointer-events:none}
+
+.tecla{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 8px;border-radius:7px;background:var(--painel-2);border:1px solid var(--linha-forte);box-shadow:inset 0 -3px 0 var(--linha);font:500 13px/1 var(--sans);color:var(--suave)}
+.chip{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;font:500 12.5px/1 var(--sans);letter-spacing:.06em;color:var(--c,var(--suave));background:color-mix(in srgb,var(--c,var(--suave)) 8%,transparent);border:1px solid color-mix(in srgb,var(--c,var(--suave)) 35%,transparent)}
+.tile{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);border:1px solid color-mix(in srgb,var(--c) 35%,transparent);font-size:22px;flex:none}
+
+/* topo */
+.topo{position:relative;padding:72px 0 40px;text-align:center}
+.topo::before{content:"";position:absolute;inset:0 -30vw;background:radial-gradient(50% 60% at 50% 70%,rgb(139 92 246/.22),transparent 70%);z-index:-1;pointer-events:none}
+.topo h1{margin:0;font-size:clamp(56px,11vw,96px);line-height:1;font-weight:700;letter-spacing:-.035em}
+.topo .papel{margin:14px 0 40px;font-size:15px;font-weight:500;letter-spacing:.18em;color:var(--suave)}
+.paleta{max-width:720px;margin:0 auto;text-align:left}
+.busca{display:flex;align-items:center;gap:14px;height:68px;padding:0 20px;border-bottom:1px solid var(--linha);color:var(--apagado);font-size:22px}
+.busca input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--texto);font:500 18px var(--mono);caret-color:var(--ciano)}
+.busca input::placeholder{color:var(--texto);opacity:1}
+.busca input:focus::placeholder{color:var(--apagado)}
+.status{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 13px;border-radius:999px;font:600 12.5px/1 var(--sans);letter-spacing:.12em;color:var(--verde);background:rgb(57 255 136/.1);border:1px solid rgb(57 255 136/.4)}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--verde)}
+.lista{list-style:none;margin:0;padding:10px}
+.lista a{display:flex;align-items:center;gap:16px;padding:9px 12px;border-radius:11px;text-decoration:none;border:1px solid transparent;transition:background .25s var(--ease),border-color .25s var(--ease)}
+.lista a .tile{width:38px;height:38px;font-size:19px;border-radius:10px}
+.lista a b{flex:1;font-weight:600;font-size:16px;letter-spacing:.04em}
+.lista a[aria-selected="true"]{background:rgb(0 240 255/.08);border-color:rgb(0 240 255/.38)}
+.lista .vazio{padding:18px 12px;color:var(--apagado)}
+.rodape-paleta{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 22px;border-top:1px solid var(--linha);font-size:12.5px;font-weight:500;letter-spacing:.14em;color:var(--apagado)}
+.rodape-paleta .dica{display:flex;align-items:center;gap:8px;letter-spacing:0;font-size:13px}
+
+.contatos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:720px;margin:20px auto 0}
+.botao{display:flex;align-items:center;gap:16px;min-height:64px;padding:12px 20px;border-radius:14px;text-decoration:none;background:var(--painel);border:1px solid color-mix(in srgb,var(--c) 40%,transparent);box-shadow:0 6px 12px rgb(0 0 0/.4);transition:transform .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease)}
+.botao:hover{transform:translateY(-2px);border-color:var(--c);background:color-mix(in srgb,var(--c) 6%,var(--painel))}
+.botao>.ico:first-child{font-size:24px;color:var(--c)}
+.botao span{flex:1;display:flex;flex-direction:column;line-height:1.25;text-align:left;min-width:0}
+.botao small{font-size:13.5px;color:var(--suave)}
+.botao strong{font-weight:650;font-size:17px;overflow-wrap:anywhere}
+.botao .seta{font-size:18px;color:var(--c)}
+.botao.cheio{background:var(--c);color:var(--ink);border-color:transparent}
+.botao.cheio>.ico,.botao.cheio .seta{color:var(--ink)}
+.botao.cheio:hover{background:color-mix(in srgb,var(--c) 88%,#fff)}
+
+/* seções */
+section{padding-top:88px}
+.titulo{display:flex;align-items:center;gap:24px;margin:0 0 28px}
+.titulo h2{margin:0;font-size:clamp(28px,4vw,36px);font-weight:650;letter-spacing:-.02em;white-space:nowrap}
+.titulo hr{flex:1;border:0;border-top:1px solid var(--linha-forte);margin:0}
+.titulo code{font:400 14px var(--mono);color:var(--apagado)}
+
+/* terminal */
+.term{font:400 16px/1.5 var(--mono)}
+.bloco{margin:0 12px;padding:16px 16px;border-top:1px solid var(--linha)}
+.bloco:first-child{border-top:0;margin-top:8px}
+.bloco .pr{color:#a78bfa;font-weight:500}
+.bloco .cmd{font-weight:600}
+.bloco .out{display:block;margin-top:6px}
+.bloco .out::before{content:"› ";color:var(--ciano);font-weight:600}
+.bloco.ativo{border:1px solid rgb(57 255 136/.3);background:rgb(57 255 136/.06);border-radius:10px}
+.bloco.ativo .out{color:var(--verde)}
+.bloco.fim{padding-bottom:20px}
+.cursor{display:inline-block;width:.6em;height:1.15em;vertical-align:-.2em;background:var(--ciano);border-radius:1px;animation:pisca 1.1s steps(1) infinite}
+@keyframes pisca{50%{opacity:0}}
+.sobre{max-width:68ch;margin:28px 0 0;color:var(--suave);font-size:18px}
+.sobre strong{color:var(--texto);font-weight:600}
+.sobre a{color:var(--ciano);text-underline-offset:3px}
+
+/* serviços */
+.servicos .item{display:flex;gap:20px;padding:24px 24px;border-top:1px solid var(--linha);scroll-margin-top:24px;transition:background .4s var(--ease)}
+.servicos .item:first-of-type{border-top:0}
+.servicos .item.marcado{background:color-mix(in srgb,var(--c) 7%,transparent)}
+.servicos h3{margin:0 0 4px;font-size:22px;font-weight:650;letter-spacing:-.01em}
+.servicos p{margin:0 0 14px;color:var(--suave);max-width:56ch}
+.servicos .tags{display:flex;flex-wrap:wrap;gap:8px}
+.servicos .item>div{flex:1}
+
+/* hub */
+.hub>*{min-width:0}
+.hub{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;padding:28px}
+.hub h3{display:flex;align-items:center;gap:16px;margin:0 0 14px;font-size:clamp(32px,5vw,42px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.hub h3 .tile{--c:var(--magenta);width:52px;height:52px;font-size:26px}
+.hub p{margin:0 0 20px;color:var(--suave);max-width:52ch}
+.feats{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:12px}
+.feats li{display:flex;gap:12px;align-items:flex-start}
+.feats .ok{display:grid;place-items:center;width:24px;height:24px;margin-top:1px;border-radius:50%;background:rgb(57 255 136/.12);color:var(--verde);font-size:15px;flex:none}
+.hub .tags{display:flex;flex-wrap:wrap;gap:8px}
+.cal{background:var(--painel-2);border:1px solid var(--linha);border-radius:14px;padding:20px 16px 0;display:flex;flex-direction:column}
+.cal header{display:flex;justify-content:space-between;align-items:center;padding:0 6px 14px}
+.cal header b{font-size:15px;letter-spacing:.14em;font-weight:650}
+.legenda{display:flex;gap:14px;font-size:12.5px;font-weight:600;color:var(--suave)}
+.legenda span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--c)}
+.grade{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.grade .dia-sem{text-align:center;font-size:12px;font-weight:600;color:var(--apagado);padding-bottom:4px}
+.grade .d{aspect-ratio:1/.85;border-radius:9px;background:var(--painel);border:1px solid var(--linha);padding:6px 8px;font-size:13px;font-weight:500;color:var(--suave);display:flex;flex-direction:column;justify-content:space-between;font-variant-numeric:tabular-nums}
+.grade .d.hoje{background:rgb(0 240 255/.1);border-color:rgb(0 240 255/.6);color:var(--texto);font-weight:650}
+.grade .d i{display:flex;gap:4px}
+.grade .d i b{width:9px;height:9px;border-radius:3px;background:var(--c)}
+.cal footer{margin:16px -16px 0;padding:14px 22px;border-top:1px solid var(--linha);font-size:14px;color:var(--suave);display:flex;align-items:center;gap:10px}
+.cal footer::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--verde)}
+.acoes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+
+/* stack */
+.techs{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px}
+.techs li{list-style:none;display:flex;flex-direction:column;align-items:center;gap:12px;padding:22px 8px 16px;border-radius:14px;background:var(--painel);border:1px solid var(--linha);font-size:15px;color:var(--suave);font-weight:500}
+.techs .ico{font-size:36px;color:var(--c,var(--texto))}
+.techs,.capac{margin:0;padding:0}
+.capac{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:12px}
+.capac li{list-style:none;display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:12px;font-weight:500;background:color-mix(in srgb,var(--c) 6%,transparent);border:1px solid color-mix(in srgb,var(--c) 30%,transparent)}
+.capac .ico{font-size:22px;color:var(--c)}
+
+/* atividade */
+.cobrinha{display:block;width:100%;height:auto}
+
+/* fim */
+.fim-card{position:relative;padding:64px 24px 40px;text-align:center;border-radius:20px;background:radial-gradient(60% 90% at 50% 100%,rgb(255 43 214/.16),transparent 70%),var(--painel);border:1px solid var(--linha)}
+.fim-card h2{margin:0;font-size:clamp(40px,7vw,64px);line-height:1.08;font-weight:700;letter-spacing:-.03em;text-wrap:balance}
+.fim-card h2 em{font-style:normal;color:var(--magenta);display:block}
+.fim-card p{margin:28px 0 0;font-size:13px;font-weight:500;letter-spacing:.16em;color:var(--apagado)}
+.ctas{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.assinatura{text-align:center;margin-top:28px;font-size:14px;color:var(--apagado)}
+
+@media (max-width:760px){
+  .pagina{padding:0 16px 48px}
+  .topo{padding-top:48px}
+  .contatos,.acoes,.ctas{grid-template-columns:1fr}
+  .hub{grid-template-columns:minmax(0,1fr);padding:20px}
+  .busca input{font-size:15px}
+  .busca{gap:10px;padding:0 14px}
+  .grade{gap:4px}
+  .grade .d{padding:4px 5px;font-size:12px}
+  .grade .d i b{width:6px;height:6px;border-radius:2px}
+  .titulo code{display:none}
+  .servicos .item{padding:20px 16px;gap:14px}
+  .servicos .tecla{display:none}
+  .lista a .tecla{display:none}
+  .rodape-paleta .dica{display:none}
+  .term{font-size:13.5px}
+  .bloco{overflow-wrap:anywhere}
+}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<!--SPRITE-->
+<main class="pagina">
+
+<header class="topo">
+  <h1>UkeZaraa</h1>
+  <p class="papel">KAIQUE PIRES // DEV</p>
+
+  <div class="paleta janela" role="search">
+    <div class="busca">
+      <svg class="ico traco" aria-hidden="true"><use href="#lu-search"/></svg>
+      <input id="busca" type="text" placeholder="SYS://UKEZARAA.DEV" aria-label="Buscar serviço" autocomplete="off" role="combobox" aria-controls="lista" aria-expanded="true">
+      <span class="status">ONLINE</span>
+    </div>
+    <ul class="lista" id="lista" role="listbox" aria-label="O que eu faço"></ul>
+    <div class="rodape-paleta">
+      <span>SÃO PAULO // BRASIL</span>
+      <span class="dica"><span class="tecla">↑</span><span class="tecla">↓</span> navegar <span class="tecla">Enter</span> abrir</span>
+    </div>
+  </div>
+
+  <nav class="contatos" aria-label="Contatos">
+    <a class="botao" style="--c:var(--verde)" href="https://wa.me/5511969567522"><svg class="ico marca" aria-hidden="true"><use href="#si-whatsapp"/></svg><span><small>WhatsApp</small><strong>(11) 96956-7522</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+    <a class="botao" style="--c:var(--violeta)" href="mailto:kaique_09@live.com"><svg class="ico traco" aria-hidden="true"><use href="#lu-mail"/></svg><span><small>E-mail</small><strong>kaique_09@live.com</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+    <a class="botao" style="--c:var(--ciano)" href="https://www.linkedin.com/in/kaique-pires-galvao/"><svg class="ico marca" aria-hidden="true"><use href="#linkedin"/></svg><span><small>LinkedIn</small><strong>Kaique Pires</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+    <a class="botao" style="--c:var(--magenta)" href="https://www.instagram.com/ascenddigitaloficial/"><svg class="ico marca" aria-hidden="true"><use href="#si-instagram"/></svg><span><small>Instagram</small><strong>@ascenddigitaloficial</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+  </nav>
+</header>
+
+<section id="quem-sou">
+  <div class="titulo"><h2>Quem sou</h2><hr><code>~/quem-sou</code></div>
+  <div class="janela">
+    <div class="barra"><i></i><i></i><i></i><span>kaique@ukezaraa: ~</span></div>
+    <div class="term" id="term">
+      <div class="bloco"><span class="pr">kaique@ukezaraa:~$</span> <span class="cmd">whoami</span><span class="out" data-saida>Kaique Pires, o Dev UkeZaraa · Ascend Digital</span></div>
+      <div class="bloco"><span class="pr">kaique@ukezaraa:~$</span> <span class="cmd">cat foco.txt</span><span class="out" data-saida>IA que atende, sistemas que organizam e sites que vendem.</span></div>
+      <div class="bloco"><span class="pr">kaique@ukezaraa:~$</span> <span class="cmd">ls ./projetos</span><span class="out" data-saida>ukezaraa-hub/   whatsapp-ia/   crm-pipeline/   site-essencial/</span></div>
+      <div class="bloco ativo"><span class="pr">kaique@ukezaraa:~$</span> <span class="cmd">echo $STATUS</span><span class="out" data-saida>Aberto a novos projetos, freelas e parcerias.</span></div>
+      <div class="bloco fim"><span class="pr">kaique@ukezaraa:~$</span> <span class="cursor" aria-hidden="true"></span></div>
+    </div>
+  </div>
+  <p class="sobre">Sou o <strong>Kaique Pires</strong>, o <strong>Dev UkeZaraa</strong>, da <strong><a href="https://www.instagram.com/ascenddigitaloficial/">Ascend Digital</a></strong>.
+  Crio soluções que trabalham sozinhas: <strong>IA que atende no WhatsApp</strong>, <strong>sistemas que organizam</strong> a operação e <strong>sites que vendem</strong>.
+  Também toco o <strong>UkeZaraa</strong>, um canal de histórias animadas, e construí do zero o estúdio que publica os episódios.</p>
+</section>
+
+<section id="servicos">
+  <div class="titulo"><h2>O que eu faço</h2><hr><code>~/servicos</code></div>
+  <div class="janela servicos" id="servicos-lista"></div>
+</section>
+
+<section id="hub">
+  <div class="titulo"><h2>Projeto em destaque</h2><hr><code>~/projetos/ukezaraa-hub</code></div>
+  <div class="janela">
+    <div class="barra"><i></i><i></i><i></i><span>hub / agenda</span></div>
+    <div class="hub">
+      <div>
+        <h3><span class="tile"><svg class="ico traco" aria-hidden="true"><use href="#lu-calendar-days"/></svg></span>UkeZaraa Hub</h3>
+        <p>Estúdio que publica e agenda vídeos no TikTok, Instagram e YouTube de uma vez, com servidor MCP para a IA agendar posts por conversa.</p>
+        <ul class="feats">
+          <li><span class="ok"><svg class="ico traco" aria-hidden="true"><use href="#lu-check"/></svg></span>Publica em TikTok, Reels e Shorts num clique só</li>
+          <li><span class="ok"><svg class="ico traco" aria-hidden="true"><use href="#lu-check"/></svg></span>Agenda com calendário arrasta e solta e postagem automática</li>
+          <li><span class="ok"><svg class="ico traco" aria-hidden="true"><use href="#lu-check"/></svg></span>Carrossel, Stories com modelos e agendamento em lote</li>
+          <li><span class="ok"><svg class="ico traco" aria-hidden="true"><use href="#lu-check"/></svg></span>Servidor MCP com OAuth: o Claude agenda posts conversando</li>
+          <li><span class="ok"><svg class="ico traco" aria-hidden="true"><use href="#lu-check"/></svg></span>Mídia no Cloudflare R2 e chaves criptografadas no banco</li>
+        </ul>
+        <div class="tags"><span class="chip">NEXT.JS 16</span><span class="chip">REACT 19</span><span class="chip">SUPABASE</span><span class="chip">CLOUDFLARE R2</span><span class="chip">VERCEL</span><span class="chip" style="--c:var(--ciano)">MCP</span></div>
+      </div>
+      <div class="cal" aria-label="Exemplo de agenda de dezembro">
+        <header><b>DEZEMBRO</b><span class="legenda"><span style="--c:var(--vermelho)">YT</span><span style="--c:var(--magenta)">IG</span><span style="--c:var(--ciano)">TT</span></span></header>
+        <div class="grade" id="grade"></div>
+        <footer>publicação automática a cada 5 min</footer>
+      </div>
+    </div>
+  </div>
+  <div class="acoes">
+    <a class="botao" style="--c:var(--ciano)" href="https://github.com/UkeZeraa/tiktok"><svg class="ico marca" aria-hidden="true"><use href="#si-github"/></svg><span><strong>Ver o código</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+    <a class="botao" style="--c:var(--magenta)" href="https://tiktok-ten-kappa.vercel.app"><svg class="ico marca" aria-hidden="true"><use href="#si-vercel"/></svg><span><strong>Abrir o site</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="titulo"><h2>Stack</h2><hr><code>~/stack</code></div>
+  <ul class="techs" id="techs"></ul>
+  <ul class="capac" id="capac"></ul>
+</section>
+
+<section id="atividade">
+  <div class="titulo"><h2>Atividade</h2><hr><code>~/atividade</code></div>
+  <img class="cobrinha" src="https://raw.githubusercontent.com/UkeZeraa/UkeZeraa/output/cobrinha-neon.svg" alt="Cobrinha neon comendo as contribuições" loading="lazy">
+</section>
+
+<section id="contato">
+  <div class="titulo"><h2>Bora conversar</h2><hr><code>~/contato</code></div>
+  <div class="fim-card">
+    <h2>Tem uma ideia? <em>Bora tirar do papel.</em></h2>
+    <p>UKEZARAA // KAIQUE PIRES // ASCEND DIGITAL</p>
+  </div>
+  <div class="ctas">
+    <a class="botao cheio" style="--c:var(--verde)" href="https://wa.me/5511969567522?text=Oi%20Kaique!%20Vi%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><svg class="ico marca" aria-hidden="true"><use href="#si-whatsapp"/></svg><span><strong>Chamar no WhatsApp</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+    <a class="botao" style="--c:var(--magenta)" href="mailto:kaique_09@live.com"><svg class="ico traco" aria-hidden="true"><use href="#lu-mail"/></svg><span><strong>Mandar e-mail</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+    <a class="botao" style="--c:var(--ciano)" href="https://www.linkedin.com/in/kaique-pires-galvao/"><svg class="ico marca" aria-hidden="true"><use href="#linkedin"/></svg><span><strong>Conectar no LinkedIn</strong></span><svg class="ico traco seta" aria-hidden="true"><use href="#lu-arrow-up-right"/></svg></a>
+  </div>
+  <p class="assinatura">Feito à mão pelo Dev UkeZaraa · SP, Brasil</p>
+</section>
+</main>
+
+<script>
+const SERVICOS = [
+  {rot:"IA & AUTOMAÇÕES", titulo:"IA & automações", ic:"lu-bot", c:"var(--ciano)", desc:"Atendimento no WhatsApp com IA humanizada, agentes e integrações que trabalham 24h por você.", tags:["WHATSAPP IA","AGENTES","MCP"]},
+  {rot:"SITES & LANDING PAGES", titulo:"Sites & landing pages", ic:"lu-globe", c:"var(--magenta)", desc:"Sites rápidos e bonitos, com animações que prendem o olhar e transformam visita em cliente.", tags:["NEXT.JS","ANIMAÇÕES","SEO"]},
+  {rot:"SISTEMAS & PAINÉIS", titulo:"Sistemas & painéis", ic:"lu-layout-dashboard", c:"var(--violeta)", desc:"CRMs, dashboards e painéis sob medida para organizar vendas, equipe e operação.", tags:["CRM PIPELINE","DASHBOARDS","SUPABASE"]},
+  {rot:"CONTEÚDO & CRIADORES", titulo:"Conteúdo & criadores", ic:"lu-clapperboard", c:"var(--verde)", desc:"Ferramentas para publicar e agendar no TikTok, Instagram e YouTube, e o canal UkeZaraa de histórias animadas.", tags:["TIKTOK","REELS","SHORTS"]},
+];
+const ico = (id, tipo="traco") => `<svg class="ico ${tipo}" aria-hidden="true"><use href="#${id}"/></svg>`;
+const sem = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+
+// seção de serviços
+document.getElementById("servicos-lista").innerHTML = SERVICOS.map((s,i)=>`
+  <article class="item" id="servico-${i+1}" style="--c:${s.c}">
+    <span class="tile">${ico(s.ic)}</span>
+    <div><h3>${s.titulo}</h3><p>${s.desc}</p><div class="tags">${s.tags.map(t=>`<span class="chip">${t}</span>`).join("")}</div></div>
+    <span class="tecla">${i+1}</span>
+  </article>`).join("");
+
+// paleta de comandos
+const lista = document.getElementById("lista"), busca = document.getElementById("busca");
+let visiveis = [], sel = 0;
+function desenha(){
+  const q = sem(busca.value.trim());
+  visiveis = SERVICOS.map((s,i)=>({...s,i})).filter(s => !q || sem(s.rot + " " + s.desc + " " + s.tags.join(" ")).includes(q));
+  sel = Math.min(sel, Math.max(visiveis.length-1,0));
+  lista.innerHTML = visiveis.length ? visiveis.map((s,k)=>`
+    <li><a href="#servico-${s.i+1}" role="option" id="op-${s.i}" aria-selected="${k===sel}" data-k="${k}" style="--c:${s.c}">
+      <span class="tile">${ico(s.ic)}</span><b>${s.rot}</b><span class="tecla">${s.i+1}</span></a></li>`).join("")
+    : `<li class="vazio">Nada com “${busca.value.replace(/[<>&"]/g,"")}”. Bora conversar no WhatsApp?</li>`;
+  busca.setAttribute("aria-activedescendant", visiveis[sel] ? "op-"+visiveis[sel].i : "");
+}
+function abre(s){
+  const alvo = document.getElementById("servico-"+(s.i+1));
+  alvo.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"center"});
+  document.querySelectorAll(".servicos .item").forEach(e=>e.classList.toggle("marcado", e===alvo));
+  setTimeout(()=>alvo.classList.remove("marcado"), 2400);
+}
+busca.addEventListener("input", ()=>{ sel=0; desenha(); });
+busca.addEventListener("keydown", e=>{
+  if(e.key==="ArrowDown"){ e.preventDefault(); sel=(sel+1)%Math.max(visiveis.length,1); desenha(); }
+  else if(e.key==="ArrowUp"){ e.preventDefault(); sel=(sel-1+visiveis.length)%Math.max(visiveis.length,1); desenha(); }
+  else if(e.key==="Enter" && visiveis[sel]){ e.preventDefault(); abre(visiveis[sel]); }
+});
+lista.addEventListener("mousemove", e=>{ const a=e.target.closest("a"); if(a && +a.dataset.k!==sel){ sel=+a.dataset.k; desenha(); }});
+lista.addEventListener("click", e=>{ const a=e.target.closest("a"); if(a){ e.preventDefault(); abre(visiveis[+a.dataset.k]); }});
+document.addEventListener("keydown", e=>{
+  if(e.target===busca || e.metaKey || e.ctrlKey || e.altKey) return;
+  if(/^[1-4]$/.test(e.key) && !/input|textarea/i.test(e.target.tagName)){ abre({i:+e.key-1}); }
+  if(e.key==="/"){ e.preventDefault(); busca.focus(); }
+});
+desenha();
+
+// calendário (exemplo ilustrativo de agenda)
+const POSTS = {1:"c",3:"mc",4:"v",6:"c",8:"m",10:"cv",11:"m",13:"c",15:"cmv",16:"m",17:"c",18:"v",20:"cm",22:"m",23:"c",25:"vc",27:"m",29:"c",30:"mv"};
+const COR = {c:"var(--ciano)", m:"var(--magenta)", v:"var(--vermelho)"};
+const hoje = new Date(), diaHoje = hoje.getMonth()===11 ? hoje.getDate() : 15;
+let g = "DSTQQSS".split("").map(d=>`<span class="dia-sem" aria-hidden="true">${d}</span>`).join("");
+g += "<span></span><span></span>";
+for(let d=1; d<=31; d++) g += `<span class="d${d===diaHoje?" hoje":""}">${d}<i>${(POSTS[d]||"").split("").map(k=>`<b style="--c:${COR[k]}"></b>`).join("")}</i></span>`;
+document.getElementById("grade").innerHTML = g;
+
+// stack
+const TECHS = [["si-nextdotjs","Next.js","var(--texto)"],["si-react","React","#61dafb"],["si-javascript","JavaScript","#f7df1e"],["si-nodedotjs","Node.js","#5fa04e"],["si-html5","HTML","#e34f26"],["si-css","CSS","#8f63d2"],["si-supabase","Supabase","#3ecf8e"],["si-postgresql","Postgres","#6b9bd1"],["si-vercel","Vercel","var(--texto)"],["si-cloudflare","Cloudflare","#f38020"],["si-git","Git","#f05032"],["si-github","GitHub","var(--texto)"],["lu-code-xml","VS Code","#3ba0f2"]];
+document.getElementById("techs").innerHTML = TECHS.map(([i,n,c])=>`<li style="--c:${c}">${ico(i, i.startsWith("si-")?"marca":"traco")}${n}</li>`).join("");
+const CAPAC = [["si-anthropic","IA generativa","var(--magenta)"],["si-openid","MCP + OAuth","var(--ciano)"],["si-whatsapp","WhatsApp com IA","var(--verde)"],["si-tiktok","TikTok API","var(--ciano)"],["si-instagram","Instagram Graph API","var(--magenta)"],["si-youtube","YouTube Data API","var(--vermelho)"]];
+document.getElementById("capac").innerHTML = CAPAC.map(([i,n,c])=>`<li style="--c:${c}">${ico(i,"marca")}${n}</li>`).join("");
+
+</script>
+</body>
+</html>

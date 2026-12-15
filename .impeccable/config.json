@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-12-15T16:55:48.674Z",
+        "reason": "Escolha da direção O de sempre no nível Raycast/Warp: fonte de UI de ferramenta dev, decidida com o usuário"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "preview/index.html"
+        ],
+        "createdAt": "2026-12-15T16:55:48.680Z",
+        "reason": "Borda inferior da tecla (keycap) é a lateral física da tecla, não faixa decorativa"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "preview/modelo.html"
+        ],
+        "createdAt": "2026-12-15T16:55:52.239Z",
+        "reason": "Borda inferior da tecla (keycap), não faixa decorativa"
+      }
+    ]
+  }
+}
