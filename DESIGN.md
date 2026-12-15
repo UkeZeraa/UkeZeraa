@@ -1,254 +1,277 @@
 ---
 name: UkeZaraa
-description: Kaique Pires's GitHub profile as a well-made developer tool, one command-launcher window per idea.
+description: Perfil e portfólio do Dev UkeZaraa, um deck de comando synthwave.
 colors:
   ink: "#0b0518"
+  sky-horizon: "#2a0b46"
   panel: "#120a24"
   panel-raised: "#180e30"
   hairline: "#2a1d4a"
   hairline-strong: "#3b2a66"
   text: "#f1ecff"
-  text-soft: "#b4a8d6"
-  text-muted: "#9284bd"
-  signal-cyan: "#00f0ff"
-  signal-magenta: "#ff2bd6"
-  signal-violet: "#8b5cf6"
+  text-soft: "#c2b6e3"
+  text-muted: "#9a8cc4"
+  neon-cyan: "#00f0ff"
+  neon-magenta: "#ff2bd6"
+  neon-violet: "#8b5cf6"
   violet-text: "#a78bfa"
-  signal-green: "#39ff88"
+  neon-green: "#39ff88"
   signal-red: "#ff4d6d"
+  sun-yellow: "#ffd36b"
 typography:
   display:
-    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(56px, 11vw, 96px)"
-    fontWeight: 700
+    fontFamily: "Orbitron, ui-sans-serif, sans-serif"
+    fontSize: "84px"
+    fontWeight: 900
     lineHeight: 1
-    letterSpacing: "-0.035em"
+    letterSpacing: "0.02em"
   headline:
-    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(40px, 7vw, 64px)"
-    fontWeight: 700
-    lineHeight: 1.08
-    letterSpacing: "-0.03em"
-  title:
-    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "clamp(28px, 4vw, 36px)"
-    fontWeight: 650
+    fontFamily: "Orbitron, ui-sans-serif, sans-serif"
+    fontSize: "32px"
+    fontWeight: 900
     lineHeight: 1.1
-    letterSpacing: "-0.02em"
-  subtitle:
-    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "22px"
-    fontWeight: 650
-    lineHeight: 1.3
-    letterSpacing: "-0.01em"
-  body:
-    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    letterSpacing: "0.04em"
+  title:
+    fontFamily: "Orbitron, ui-sans-serif, sans-serif"
+    fontSize: "24px"
+    fontWeight: 800
+    lineHeight: 1.25
+    letterSpacing: "0.04em"
+  row-label:
+    fontFamily: "Orbitron, ui-sans-serif, sans-serif"
     fontSize: "17px"
-    fontWeight: 400
-    lineHeight: 1.6
-  label:
-    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
-    fontSize: "12.5px"
-    fontWeight: 500
+    fontWeight: 700
     lineHeight: 1
-    letterSpacing: "0.12em"
+    letterSpacing: "0.06em"
+  body:
+    fontFamily: "Rajdhani, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "22px"
+    fontWeight: 500
+    lineHeight: 1.36
+  body-strong:
+    fontFamily: "Rajdhani, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "21px"
+    fontWeight: 700
+    lineHeight: 1.3
   mono:
-    fontFamily: "JetBrains Mono, ui-monospace, monospace"
-    fontSize: "16px"
+    fontFamily: "Share Tech Mono, ui-monospace, monospace"
+    fontSize: "22px"
     fontWeight: 400
     lineHeight: 1.5
+  label:
+    fontFamily: "Share Tech Mono, ui-monospace, monospace"
+    fontSize: "15px"
+    fontWeight: 400
+    lineHeight: 1
+    letterSpacing: "0.08em"
 rounded:
   keycap: "7px"
   cell: "9px"
   row: "11px"
-  tile: "12px"
   card: "14px"
   window: "16px"
-  feature: "20px"
+  section: "18px"
+  scene: "24px"
   pill: "999px"
 spacing:
-  xs: "8px"
-  sm: "12px"
-  md: "16px"
-  lg: "24px"
-  xl: "28px"
-  section: "88px"
+  gap-tight: "8px"
+  gap: "12px"
+  inset: "24px"
+  inset-wide: "28px"
+  section: "80px"
 components:
   window:
     backgroundColor: "{colors.panel}"
     rounded: "{rounded.window}"
+  launcher-row-selected:
+    backgroundColor: "{colors.neon-cyan}"
+    textColor: "{colors.text}"
+    typography: "{typography.row-label}"
+    rounded: "{rounded.row}"
+    height: "56px"
   keycap:
     backgroundColor: "{colors.panel-raised}"
     textColor: "{colors.text-soft}"
+    typography: "{typography.label}"
     rounded: "{rounded.keycap}"
-    height: "28px"
-    padding: "0 8px"
-  chip:
-    textColor: "{colors.text-soft}"
-    typography: "{typography.label}"
-    rounded: "{rounded.pill}"
-    height: "28px"
-    padding: "0 12px"
-  status-pill:
-    textColor: "{colors.signal-green}"
-    typography: "{typography.label}"
-    rounded: "{rounded.pill}"
     height: "30px"
+  chip:
+    backgroundColor: "{colors.panel}"
+    typography: "{typography.label}"
+    rounded: "{rounded.pill}"
     padding: "0 13px"
-  icon-tile:
-    rounded: "{rounded.tile}"
-    size: "44px"
-  list-row-selected:
-    textColor: "{colors.text}"
-    rounded: "{rounded.row}"
-    padding: "9px 12px"
-  button-contact:
+    height: "30px"
+  status-pill:
+    textColor: "{colors.neon-green}"
+    typography: "{typography.label}"
+    rounded: "{rounded.pill}"
+    height: "32px"
+  contact-button:
     backgroundColor: "{colors.panel}"
     textColor: "{colors.text}"
+    typography: "{typography.body-strong}"
     rounded: "{rounded.card}"
     padding: "12px 20px"
-  button-primary:
-    backgroundColor: "{colors.signal-green}"
+  cta-primary:
+    backgroundColor: "{colors.neon-green}"
     textColor: "{colors.ink}"
+    typography: "{typography.body-strong}"
     rounded: "{rounded.card}"
     padding: "12px 20px"
+  section-title:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.text}"
+    typography: "{typography.headline}"
+    rounded: "{rounded.section}"
+    padding: "18px 26px"
 ---
 
 # Design System: UkeZaraa
 
 ## Overview
-**Creative North Star: "The Command Launcher"**
 
-The profile reads as a well-made developer tool, not a neon poster. Every idea gets its own launcher window: a terminal block says who Kaique is, a command list carries the services, a working app window shows the UkeZaraa Hub, and a short row of contact buttons closes each section one click from WhatsApp or the code. The craft bar is Raycast and Warp: raised panels on deep ink, 1px hairlines, traffic-light chrome, keycaps with a physical bottom edge, list rows with leading icon tiles and right-aligned shortcut hints.
+**Creative North Star: "The Synthwave Command Deck"**
 
-Neon is kept, but only as signal. The binding palette (magenta, cyan, violet, green on ink) appears as focus and selection, a primary accent, a live status, and category color on tiles and chips. It never glows, never fills a background, and never decorates for its own sake. This world replaces the earlier undocumented neon-cyberpunk banner-and-badges look and explicitly refuses it.
+The profile is a working command deck parked inside a retrowave night. Launcher, terminal, service list and an app window with a live calendar carry the content, and they float over the world of the original profile: a night sky grading to violet at the horizon, a striped yellow-to-magenta sun, magenta wireframe mountains and a perspective grid floor that never stops scrolling. The structure is a tool; the atmosphere is an 80s album cover. Neither is allowed to win alone.
 
-The system ships on two surfaces from one token set: the GitHub README (Markdown plus generated SVGs from `tools/gerar.py`, fonts subset and embedded) and a standalone HTML preview (`preview/modelo.html`, built to `preview/index.html`). All copy is Brazilian Portuguese, direct and informal.
+Glow, chrome display type and looping motion are deliberate, user-pinned devices of this world ("Cenário synthwave, Fonte anos 80, Brilho neon, Animações", at the dose "Synthwave total"). They are not decoration to be audited away. What keeps them from turning into a generic glowing banner is that neon still carries meaning: cyan is selection and focus, magenta is the primary voice and the horizon, green is live status and the WhatsApp action, violet is secondary. The world refuses two things: the generic banner-and-badges GitHub profile, and a sober tool page with the personality removed.
+
+The system ships on two surfaces from one token set: the GitHub README (Markdown plus SVGs generated by `tools/gerar.py`, fonts subset and embedded, each SVG drawn at 1200px for desktop and 640px "-estreito" for phones, swapped with `<picture>` at 600px) and the standalone preview (`preview/modelo.html`, built to `preview/index.html` by `tools/gerar_preview.py`). Copy is Brazilian Portuguese, direct and informal.
 
 **Key Characteristics:**
-- Deep ink ground with raised window panels and 1px violet-tinted hairlines.
-- One launcher window per idea; the window is the unit of composition.
-- Neon reserved for signal: cyan selection, magenta primary, green status, violet secondary.
-- Geist for all UI and display; JetBrains Mono only for terminal and code.
-- Keycaps, chips and icon tiles as the recurring small-part vocabulary.
-- Soft, deep ambient shadows; no glow.
+- Retrowave scene (sky, stars, striped sun, wireframe mountains, scrolling grid floor, glowing horizon) opens and closes the page.
+- Deep-ink panels framed by a magenta-violet-cyan gradient border with a soft neon halo and traffic-light chrome.
+- Orbitron in chrome gradient for the name and the closing line; Rajdhani for reading; Share Tech Mono for terminal, keycaps and tags.
+- Neon as meaning: cyan selects, magenta speaks, green is live, violet supports.
+- Everything moves on a loop, except the terminal, which types once and then holds still; reduced motion stops all of it.
 
 ## Colors
-A near-black violet ink with two raised panel tones, a three-step violet-grey text ramp, and four saturated signals used sparingly.
+
+Night ink with four meaningful neons and a sunset that only lives in the scene.
 
 ### Primary
-- **Signal Magenta** (#ff2bd6): The primary accent. The second line of the closing headline ("Bora tirar do papel."), the Hub's icon tile, the Instagram/e-mail/site contact borders, and the closing aura (16% radial).
+- **Hot Magenta** (#ff2bd6): The primary voice. Prompt in the terminal, the horizon line, mountain wireframes, grid floor, the "BORA TIRAR DO PAPEL." line, the dragged post in the calendar, Instagram and e-mail accents, and the bottom stop of the chrome gradient.
+- **Selection Cyan** (#00f0ff): Selection and focus. The cycling launcher highlight, the blinking caret, HUD corner brackets, the "today" cell, diamond bullets, the running pip on section rails, and `:focus-visible` outlines in the preview.
 
 ### Secondary
-- **Signal Cyan** (#00f0ff): Focus and selection. The selected launcher row (8% fill, 38% border), text caret, `:focus-visible` outline, `::selection` (28%), today's calendar cell, the terminal output marker `›`, and the MCP chip.
-- **Signal Violet** (#8b5cf6): Secondary accent. The banner aura (22% radial) and the e-mail contact button and Sistemas tile.
-- **Violet Text** (#a78bfa): The legible violet for text on panels (at least 4.5:1); used for the terminal prompt. Signal Violet is never set as small text.
+- **Ultraviolet** (#8b5cf6): The middle stop of every gradient border and the third wave in the footer; used as a fill, never for small text.
+- **Violet Text** (#a78bfa): The only violet allowed for text (at least 4.5:1 on panel).
 
 ### Tertiary
-- **Signal Green** (#39ff88): Live status. The ONLINE pill, the active terminal block (`echo $STATUS`), Hub feature checkmarks, the publishing-status dot, and the one filled primary button (Chamar no WhatsApp).
-- **Signal Red** (#ff4d6d): Data color only, for YouTube in the Hub calendar legend and post dots and the YouTube capability card.
+- **Live Green** (#39ff88): Status and the main action. ONLINE pill, the active terminal block ("Aberto a novos projetos..."), "publicação automática" dot, the third traffic light, and the filled "Chamar no WhatsApp" button.
+- **Signal Red** (#ff4d6d): YouTube in the calendar legend and post dots.
+- **Sun Yellow** (#ffd36b): Top stop of the sun gradient (yellow, #ff8a5c, magenta). Scene only.
 
 ### Neutral
-- **Ink** (#0b0518): Page ground and section-title band background; text on filled buttons.
-- **Panel** (#120a24): Every window, stack tile, contact button and the closing card.
-- **Panel Raised** (#180e30): Keycap faces and the calendar inset inside the Hub window.
-- **Hairline** (#2a1d4a): 1px window borders, row dividers, keycap bottom edge.
-- **Hairline Strong** (#3b2a66): Keycap borders, traffic-light dots, the rule after section titles, scrollbar thumb.
-- **Text** (#f1ecff): Headings, commands, list labels, primary content.
-- **Text Soft** (#b4a8d6): Descriptions, body paragraphs, keycap labels, chip default color.
-- **Text Muted** (#9284bd): Window titles, footers, sign-off lines, weekday labels, keyboard-hint words.
+- **Night Ink** (#0b0518): Page background, section title bars, calendar body, text on filled buttons.
+- **Horizon Violet** (#2a0b46): Bottom of the sky gradient (#05010c, #160534, #2a0b46) and the mist over the grid floor.
+- **Panel** (#120a24) and **Panel Raised** (#180e30): Window surfaces and keycaps.
+- **Hairline** (#2a1d4a) and **Hairline Strong** (#3b2a66): Dividers, title-bar rule, cell borders, keycap edges.
+- **Text** (#f1ecff), **Text Soft** (#c2b6e3), **Text Muted** (#9a8cc4): Headings and commands; descriptions and labels; window titles, weekday letters, footer hints.
 
 ### Named Rules
-**The Signal-Only Rule.** Neon colors mark state or category, never surface. Tinted fills stay at 6 to 12% and tinted borders at 30 to 40%; the single solid neon fill on the page is the primary WhatsApp button.
+**The Neon Means Something Rule.** Each neon keeps its job across every surface: cyan selects, magenta speaks, green is live or the main action, violet supports. A new element picks its color by its role, never for variety.
 
-**The Tint Recipe Rule.** Any colored small part (tile, chip, capability card, status pill, selected row) is built the same way: the signal color at low alpha for the fill, the same color at roughly 35% for the 1px border, and the full color for icon or text.
+**The Sunset Stays In The Sky Rule.** Sun yellow and the #ff8a5c orange exist only in the sun gradient of the scene; panels and components never use them.
 
 ## Typography
-**Display / UI Font:** Geist (variable, 100 to 900), fallback `ui-sans-serif, system-ui, sans-serif`. A precise tool-grade grotesk that carries both the wordmark and the smallest label.
-**Mono Font:** JetBrains Mono, fallback `ui-monospace, monospace`. Used only inside the terminal window and the launcher search field.
+
+**Display Font:** Orbitron (variable, 400 to 900), with ui-sans-serif fallback. Wide, geometric, unmistakably 80s; always uppercase in headings, except the wordmark "UkeZaraa".
+**Body Font:** Rajdhani 500 and 700, with ui-sans-serif and system-ui fallback. Condensed and technical, it reads cleanly at 21 to 25px in the SVGs.
+**Label/Mono Font:** Share Tech Mono 400, with ui-monospace fallback. Terminal lines, keycaps, chips, window titles, legends and footers.
+
+In the SVGs every font is subset to the glyphs actually used and embedded as WOFF2 (`_css_fontes`), so text stays live and the profile stays light.
 
 ### Hierarchy
-- **Display** (700, clamp 56 to 96px, line-height 1, -0.035em): The UkeZaraa wordmark above the launcher, once per page.
-- **Headline** (700, clamp 40 to 64px, line-height 1.08, -0.03em): The closing "Tem uma ideia? / Bora tirar do papel." card; the Hub name uses the same weight and tracking at up to 42px.
-- **Title** (650, clamp 28 to 36px, -0.02em): Section titles, followed by a hairline rule to the right edge.
-- **Subtitle** (650, 22px, -0.01em): Service names in the command list and other in-window headings.
-- **Body** (400, 17px, line-height 1.6, max 52 to 68ch): Paragraphs and descriptions, usually in Text Soft with bold runs in Text.
-- **Label** (500 to 600, 12.5 to 15px, uppercase, 0.06 to 0.18em tracking): Chips, the status pill, the role line under the wordmark, window footers and sign-off lines. Separators are written as ` // `.
-- **Mono** (400 to 600, 16px, line-height 1.5): Terminal prompts, commands and output.
+- **Display** (Orbitron 900, 84px desktop / 72px phone, tracking 0.02em): The "UkeZaraa" wordmark only, filled with the chrome gradient, with glow and a 5s glitch.
+- **Closing display** (Orbitron 900, 50px desktop / 34px phone, tracking 0.03em): "TEM UMA IDEIA?" in chrome and "BORA TIRAR DO PAPEL." in magenta. "UKEZARAA HUB" uses the same chrome at 40px / 36px.
+- **Headline** (Orbitron 900, 32px desktop / 30px phone, tracking 0.04em, uppercase): Section titles, shrunk to fit the rail when needed.
+- **Title** (Orbitron 800, 24px desktop / 22px phone, tracking 0.04em): Service names; "DEZEMBRO" at 18px with 0.12em.
+- **Row label** (Orbitron 700, 17px desktop / 21px phone, tracking 0.06em): Launcher commands.
+- **Body** (Rajdhani 500, 21 to 23px desktop / 24 to 25px phone, line-height 1.25 to 1.36): Descriptions and Hub features. Phone sizes go up, not down, because the 640px SVG is scaled to the phone width.
+- **Body strong** (Rajdhani 700, 21px tiles and capabilities; 31px contact values; 32px CTA labels).
+- **Mono** (Share Tech Mono 400, 22px desktop / 23px phone, line-height 1.5): Terminal.
+- **Label** (Share Tech Mono 400, 13 to 16px, tracking 0.08em chips, 0.16em status and footer, 0.22 to 0.3em signature lines): Keycaps, chips, legends, footers.
 
 ### Named Rules
-**The Mono-Is-Code Rule.** JetBrains Mono appears only where a machine would print it: terminal lines and the search field. Headings, labels and buttons are always Geist.
+**The Chrome Is For Names Rule.** The chrome gradient (#ffffff, #f5d9ff at 55%, hard step to #ff9ae9 at 56%, #ff2bd6) fills only the wordmark, the featured project name and the closing question. Everything else is flat color.
 
 ## Layout
-A single centered column, `max-width: 1040px` with 24px side padding (16px under 760px). The first viewport is a centered stack: wordmark, role line, the launcher window at `max-width: 720px`, then a 2-column contact grid of the same width. Sections are separated by 88px of top padding and open with a title row. Inside windows the rhythm is 12px between siblings, 24 to 28px of panel padding, 8 to 12px between chips and keycaps. The Hub window splits into a 1.15fr / 1fr grid (copy left, calendar right) and collapses to one column under 760px; the stack is an auto-fill grid of 128px-minimum tiles plus a 280px-minimum capability grid. Under 760px, shortcut keycaps and keyboard hints are hidden because there is no keyboard to point at. In the README the same structure is carried by full-width 1200px-wide SVGs and 400px (or 270px) button images.
+
+The README is a single centered column of full-width images. Each wide SVG is 1200px wide; each phone variant is 640px wide with larger type and stacked layouts (`<source media="(max-width: 600px)">`). Contact and CTA buttons are 600x132 SVGs placed at width 400, two per row on desktop.
+
+Order: banner (scene plus launcher) and contact buttons, then six titled sections: Quem sou (terminal), O que eu faço (services), Projeto em destaque (Hub plus code/site CTAs), Stack, Atividade (contributions snake), Bora conversar (closing scene and CTAs). Every section ends one click from contact or code.
+
+Inside the SVGs: window title bar 54px with a hairline below; content insets 24 to 28px (44px in the Hub); stack tiles 7 columns with 12px gaps (4 columns, 10px on phone); capability pills 3 columns (1 on phone). The preview mirrors this in a 1040px column with 24px side padding, 80px between sections, and one breakpoint at 760px where grids go to one column and keycaps hide.
 
 ## Elevation & Depth
-Depth comes from raised panels on ink plus one soft ambient shadow; there is no glow and no hard offset shadow.
+
+Depth comes from light, not from stacking. Windows sit on a soft ambient drop shadow, and their frame glows: the gradient border is drawn twice, once blurred as a halo (stdDeviation 10, 55% opacity) and once crisp at 1.6px. Neon elements (icons, pips, horizon, active text) carry a small glow (`brilhoP`, blur 2.6); the wordmark and horizon carry the large one (`brilho`, blur 7, merged twice). There are no hard offset shadows.
 
 **Shadow Vocabulary**
-- `window` (`0 12px 28px rgb(0 0 0 / .5), 0 2px 4px rgb(0 0 0 / .35)`, plus `inset 0 0 0 1px rgb(255 255 255 / .03)`): Every launcher, terminal, services and Hub window. The SVGs reproduce it with two `feDropShadow` layers and a 4% white inner stroke.
-- `button` (`0 6px 12px rgb(0 0 0 / .4)`): Contact and CTA buttons.
-- `keycap` (`inset 0 -3px 0 #2a1d4a`): The physical bottom edge of a key; part of the keycap, not a decorative side stripe.
-
-Two radial auras add atmosphere behind exactly two moments: violet at 22% under the first-viewport launcher, magenta at 16% rising from the bottom of the closing card.
+- Window ambient (`feDropShadow dx=0 dy=12 stdDeviation=14`, black at 0.5; preview `0 12px 28px rgb(0 0 0/.5)`): every window.
+- Frame halo (blurred copy of the gradient stroke; preview `0 0 22px rgb(255 43 214/.18), 0 0 34px rgb(0 240 255/.1)`): every window frame.
+- Small glow (`brilhoP`; preview `drop-shadow(0 0 5px currentColor)`): icons, status dots, cursor, selected rows, diamond bullets.
+- Large glow (`brilho`; preview `drop-shadow(0 0 14px rgb(255 43 214/.7))`): wordmark, horizon, closing magenta line.
+- Primary button halo (blurred fill at 0.6; preview `0 0 28px` of its color at 70%): the filled CTA only.
 
 ### Named Rules
-**The Lift-Not-Glow Rule.** Separation from the ground is shown by panel tone and a dark ambient shadow. Neon never casts light.
+**The Glow Follows Meaning Rule.** Glow goes on things that are neon by role (a selection, a status, a brand mark, the horizon, the name). Body text and descriptions never glow.
 
 ## Shapes
-Every surface is a softly rounded rectangle whose radius scales with its size: keycaps 7px, calendar cells 9px, list rows 11px, icon tiles 12px (about 26% of tile size in SVG), cards and buttons 14px, windows 16px, the closing card 20px, chips and the status pill fully round. Borders are always 1px. Windows clip their contents. Traffic-light chrome is three 11px Hairline Strong dots, not red/amber/green.
+
+Soft rounded rectangles throughout, scaled to size: keycaps 7px, calendar cells 9px, list rows 11 to 12px, cards and buttons 14px (22px on the SVG button canvas), windows 16px, section bars 18px, scene frames 20 to 24px. Chips and the ONLINE status are full pills. Icon tiles round at 26% of their size. The only sharp forms are the rotated 12px diamonds (bullets and rail ends) and the cyan HUD corner brackets (30px arms, 2.5px stroke). Borders are 1px hairlines or the 1.5 to 1.6px gradient frame.
 
 ## Components
 
 ### Window
-The unit of composition. Panel fill, 1px Hairline border, 16px radius, window shadow. With a title bar: 48px tall, three traffic-light dots at left, the title centered in Text Muted 14px/500, a Hairline divider below. The launcher omits the title bar (a launcher has none) and uses a search field as its header instead.
+The deck's container. Panel fill, 16px radius, gradient frame with halo, ambient shadow. Optional title bar: three 13px traffic lights (#ff5f6d, #ffc23d, Live Green), centered mono title in Text Muted ("kaique@ukezaraa: ~", "hub / agenda"), hairline under it.
 
-### Launcher (signature)
-Search header 68px tall with a search icon, a mono field (placeholder in Text, Cyan caret) and the ONLINE status pill at right. Below, a list of rows: 38px icon tile, label in Geist 600 with 0.04em tracking, and a right-aligned numeric keycap. The selected row carries a Cyan 8% fill and 38% border at 11px radius; selection transitions over 0.25s on the standard ease, and in the banner SVG it steps through the four rows on a 10s loop. A footer bar shows location at left and keyboard hints (keycaps for ↑ ↓ Enter with "navegar" and "abrir") at right.
-
-### Terminal (signature)
-A titled window ("kaique@ukezaraa: ~"). Each block is a mono prompt in Violet Text, a command in Text 600, and an output line prefixed with a Cyan `›`. Blocks are separated by Hairline rules; the status block is highlighted with Green 6% fill and 30% border, its output in Green. A blinking Cyan block cursor (1.1s, steps) ends the window.
+### Launcher
+The first-viewport signature. Search row with a search icon, "SYS://UKEZARAA.DEV" in mono and a blinking cyan caret; ONLINE status pill at the right; four service rows (icon tile, Orbitron row label, keycap 1 to 4); footer "SÃO PAULO // BRASIL" with "navegar" and "Enter abrir" hints. A cyan selection (10% fill, 80% stroke, small glow, 11px radius) cycles down the rows on a 10s loop.
 
 ### Keycap
-Panel Raised face, 1px Hairline Strong border, 3px Hairline bottom edge, 7px radius, 28px tall, Geist 500 13px in Text Soft, centered.
+Panel Raised fill, Hairline Strong border, 7px radius, 30px tall (26px in footers), with a 3px Hairline strip at the bottom edge for a physical key. Mono label in Text Soft, or a 14px arrow icon.
 
-### Chip
-Fully round, 28px tall, 12px horizontal padding, Label type with 0.06em tracking. Default color Text Soft; a chip may take a signal color (MCP is Cyan) using the Tint Recipe.
+### Chip and Status Pill
+Pills in the role color: 10% fill over panel, 60% stroke, mono uppercase label tracked 0.08em, 28 to 32px tall. The status pill is Live Green with a glowing 9px dot and 0.16em tracking.
 
 ### Icon Tile
-Square, 12px radius (44px default, 38px in lists, 52 to 56px for hero items), signal color at 12% fill and 35% border, a Lucide stroke icon (2px) in the full color. Each service owns one color: IA Cyan, Sites Magenta, Sistemas Violet, Conteúdo Green.
+Rounded square at 14% of its color with a 70% stroke and a glowing line icon (Lucide) or brand mark (Simple Icons) at 56% of the tile. Color by service: cyan IA, magenta sites, violet sistemas, green conteúdo.
 
-### Status Pill
-Fully round, 30px tall, Green 10% fill, 40% border, Green 600 label "ONLINE" at 0.12em with an 8px Green dot.
+### Contact Button and Primary CTA
+Contact buttons are panel fill with a glowing 1.8px stroke in their channel color (green WhatsApp, violet e-mail, cyan LinkedIn, magenta Instagram), brand icon left, Rajdhani label over a bold value, and an up-right arrow. The primary CTA ("Chamar no WhatsApp") is the only filled button: solid Live Green with an ink label and a green halo. Preview hover lifts 2px and widens the glow; focus shows a 2px cyan outline offset 3px.
 
-### Buttons
-- **Contact / secondary:** Panel fill, 1px border in the button's signal color at 40%, 14px radius, min-height 64px, 12px 20px padding, button shadow. Leading brand icon in the signal color, a two-line label (small in Text Soft, strong value in Text 650) or a single strong label, and a trailing arrow-up-right in the signal color. Hover: lift 2px, border to full color, fill mixes 6% of the color into Panel (0.3s, standard ease). Focus: 2px Cyan outline, 3px offset.
-- **Primary:** The same anatomy filled solid with the signal color and Ink text and icons; hover mixes 12% white into the fill. Used once per page, for "Chamar no WhatsApp".
+### Section Title Bar
+Ink bar with an 18px radius and a half-opacity gradient frame (it stays readable on GitHub's light theme). Orbitron 900 uppercase title with a small glow, then a magenta-to-cyan rail ending in a cyan diamond, with a 70px cyan pip running back and forth on a 3.2s loop.
 
-### Section Title
-Title type followed by a 1px Hairline Strong rule that runs to the right edge. In the README it is a 1200x104 SVG band with its own Ink background and 18px radius so it stays legible on GitHub's light theme.
+### Terminal
+Window titled "kaique@ukezaraa: ~". Blocks of magenta prompt "kaique@ukezaraa:~$", command in Text, output after a cyan "›" in Text. The last block ("echo $STATUS") is boxed in green (7% fill, 45% stroke) with glowing green output. Commands and outputs type in once over 12s and stay; a cyan caret blinks on the final prompt.
 
-### Calendar (Hub)
-Panel Raised inset, 14px radius. Month in tracked caps, a TT/IG/YT legend with colored dots (Cyan, Magenta, Red), a 7-column grid of 9px-radius Panel cells with tabular numerals and small 3px-radius post squares; today is Cyan 10% fill with 60% border. A footer line with a Green status dot.
+### Hub Calendar
+Ink card with Hairline Strong border, "DEZEMBRO" title, YT/IG/TT legend chips in red/magenta/cyan, a 7-column month of 9px-radius cells with colored post dots, "today" in cyan, and a glowing magenta post dragged from day 22 to 24 on a 6s loop. Footer: green dot and "publicação automática a cada 5 min".
+
+### Synthwave Scene
+Built by `cena()`: sky gradient, twinkling stars, striped sun with a magenta halo, magenta wireframe mountains, ink-violet floor with converging magenta lines and horizontal lines scrolling toward the viewer, violet mist, and a glowing magenta horizon. Used at the top (banner) and the bottom (footer, sun centered on the horizon with three neon waves in magenta, cyan and violet scrolling at 7s, 5.5s and 9s).
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** put each idea in its own window: Panel (#120a24), 1px Hairline (#2a1d4a), 16px radius, the window shadow.
-- **Do** build every colored small part with the Tint Recipe: 6 to 12% fill, 30 to 40% border, full-color icon or text.
-- **Do** keep Cyan (#00f0ff) for focus, caret and selection, Green (#39ff88) for live status, Magenta (#ff2bd6) for the primary accent.
-- **Do** set terminal and code in JetBrains Mono and everything else in Geist.
-- **Do** use Violet Text (#a78bfa), not Signal Violet, whenever violet carries text.
-- **Do** give README section titles their own Ink band so they read on GitHub's light theme.
-- **Do** generate every README visual from `tools/gerar.py` tokens, and rebuild the preview with `tools/gerar_preview.py`, so the two surfaces never drift.
-- **Do** respect `prefers-reduced-motion`: every SVG and the preview stop animation under it.
-- **Do** write copy in Brazilian Portuguese, direct and informal.
+- **Do** generate every README visual from `tools/gerar.py` and its tokens; never hand-edit an SVG in `assets/`.
+- **Do** ship each section SVG in pairs: 1200px desktop and a 640px "-estreito" variant with larger type, swapped by `<picture>` at 600px.
+- **Do** keep the user-pinned synthwave devices (scrolling grid floor, striped sun, wireframe mountains, glow, chrome Orbitron, looping waves and selection) as intentional parts of the world.
+- **Do** choose a neon by role: cyan (#00f0ff) for selection and focus, magenta (#ff2bd6) for the primary voice, green (#39ff88) for live status and the WhatsApp action, violet (#8b5cf6) as support.
+- **Do** frame windows with the magenta-violet-cyan gradient border plus halo on Panel (#120a24), 16px radius.
+- **Do** let the terminal type once and hold its final text; it must read complete with animation off.
+- **Do** include `@media (prefers-reduced-motion:reduce)` that stops every animation in every SVG and in the preview.
+- **Do** keep copy in Brazilian Portuguese, word for word from the current profile.
 
 ### Don't:
-- **Don't** make neon glow: no colored shadows, text-shadow halos or bloom filters.
-- **Don't** fill a section or background with a signal color; the only solid neon fill is the primary WhatsApp button.
-- **Don't** return to the banner-and-badges cyberpunk profile: no badge rows and no glowing neon banner.
-- **Don't** use hard offset shadows; elevation is the soft window and button shadows only.
-- **Don't** set headings or buttons in JetBrains Mono.
-- **Don't** use Signal Red (#ff4d6d) outside YouTube data.
-- **Don't** show keycaps or keyboard hints on touch-width layouts (under 760px).
+- **Don't** reduce the world to a sober tool page with the scene, glow or animation removed; the user pinned "Synthwave total".
+- **Don't** fall back to a generic glowing banner with badge rows; content lives in launcher, terminal, list and app windows.
+- **Don't** use chrome gradient text beyond the wordmark, the featured project name and the closing question.
+- **Don't** glow body text or descriptions.
+- **Don't** use sun yellow (#ffd36b) or the sunset orange outside the sun.
+- **Don't** set small text in Ultraviolet (#8b5cf6); use Violet Text (#a78bfa).
+- **Don't** use hard offset shadows; depth is ambient shadow plus neon light.
+- **Don't** add testimonials, client logos, metrics or prices; none exist.
