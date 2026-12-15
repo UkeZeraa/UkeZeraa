@@ -32,6 +32,7 @@ Builds solutions that work on their own: AI that answers on WhatsApp, systems th
 - Binding palette (user-confirmed): neon magenta #ff2bd6, cyan #00f0ff, violet #8b5cf6, green #39ff88 on deep ink #0b0518.
 - All current copy and contacts kept word for word; no new claims.
 - Keep the contributions snake and the UkeZaraa Hub as featured project.
+- Binding look (user-confirmed, Dec 2026): synthwave/retrowave world from the original profile (striped sun, grid floor, glow, animations) with fonts Orbitron, Rajdhani, Share Tech Mono.
 - Voice: Brazilian Portuguese, direct and informal ("Bora conversar", "Bora tirar do papel").
 
 ## Evidence on Hand
