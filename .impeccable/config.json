@@ -1,0 +1,86 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-12-15T16:55:48.674Z",
+        "reason": "Escolha da direção O de sempre no nível Raycast/Warp: fonte de UI de ferramenta dev, decidida com o usuário"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "preview/index.html"
+        ],
+        "createdAt": "2026-12-15T16:55:48.680Z",
+        "reason": "Borda inferior da tecla (keycap) é a lateral física da tecla, não faixa decorativa"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "preview/modelo.html"
+        ],
+        "createdAt": "2026-12-15T16:55:52.239Z",
+        "reason": "Borda inferior da tecla (keycap), não faixa decorativa"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "preview/index.html"
+        ],
+        "createdAt": "2026-12-15T17:23:45.143Z",
+        "reason": "Pedido do usuário: voltar o synthwave total do perfil antigo (brilho neon, título cromado, animações)"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "preview/index.html"
+        ],
+        "createdAt": "2026-12-15T17:23:45.151Z",
+        "reason": "Pedido do usuário: voltar o synthwave total do perfil antigo (brilho neon, título cromado, animações)"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "preview/index.html"
+        ],
+        "createdAt": "2026-12-15T17:23:45.157Z",
+        "reason": "Pedido do usuário: voltar o synthwave total do perfil antigo (brilho neon, título cromado, animações)"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "preview/modelo.html"
+        ],
+        "createdAt": "2026-12-15T17:23:45.164Z",
+        "reason": "Pedido do usuário: voltar o synthwave total do perfil antigo (brilho neon, título cromado, animações)"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "preview/modelo.html"
+        ],
+        "createdAt": "2026-12-15T17:23:45.171Z",
+        "reason": "Pedido do usuário: voltar o synthwave total do perfil antigo (brilho neon, título cromado, animações)"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "preview/modelo.html"
+        ],
+        "createdAt": "2026-12-15T17:23:45.177Z",
+        "reason": "Pedido do usuário: voltar o synthwave total do perfil antigo (brilho neon, título cromado, animações)"
+      }
+    ]
+  }
+}
