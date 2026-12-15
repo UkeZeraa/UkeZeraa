@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="UkeZaraa · Kaique Pires · Dev" />
+<picture><source media="(max-width: 600px)" srcset="./assets/banner-estreito.svg"><img src="./assets/banner.svg" width="100%" alt="UkeZaraa · Kaique Pires · Dev" /></picture>
 
 <a href="https://wa.me/5511969567522"><img src="./assets/botao-whatsapp.svg" width="400" alt="WhatsApp (11) 96956-7522" /></a>
 <a href="mailto:kaique_09@live.com"><img src="./assets/botao-email.svg" width="400" alt="E-mail kaique_09@live.com" /></a>
@@ -11,9 +11,9 @@
 
 <br />
 
-<img src="./assets/secao-01.svg" width="100%" alt="Quem sou" />
+<picture><source media="(max-width: 600px)" srcset="./assets/secao-01-estreito.svg"><img src="./assets/secao-01.svg" width="100%" alt="Quem sou" /></picture>
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: Kaique Pires, o Dev UkeZaraa" />
+<picture><source media="(max-width: 600px)" srcset="./assets/terminal-estreito.svg"><img src="./assets/terminal.svg" width="100%" alt="Terminal: Kaique Pires, o Dev UkeZaraa" /></picture>
 
 Sou o **Kaique Pires**, o **Dev UkeZaraa**, da **[Ascend Digital](https://www.instagram.com/ascenddigitaloficial/)**.
 Crio soluções que trabalham sozinhas: **IA que atende no WhatsApp**, **sistemas que organizam** a operação e **sites que vendem**.
@@ -21,16 +21,16 @@ Também toco o **UkeZaraa**, um canal de histórias animadas, e construí do zer
 
 <br />
 
-<img src="./assets/secao-02.svg" width="100%" alt="O que eu faço" />
+<picture><source media="(max-width: 600px)" srcset="./assets/secao-02-estreito.svg"><img src="./assets/secao-02.svg" width="100%" alt="O que eu faço" /></picture>
 
-<img src="./assets/servicos.svg" width="100%" alt="IA e automações, sites e landing pages, sistemas e painéis, conteúdo e criadores" />
+<picture><source media="(max-width: 600px)" srcset="./assets/servicos-estreito.svg"><img src="./assets/servicos.svg" width="100%" alt="IA e automações, sites e landing pages, sistemas e painéis, conteúdo e criadores" /></picture>
 
 <br />
 
-<img src="./assets/secao-03.svg" width="100%" alt="Projeto em destaque" />
+<picture><source media="(max-width: 600px)" srcset="./assets/secao-03-estreito.svg"><img src="./assets/secao-03.svg" width="100%" alt="Projeto em destaque" /></picture>
 
 <a href="https://github.com/UkeZeraa/tiktok">
-  <img src="./assets/ukezaraa-hub.svg" width="100%" alt="UkeZaraa Hub: estúdio de publicação e agendamento para TikTok, Instagram e YouTube" />
+  <picture><source media="(max-width: 600px)" srcset="./assets/ukezaraa-hub-estreito.svg"><img src="./assets/ukezaraa-hub.svg" width="100%" alt="UkeZaraa Hub: estúdio de publicação e agendamento para TikTok, Instagram e YouTube" /></picture>
 </a>
 
 <div align="center">
@@ -42,13 +42,13 @@ Também toco o **UkeZaraa**, um canal de histórias animadas, e construí do zer
 
 <br />
 
-<img src="./assets/secao-04.svg" width="100%" alt="Stack" />
+<picture><source media="(max-width: 600px)" srcset="./assets/secao-04-estreito.svg"><img src="./assets/secao-04.svg" width="100%" alt="Stack" /></picture>
 
-<img src="./assets/stack.svg" width="100%" alt="Next.js, React, JavaScript, Node.js, HTML, CSS, Supabase, Postgres, Vercel, Cloudflare, Git, GitHub, VS Code, IA generativa, MCP + OAuth, WhatsApp com IA, TikTok API, Instagram Graph API, YouTube Data API" />
+<picture><source media="(max-width: 600px)" srcset="./assets/stack-estreito.svg"><img src="./assets/stack.svg" width="100%" alt="Next.js, React, JavaScript, Node.js, HTML, CSS, Supabase, Postgres, Vercel, Cloudflare, Git, GitHub, VS Code, IA generativa, MCP + OAuth, WhatsApp com IA, TikTok API, Instagram Graph API, YouTube Data API" /></picture>
 
 <br />
 
-<img src="./assets/secao-05.svg" width="100%" alt="Atividade" />
+<picture><source media="(max-width: 600px)" srcset="./assets/secao-05-estreito.svg"><img src="./assets/secao-05.svg" width="100%" alt="Atividade" /></picture>
 
 <div align="center">
 
@@ -58,11 +58,11 @@ Também toco o **UkeZaraa**, um canal de histórias animadas, e construí do zer
 
 <br />
 
-<img src="./assets/secao-06.svg" width="100%" alt="Bora conversar" />
+<picture><source media="(max-width: 600px)" srcset="./assets/secao-06-estreito.svg"><img src="./assets/secao-06.svg" width="100%" alt="Bora conversar" /></picture>
 
 <div align="center">
 
-<img src="./assets/rodape.svg" width="100%" alt="Tem uma ideia? Bora tirar do papel." />
+<picture><source media="(max-width: 600px)" srcset="./assets/rodape-estreito.svg"><img src="./assets/rodape.svg" width="100%" alt="Tem uma ideia? Bora tirar do papel." /></picture>
 
 <a href="https://wa.me/5511969567522?text=Oi%20Kaique!%20Vi%20seu%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><img src="./assets/cta-whatsapp.svg" width="270" alt="Chamar no WhatsApp" /></a>
 <a href="mailto:kaique_09@live.com"><img src="./assets/cta-email.svg" width="270" alt="Mandar e-mail" /></a>
