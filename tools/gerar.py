@@ -422,6 +422,7 @@ def banner(estreito=False):
         c += t(X + 4, 146, "KAIQUE PIRES  //  DEV", 20, MAGENTA, 700, "o", track=.22, extra=' filter="url(#brilhoP)"')
         lc, lcss, _ = lancador(24, y_lanc, W - 48, rh=rh, tam_rot=21, tam_busca=23, rodape=False)
         c += lc
+        c += f'<rect x="34" y="{H - 54}" width="{W - 68}" height="36" rx="8" fill="{INK}" fill-opacity=".82"/>'
         c += hud(W, H, 18)
         c += t(46, H - 30, "SÃO PAULO  //  BRASIL", 16, SUAVE, 400, "m", track=.14)
         c += t(W - 46, H - 30, "@ASCENDDIGITALOFICIAL", 16, SUAVE, 400, "m", anc="end", track=.1)

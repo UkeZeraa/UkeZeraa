@@ -46,7 +46,8 @@ html{scrollbar-color:var(--linha-forte) var(--ink)}
 /* topo synthwave */
 .topo{position:relative;margin:24px -24px 0;padding:56px 48px 40px;border-radius:24px;overflow:hidden;isolation:isolate;background:linear-gradient(#05010c,#160534 52%,#2a0b46 62%,#1a0630 62%,var(--ink))}
 .cena{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.topo>:not(.cena){position:relative;z-index:1}
+.topo>:not(.cena):not(.ascend){position:relative;z-index:1}
+.topo>.ascend{z-index:1}
 .estrelas{position:absolute;inset:0 0 40% 0;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 33% 9%,#fff,transparent),radial-gradient(1.4px 1.4px at 48% 30%,#fff,transparent),radial-gradient(1px 1px at 62% 12%,#fff,transparent),radial-gradient(1.2px 1.2px at 74% 40%,#fff,transparent),radial-gradient(1px 1px at 88% 22%,#fff,transparent),radial-gradient(1.3px 1.3px at 95% 8%,#fff,transparent),radial-gradient(1px 1px at 22% 44%,#fff,transparent),radial-gradient(1px 1px at 55% 50%,#fff,transparent),radial-gradient(1.2px 1.2px at 6% 52%,#fff,transparent);animation:cintila 4s ease-in-out infinite alternate}
 @keyframes cintila{from{opacity:.45}to{opacity:1}}
 .sol{position:absolute;right:8%;top:120px;width:300px;aspect-ratio:1;border-radius:50%;background:linear-gradient(var(--amarelo),#ff8a5c 50%,var(--magenta));box-shadow:0 0 80px rgb(255 43 214/.55);-webkit-mask:linear-gradient(#000 52%,transparent 52% 55%,#000 55% 63%,transparent 63% 67%,#000 67% 74%,transparent 74% 80%,#000 80% 86%,transparent 86% 93%,#000 93%);mask:linear-gradient(#000 52%,transparent 52% 55%,#000 55% 63%,transparent 63% 67%,#000 67% 74%,transparent 74% 80%,#000 80% 86%,transparent 86% 93%,#000 93%)}
