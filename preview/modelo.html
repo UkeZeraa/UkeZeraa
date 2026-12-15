@@ -45,7 +45,8 @@ html{scrollbar-color:var(--linha-forte) var(--ink)}
 
 /* topo synthwave */
 .topo{position:relative;margin:24px -24px 0;padding:56px 48px 40px;border-radius:24px;overflow:hidden;isolation:isolate;background:linear-gradient(#05010c,#160534 52%,#2a0b46 62%,#1a0630 62%,var(--ink))}
-.cena{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.cena{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.topo>:not(.cena){position:relative;z-index:1}
 .estrelas{position:absolute;inset:0 0 40% 0;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 33% 9%,#fff,transparent),radial-gradient(1.4px 1.4px at 48% 30%,#fff,transparent),radial-gradient(1px 1px at 62% 12%,#fff,transparent),radial-gradient(1.2px 1.2px at 74% 40%,#fff,transparent),radial-gradient(1px 1px at 88% 22%,#fff,transparent),radial-gradient(1.3px 1.3px at 95% 8%,#fff,transparent),radial-gradient(1px 1px at 22% 44%,#fff,transparent),radial-gradient(1px 1px at 55% 50%,#fff,transparent),radial-gradient(1.2px 1.2px at 6% 52%,#fff,transparent);animation:cintila 4s ease-in-out infinite alternate}
 @keyframes cintila{from{opacity:.45}to{opacity:1}}
 .sol{position:absolute;right:8%;top:120px;width:300px;aspect-ratio:1;border-radius:50%;background:linear-gradient(var(--amarelo),#ff8a5c 50%,var(--magenta));box-shadow:0 0 80px rgb(255 43 214/.55);-webkit-mask:linear-gradient(#000 52%,transparent 52% 55%,#000 55% 63%,transparent 63% 67%,#000 67% 74%,transparent 74% 80%,#000 80% 86%,transparent 86% 93%,#000 93%);mask:linear-gradient(#000 52%,transparent 52% 55%,#000 55% 63%,transparent 63% 67%,#000 67% 74%,transparent 74% 80%,#000 80% 86%,transparent 86% 93%,#000 93%)}
@@ -96,9 +97,9 @@ section{padding-top:80px}
 .titulo{display:flex;align-items:center;gap:24px;margin:0 0 28px;padding:18px 26px;border-radius:18px;background:linear-gradient(var(--ink),var(--ink)) padding-box,linear-gradient(135deg,rgb(255 43 214/.55),rgb(0 240 255/.45)) border-box;border:1px solid transparent}
 .titulo h2{margin:0;font:900 clamp(20px,3.4vw,30px)/1.1 var(--orb);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;text-shadow:0 0 10px rgb(255 255 255/.35),0 0 18px rgb(255 43 214/.4)}
 .titulo hr{position:relative;flex:1;height:2px;border:0;margin:0;background:linear-gradient(90deg,var(--magenta),rgb(0 240 255/.6));overflow:visible}
-.titulo hr::before{content:"";position:absolute;top:-2px;left:0;width:70px;height:6px;border-radius:3px;background:var(--ciano);box-shadow:0 0 10px var(--ciano);animation:corre 3.2s cubic-bezier(.65,0,.35,1) infinite alternate}
+.titulo hr::before{content:"";position:absolute;top:-2px;left:0;width:min(70px,40%);height:6px;border-radius:3px;background:var(--ciano);box-shadow:0 0 10px var(--ciano);animation:corre 3.2s cubic-bezier(.65,0,.35,1) infinite alternate}
 .titulo hr::after{content:"";position:absolute;right:-6px;top:-5px;width:12px;height:12px;background:var(--ciano);transform:rotate(45deg);box-shadow:0 0 10px var(--ciano)}
-@keyframes corre{to{left:calc(100% - 70px)}}
+@keyframes corre{to{left:calc(100% - min(70px,40%))}}
 
 /* terminal com digitação */
 .term{font:400 18px/1.5 var(--mono)}
@@ -177,13 +178,13 @@ section{padding-top:80px}
 
 /* fim */
 .cena-fim{position:absolute;inset:0;pointer-events:none}
-.cena-fim .sol{top:auto;bottom:130px;right:50%;width:240px;margin-right:-120px;transform:translateY(50%);-webkit-mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%);mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%)}
-.cena-fim .horizonte{top:auto;bottom:130px}
-.cena-fim .chao{top:auto;height:260px;bottom:-130px}
-.fim-card{position:relative;overflow:hidden;padding:60px 24px 210px;text-align:center;border-radius:20px;background:radial-gradient(65% 100% at 50% 100%,rgb(255 43 214/.28),transparent 70%) padding-box,linear-gradient(var(--ink),var(--ink)) padding-box,var(--neon) border-box;border:1px solid transparent}
-.fim-card h2{position:relative;z-index:1;margin:0;font:900 clamp(28px,6vw,50px)/1.25 var(--orb);letter-spacing:.03em;text-transform:uppercase;text-wrap:balance;text-shadow:0 0 12px rgb(255 255 255/.35)}
-.fim-card h2 em{font-style:normal;color:var(--magenta);display:block;text-shadow:0 0 16px var(--magenta)}
-.fim-card p{position:relative;z-index:1;margin:26px 0 0;font:400 14px var(--mono);letter-spacing:.3em;color:var(--suave)}
+.cena-fim .sol{top:auto;bottom:96px;right:50%;width:240px;margin-right:-120px;transform:translateY(50%);-webkit-mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%);mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%)}
+.cena-fim .horizonte{top:auto;bottom:96px}
+.cena-fim .chao{top:auto;height:260px;bottom:-164px}
+.fim-card{position:relative;overflow:hidden;padding:60px 24px 250px;text-align:center;border-radius:20px;background:radial-gradient(65% 100% at 50% 100%,rgb(255 43 214/.28),transparent 70%) padding-box,linear-gradient(var(--ink),var(--ink)) padding-box,var(--neon) border-box;border:1px solid transparent}
+.fim-card h2{position:relative;z-index:1;background:linear-gradient(#fff,#f5d9ff 55%,#ff9ae9 56%,var(--magenta));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px rgb(255 43 214/.5));margin:0;font:900 clamp(28px,6vw,50px)/1.25 var(--orb);letter-spacing:.03em;text-transform:uppercase;text-wrap:balance;text-shadow:0 0 12px rgb(255 255 255/.35)}
+.fim-card h2 em{font-style:normal;color:var(--magenta);-webkit-text-fill-color:var(--magenta);display:block;text-shadow:0 0 16px var(--magenta)}
+.fim-card p{position:relative;z-index:2;margin:26px 0 0;font:400 14px var(--mono);letter-spacing:.3em;color:var(--suave)}
 .ondas{position:absolute;z-index:1;left:0;bottom:14px;width:200%;height:90px}
 .ondas path{fill:none;stroke-width:2.5;filter:drop-shadow(0 0 4px currentColor)}
 .ondas .o0{color:var(--magenta);stroke:var(--magenta);animation:onda 7s linear infinite}
@@ -211,7 +212,8 @@ section{padding-top:80px}
   .titulo h2{white-space:normal}
   .titulo hr{min-width:48px}
   .ascend{display:none}
-  .cena-fim .sol{width:170px;margin-right:-85px}
+  .cena-fim .sol{width:150px;margin-right:-75px}
+  .fim-card{padding-bottom:200px}
   .topo h1{margin:10px 0 18px}
   .busca{height:56px;gap:10px;padding:0 14px}
   .busca input{font-size:14px;letter-spacing:0}

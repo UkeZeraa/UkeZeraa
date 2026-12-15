@@ -350,9 +350,9 @@ def marca_nome(x, y, tam, anc="start"):
             + t(x, y, nome, tam, "url(#cromo)", 900, "o", anc=anc, track=.02, extra=' filter="url(#brilho)"'))
 
 
-def lancador(x, y, w, rh=64, tam_rot=17, tam_busca=22, teclas_rodape=True, ciclo=True):
+def lancador(x, y, w, rh=64, tam_rot=17, tam_busca=22, teclas_rodape=True, ciclo=True, rodape=True):
     """Janela de comandos: busca, ONLINE, 4 serviços com atalhos 1-4 e rodapé."""
-    h = 80 + 4 * rh + 8 + 50
+    h = 80 + 4 * rh + 8 + (50 if rodape else 0)
     c = janela(x, y, w, h, barra=False)
     c += icone("lu-search", x + 24, y + 22, 24, APAGADO)
     c += t(x + 62, y + 41, "SYS://UKEZARAA.DEV", tam_busca, TEXTO, 400, "m", track=.04)
@@ -375,9 +375,10 @@ def lancador(x, y, w, rh=64, tam_rot=17, tam_busca=22, teclas_rodape=True, ciclo
         k, _ = tecla(x + w - 24 - 30, ry + (rh - 8) / 2 - 15, str(i + 1))
         c += k
     fy = y + h - 50
-    c += f'<line x1="{x + 2}" y1="{fy}" x2="{x + w - 2}" y2="{fy}" stroke="{LINHA}"/>'
-    c += t(x + 24, fy + 31, "SÃO PAULO  //  BRASIL", 15, APAGADO, 400, "m", track=.16)
-    if teclas_rodape:
+    if rodape:
+        c += f'<line x1="{x + 2}" y1="{fy}" x2="{x + w - 2}" y2="{fy}" stroke="{LINHA}"/>'
+        c += t(x + 24, fy + 31, "SÃO PAULO  //  BRASIL", 15, APAGADO, 400, "m", track=.16)
+    if rodape and teclas_rodape:
         hx = x + w - 24
         for rot, kind in [("abrir", "txt"), ("Enter", "key"), ("navegar", "txt"), ("lu-arrow-down", "ic"), ("lu-arrow-up", "ic")]:
             if kind == "txt":
@@ -409,19 +410,21 @@ def banner(estreito=False):
         c += t(W - 60, H - 38, "@ASCENDDIGITALOFICIAL", 15, SUAVE, 400, "m", anc="end", track=.22)
         nome = "banner.svg"
     else:
-        W, HZ = 640, 400
-        rh = 78
-        h_lanc = 80 + 4 * rh + 8 + 50
-        H = 440 + h_lanc + 90
-        picos = [(260, HZ), (320, 352), (370, 378), (440, 300), (500, 360), (560, 318), (610, 352), (640, 336), (640, HZ)]
-        c, css = cena(W, H, HZ, (470, 300, 112), picos, estrelas=45)
+        # versão de celular mais baixa: os contatos do README cabem na primeira tela
+        W, HZ, rh = 640, 290, 66
+        y_lanc = 312
+        h_lanc = 80 + 4 * rh + 8
+        H = y_lanc + h_lanc + 66
+        picos = [(250, HZ), (300, 256), (350, 276), (420, 206), (480, 262), (540, 226), (600, 258), (640, 240), (640, HZ)]
+        c, css = cena(W, H, HZ, (500, 222, 92), picos, estrelas=45)
         X = 40
-        c += marca_nome(X, 118, 76)
-        c += t(X + 4, 164, "KAIQUE PIRES  //  DEV", 21, MAGENTA, 700, "o", track=.24, extra=' filter="url(#brilhoP)"')
-        lc, lcss, _ = lancador(24, 440, W - 48, rh=rh, tam_rot=22, tam_busca=24, teclas_rodape=False)
+        c += marca_nome(X, 104, 72)
+        c += t(X + 4, 146, "KAIQUE PIRES  //  DEV", 20, MAGENTA, 700, "o", track=.22, extra=' filter="url(#brilhoP)"')
+        lc, lcss, _ = lancador(24, y_lanc, W - 48, rh=rh, tam_rot=21, tam_busca=23, rodape=False)
         c += lc
         c += hud(W, H, 18)
-        c += t(W / 2, H - 40, "@ASCENDDIGITALOFICIAL", 18, SUAVE, 400, "m", anc="middle", track=.18)
+        c += t(46, H - 30, "SÃO PAULO  //  BRASIL", 16, SUAVE, 400, "m", track=.14)
+        c += t(W - 46, H - 30, "@ASCENDDIGITALOFICIAL", 16, SUAVE, 400, "m", anc="end", track=.1)
         nome = "banner-estreito.svg"
     svg(nome, W, H, "UkeZaraa, Kaique Pires, dev: IA e automações, sites, sistemas e conteúdo", c, css + lcss + GLITCH)
 
