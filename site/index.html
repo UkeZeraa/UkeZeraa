@@ -86,7 +86,7 @@ img,svg{display:block}
 .nome::after{color:var(--magenta);animation:g2 6s infinite}
 @keyframes g1{0%,90%,100%{opacity:0;transform:none}91%{opacity:.85;transform:translate(-6px,2px)}93%{opacity:.85;transform:translate(5px,-2px)}95%{opacity:0}}
 @keyframes g2{0%,90%,100%{opacity:0;transform:none}91%{opacity:.85;transform:translate(6px,-2px)}93%{opacity:.85;transform:translate(-5px,2px)}95%{opacity:0}}
-.assina{margin:14px 0 0;font:700 clamp(12px,1.6vw,17px)/1 var(--orb);letter-spacing:.34em;color:var(--magenta);text-shadow:0 0 12px var(--magenta)}
+.assina{display:inline-block;padding:8px 16px 7px;border-radius:999px;background:rgb(11 5 24/.78);box-shadow:0 0 0 1px rgb(255 43 214/.35);margin:14px 0 0;font:700 clamp(12px,1.6vw,17px)/1 var(--orb);letter-spacing:.34em;color:var(--magenta);text-shadow:0 0 12px var(--magenta)}
 .chamada{margin:34px auto 0;max-width:20ch;font:900 clamp(26px,3.6vw,44px)/1.12 var(--orb);letter-spacing:.01em;text-shadow:0 0 18px rgb(255 255 255/.25),0 2px 0 rgb(0 0 0/.5);text-wrap:balance}
 .oferta{margin:16px auto 0;max-width:52ch;font-size:clamp(18px,1.9vw,22px);color:var(--texto);text-shadow:0 2px 8px rgb(0 0 0/.8)}
 .missao{margin:26px auto 0;display:inline-flex;align-items:center;gap:14px;max-width:100%;padding:12px 18px;border-radius:12px;background:rgb(11 5 24/.78);border:1px solid var(--m,var(--ciano));box-shadow:0 0 18px color-mix(in srgb,var(--m,var(--ciano)) 40%,transparent);font:400 15px/1.35 var(--mono);color:var(--suave);text-align:left;transition:border-color .4s var(--ease),box-shadow .4s var(--ease)}
@@ -122,7 +122,7 @@ img,svg{display:block}
 
 /* ====================================================== seções */
 section{position:relative;padding:120px 0 0}
-.titulo{display:flex;align-items:center;gap:22px;margin:0 0 18px}
+.titulo{display:flex;align-items:center;gap:22px;margin:0 0 26px;max-width:420px}
 .titulo .rotulo{font:400 14px/1 var(--mono);letter-spacing:.3em;color:var(--ciano);text-shadow:0 0 10px rgb(0 240 255/.6);white-space:nowrap}
 .titulo hr{position:relative;flex:1;height:2px;border:0;margin:0;background:linear-gradient(90deg,var(--magenta),rgb(0 240 255/.5));overflow:visible}
 .titulo hr::before{content:"";position:absolute;top:-2px;left:0;width:min(80px,40%);height:6px;border-radius:3px;background:var(--ciano);box-shadow:0 0 10px var(--ciano);animation:trilho 3.2s cubic-bezier(.65,0,.35,1) infinite alternate}
@@ -156,8 +156,9 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 .fase.inverte .info{order:2}
 .fase .num{display:flex;align-items:center;gap:12px;font:400 14px/1 var(--mono);letter-spacing:.24em;color:var(--c,var(--ciano))}
 .fase .num::after{content:"";flex:1;max-width:120px;height:1px;background:currentColor;opacity:.5}
-.fase h3{margin:14px 0 0;font:900 clamp(26px,3vw,38px)/1.1 var(--orb);letter-spacing:.01em;text-transform:uppercase}
-.fase .tipo{margin:8px 0 0;font:400 15px/1.3 var(--mono);letter-spacing:.01em;color:var(--suave)}
+.fase h3{margin:0;font:900 clamp(26px,3vw,38px)/1.1 var(--orb);letter-spacing:.01em;text-transform:uppercase}
+.fase .tipo{margin:10px 0 0;font:400 15px/1.3 var(--mono);letter-spacing:.01em;color:var(--suave)}
+.fase .tipo::first-line{color:color-mix(in srgb,var(--c,var(--ciano)) 75%,#fff)}
 .fase p{margin:16px 0 0;color:var(--suave)}
 .fase p strong{color:var(--texto)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 0;padding:0;list-style:none}
@@ -246,22 +247,23 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 .legenda-sis button[aria-pressed="true"]{color:var(--texto);border-color:var(--c);box-shadow:0 0 12px color-mix(in srgb,var(--c) 45%,transparent)}
 
 /* barbearia e restaurante: celulares */
-.celulares{display:flex;justify-content:center;gap:22px;padding:24px 16px;background:radial-gradient(60% 60% at 50% 50%,rgb(255 43 214/.12),transparent),var(--ink)}
-.cel{width:min(200px,44%);border-radius:28px;padding:10px;background:#07030f;border:1.5px solid var(--linha-forte);box-shadow:0 20px 40px rgb(0 0 0/.6)}
-.cel:nth-child(2){transform:translateY(22px) rotate(3deg)}
+.celulares{display:flex;justify-content:center;gap:20px;padding:26px 16px 34px;background:radial-gradient(60% 60% at 50% 50%,rgb(255 43 214/.12),transparent),var(--ink)}
+.cel{flex:0 1 188px;width:188px;max-width:47%;border-radius:30px;padding:9px;background:#07030f;border:1.5px solid var(--linha-forte);box-shadow:0 20px 40px rgb(0 0 0/.6)}
 .cel:first-child{transform:rotate(-3deg)}
-.cel .t{border-radius:20px;overflow:hidden;min-height:330px;background:var(--painel);display:flex;flex-direction:column}
-.cel .topo-cel{padding:22px 14px 16px;text-align:center}
-.cel .topo-cel b{display:block;font:900 15px/1.1 var(--orb);letter-spacing:.05em}
-.cel .topo-cel small{display:block;margin-top:6px;font:400 10px/1.3 var(--mono);color:var(--suave)}
-.cel .linha-cel{margin:0 14px 8px;height:9px;border-radius:5px;background:var(--linha)}
-.cel .linha-cel.curta{width:55%}
-.cel .bt-cel{margin:10px 14px 0;padding:10px;border-radius:10px;text-align:center;font:700 13px/1 var(--raj);color:var(--ink);background:var(--verde)}
-.cel .zap{margin-top:auto;padding:10px;display:grid;gap:6px;background:#0b141a}
-.cel .zap span{padding:6px 9px;border-radius:10px;font-size:12.5px;line-height:1.3;max-width:90%}
-.cel .zap .z1{align-self:end;justify-self:end;background:#005c4b;color:#e9fff8}
+.cel:nth-child(2){transform:translateY(20px) rotate(3deg)}
+.cel .tela-cel{border-radius:22px;overflow:hidden;height:360px;background:var(--painel);display:flex;flex-direction:column}
+.cel .cab-cel{display:flex;align-items:center;gap:7px;padding:12px 12px 10px;font:800 10.5px/1 var(--orb);letter-spacing:.04em;white-space:nowrap;border-bottom:1px solid var(--linha)}
+.cel .cab-cel .ico{font-size:15px;color:var(--c)}
+.cel .heroi{position:relative;height:118px;display:grid;place-items:center;text-align:center;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 45%,#0b0518),#0b0518 85%)}
+.cel .heroi .ico{font-size:44px;color:#fff;filter:drop-shadow(0 0 10px var(--c))}
+.cel .heroi b{position:absolute;left:0;right:0;bottom:10px;font:400 10px/1.2 var(--mono);letter-spacing:.02em;color:#fff}
+.cel .corpo-cel{padding:10px 12px 0;text-align:center}
+.cel .bt-cel{display:block;margin-top:8px;padding:9px 6px;border-radius:9px;font:700 12.5px/1 var(--raj);white-space:nowrap;color:var(--ink);background:var(--verde)}
+.cel .zap{margin-top:auto;padding:9px;display:grid;gap:6px;background:#0b141a}
+.cel .zap span{padding:6px 9px;border-radius:10px;font-size:12px;line-height:1.3;max-width:92%}
+.cel .zap .z1{justify-self:end;background:#005c4b;color:#e9fff8}
 .cel .zap .z2{background:#202c33;color:#e9edef}
-.selo{display:inline-flex;align-items:center;gap:7px;margin:12px auto 0;padding:6px 10px;border-radius:999px;font:400 11px/1 var(--mono);letter-spacing:.06em}
+.selo{display:inline-flex;align-items:center;gap:7px;margin:0 auto;padding:6px 10px;border-radius:999px;font:400 11px/1 var(--mono);letter-spacing:.02em}
 .selo::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
 .selo.aberto{color:var(--verde);background:rgb(57 255 136/.1);border:1px solid rgb(57 255 136/.5)}
 .selo.fechado{color:var(--amarelo);background:rgb(255 211 107/.08);border:1px solid rgb(255 211 107/.45)}
@@ -280,6 +282,7 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 .cartuchos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px;margin-top:56px;perspective:1200px}
 .cartucho{--c:var(--ciano);position:relative;padding:24px 24px 22px;border-radius:18px 18px 18px 6px;background:linear-gradient(var(--painel),var(--painel)) padding-box,linear-gradient(160deg,var(--c),transparent 60%) border-box;border:1.5px solid transparent;box-shadow:0 20px 40px rgb(0 0 0/.45);transform:rotateX(var(--rx,0)) rotateY(var(--ry,0));transform-style:preserve-3d;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
 .cartucho:hover{box-shadow:0 30px 60px rgb(0 0 0/.55),0 0 34px color-mix(in srgb,var(--c) 30%,transparent)}
+.cartucho::before{content:"";position:absolute;top:-1.5px;left:50%;width:96px;height:12px;margin-left:-48px;border-radius:0 0 10px 10px;background:var(--ink);box-shadow:inset 0 -1.5px 0 color-mix(in srgb,var(--c) 70%,transparent),inset 1.5px 0 0 color-mix(in srgb,var(--c) 45%,transparent),inset -1.5px 0 0 color-mix(in srgb,var(--c) 45%,transparent)}
 .cartucho .cab{display:flex;align-items:center;gap:14px;transform:translateZ(30px)}
 .cartucho .tile{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;font-size:26px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);border:1px solid color-mix(in srgb,var(--c) 70%,transparent)}
 .cartucho .tile .ico{filter:drop-shadow(0 0 5px currentColor)}
@@ -314,13 +317,19 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 .ficha li{display:flex;gap:10px}
 .ficha li .ico{flex:none;margin-top:3px;font-size:16px;color:var(--c)}
 .ficha .btn{margin-top:auto;justify-content:center}
+.btn.fenda{gap:14px;font-family:var(--orb);font-size:14px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.slot{position:relative;width:8px;height:24px;border-radius:4px;background:#05010c;box-shadow:inset 0 0 0 1.5px var(--c,var(--ciano)),0 0 10px color-mix(in srgb,var(--c,var(--ciano)) 60%,transparent)}
+.btn.cheio .slot{background:#0b0518;box-shadow:inset 0 0 0 1.5px #0b0518}
+.slot::after{content:"";position:absolute;left:50%;top:-20px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c4,var(--amarelo) 45%,#c88d1c);opacity:0;transform:translateY(-6px)}
+.btn.fenda:hover .slot::after{animation:moeda .55s var(--ease) forwards}
+@keyframes moeda{0%{opacity:1;transform:translateY(-8px)}70%{opacity:1;transform:translateY(14px) scaleX(.35)}100%{opacity:0;transform:translateY(20px) scaleX(.2)}}
 .nota-precos{margin:22px 0 0;font:400 13px/1.5 var(--mono);color:var(--apagado)}
 
 /* ====================================================== continue */
 .continue{position:relative;margin-top:120px;padding:96px 0 0;overflow:hidden;isolation:isolate;text-align:center;background:linear-gradient(#0b0518,#160534 48%,#2a0b46 62%,#1a0630 62%,var(--ink))}
-.continue .sol{top:auto;bottom:38%;width:min(380px,70vw);margin-left:calc(min(380px,70vw)/-2);transform:translateY(50%);-webkit-mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%);mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%)}
-.continue .horizonte{bottom:38%}
-.continue .chao{top:62%}
+.continue .sol{top:auto;bottom:150px;width:min(380px,70vw);margin-left:calc(min(380px,70vw)/-2);transform:translateY(50%);-webkit-mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%);mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%)}
+.continue .horizonte{bottom:150px}
+.continue .chao{top:calc(100% - 150px)}
 .continue .wrap{position:relative;z-index:2}
 .contador{font:900 clamp(30px,5vw,56px)/1 var(--orb);letter-spacing:.06em;color:var(--texto);text-shadow:0 0 20px rgb(255 255 255/.3)}
 .contador span{display:inline-block;min-width:1.3ch;color:var(--magenta);text-shadow:0 0 22px var(--magenta);font-variant-numeric:tabular-nums}
@@ -334,7 +343,7 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 .contato strong{display:block;font:700 17px/1.2 var(--raj);overflow-wrap:anywhere}
 .contato.cheio{background:var(--verde);border-color:var(--verde);box-shadow:0 0 30px rgb(57 255 136/.6)}
 .contato.cheio .ico,.contato.cheio small,.contato.cheio strong{color:var(--ink);filter:none}
-.rodape{position:relative;z-index:2;padding:200px 0 34px;font:400 13px/1.6 var(--mono);letter-spacing:.14em;color:var(--suave)}
+.rodape{position:relative;z-index:2;padding:230px 0 34px;text-shadow:0 2px 6px #000;font:400 13px/1.6 var(--mono);letter-spacing:.14em;color:var(--suave)}
 .rodape p{margin:0}
 .rodape p+p{letter-spacing:.02em;color:var(--apagado)}
 
@@ -354,22 +363,28 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
   .wrap{padding:0 18px}
   .menu li:not(:last-child){display:none}
   .luzes{display:none}
-  .gabinete{padding-top:12px}
+  .gabinete{padding-top:8px}
   .tela{margin:0 10px;border-radius:24px/20px;min-height:0}
-  .tela-conteudo{padding:64px 18px 34px}
+  .tela-conteudo{padding:50px 16px 22px}
+  .chamada{font-size:24px}
+  .oferta{font-size:16.5px;line-height:1.45}
   .hud{top:16px;left:18px;right:18px;font-size:11px;letter-spacing:.14em}
   .hud .some{display:none}
-  .sol{top:9%;width:62vw;margin-left:-31vw}
-  .chamada{margin-top:26px}
+  .tela .sol{top:auto;bottom:34%;width:58vw;margin-left:-29vw;transform:translateY(50%);-webkit-mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%);mask:linear-gradient(#000 25%,transparent 25% 29%,#000 29% 36%,transparent 36% 42%,#000 42% 50%,transparent 50%)}
+  .tela .montanhas{opacity:.45}
+  .oferta{padding:10px 12px;border-radius:12px;background:rgb(11 5 24/.62)}
+  .chamada{margin-top:18px}
+  .missao{margin-top:16px;padding:10px 14px}
   .missao{flex-direction:column;align-items:flex-start;gap:6px}
   .deck-palco{padding:0 10px}
-  .deck{transform:rotateX(16deg);grid-template-columns:1fr;gap:22px;padding:24px 16px 30px}
+  .deck{transform:rotateX(16deg);grid-template-columns:1fr;gap:16px;padding:18px 14px 22px}
+  .bt .tampa{width:54px}
   .manche{display:none}
   .botoes{gap:8px}
   .bt{font-size:10.5px;gap:10px}
   .bt .tecla{display:none}
   .start{flex-direction:row;justify-content:center}
-  .start .tampa{width:100%;max-width:340px;flex-direction:row;gap:12px}
+  .start .tampa{width:100%;max-width:340px;height:52px;flex-direction:row;gap:12px}
   .start > span:last-child{display:none}
   .dica-teclas{display:none}
   section{padding-top:88px}
@@ -394,7 +409,7 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lu-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol><symbol id="lu-bot" viewBox="0 0 24 24"><path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" /></symbol><symbol id="lu-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></symbol><symbol id="lu-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="lu-clapperboard" viewBox="0 0 24 24"><path d="m12.296 3.464 3.02 3.956" /><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m6.18 5.276 3.1 3.899" /></symbol><symbol id="lu-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></symbol><symbol id="lu-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></symbol><symbol id="lu-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1" /><rect width="7" height="5" x="14" y="3" rx="1" /><rect width="7" height="9" x="14" y="12" rx="1" /><rect width="7" height="5" x="3" y="16" rx="1" /></symbol><symbol id="lu-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="lu-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol><symbol id="lu-pizza" viewBox="0 0 24 24"><path d="m12 14-1 1" /><path d="m13.75 18.25-1.25 1.42" /><path d="M17.775 5.654a15.68 15.68 0 0 0-12.121 12.12" /><path d="M18.8 9.3a1 1 0 0 0 2.1 7.7" /><path d="M21.964 20.732a1 1 0 0 1-1.232 1.232l-18-5a1 1 0 0 1-.695-1.232A19.68 19.68 0 0 1 15.732 2.037a1 1 0 0 1 1.232.695z" /></symbol><symbol id="lu-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="lu-plug" viewBox="0 0 24 24"><path d="M12 22v-5" /><path d="M15 8V2" /><path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z" /><path d="M9 8V2" /></symbol><symbol id="lu-rocket" viewBox="0 0 24 24"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></symbol><symbol id="lu-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3" /><path d="M8.12 8.12 12 12" /><path d="M20 4 8.12 15.88" /><circle cx="6" cy="18" r="3" /><path d="M14.8 14.8 20 20" /></symbol><symbol id="lu-send" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></symbol><symbol id="si-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="si-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="si-tiktok" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol><symbol id="si-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol><symbol id="si-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol><symbol id="linkedin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 1h14a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4V5a4 4 0 0 1 4-4zm.6 8.5a.6.6 0 0 0-.6.6v7.8a.6.6 0 0 0 .6.6h1.8a.6.6 0 0 0 .6-.6v-7.8a.6.6 0 0 0-.6-.6zM6.5 4.5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zm4 5v9h3v-4.7c0-1.1.7-1.9 1.8-1.9s1.4.8 1.4 1.9v4.7h3v-5.3c0-2.5-.9-4-3.3-4-1.4 0-2.5.7-3 1.6V9.5z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lu-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></symbol><symbol id="lu-bot" viewBox="0 0 24 24"><path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" /></symbol><symbol id="lu-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></symbol><symbol id="lu-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="lu-clapperboard" viewBox="0 0 24 24"><path d="m12.296 3.464 3.02 3.956" /><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><path d="m6.18 5.276 3.1 3.899" /></symbol><symbol id="lu-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></symbol><symbol id="lu-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></symbol><symbol id="lu-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1" /><rect width="7" height="5" x="14" y="3" rx="1" /><rect width="7" height="9" x="14" y="12" rx="1" /><rect width="7" height="5" x="3" y="16" rx="1" /></symbol><symbol id="lu-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="lu-pizza" viewBox="0 0 24 24"><path d="m12 14-1 1" /><path d="m13.75 18.25-1.25 1.42" /><path d="M17.775 5.654a15.68 15.68 0 0 0-12.121 12.12" /><path d="M18.8 9.3a1 1 0 0 0 2.1 7.7" /><path d="M21.964 20.732a1 1 0 0 1-1.232 1.232l-18-5a1 1 0 0 1-.695-1.232A19.68 19.68 0 0 1 15.732 2.037a1 1 0 0 1 1.232.695z" /></symbol><symbol id="lu-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="lu-plug" viewBox="0 0 24 24"><path d="M12 22v-5" /><path d="M15 8V2" /><path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z" /><path d="M9 8V2" /></symbol><symbol id="lu-rocket" viewBox="0 0 24 24"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></symbol><symbol id="lu-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3" /><path d="M8.12 8.12 12 12" /><path d="M20 4 8.12 15.88" /><circle cx="6" cy="18" r="3" /><path d="M14.8 14.8 20 20" /></symbol><symbol id="lu-send" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></symbol><symbol id="si-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="si-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="si-tiktok" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol><symbol id="si-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol><symbol id="si-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol><symbol id="linkedin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 1h14a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4V5a4 4 0 0 1 4-4zm.6 8.5a.6.6 0 0 0-.6.6v7.8a.6.6 0 0 0 .6.6h1.8a.6.6 0 0 0 .6-.6v-7.8a.6.6 0 0 0-.6-.6zM6.5 4.5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zm4 5v9h3v-4.7c0-1.1.7-1.9 1.8-1.9s1.4.8 1.4 1.9v4.7h3v-5.3c0-2.5-.9-4-3.3-4-1.4 0-2.5.7-3 1.6V9.5z"/></symbol></svg>
 <a class="sr" href="#fases">Pular para os projetos</a>
 
 <header class="letreiro">
@@ -446,7 +461,7 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
 <section id="fases">
   <div class="wrap">
-    <div class="titulo surge"><span class="rotulo">SELEÇÃO DE FASES</span><hr></div>
+    <div class="titulo surge" aria-hidden="true"><hr></div>
     <h2 class="surge">Coisas que eu já <em>coloquei no ar</em></h2>
     <p class="lead surge">Cada fase é um projeto real dos meus repositórios. Nada de mockup genérico: é o que o sistema faz, com o que ele foi feito e o que ele resolve. Projetos de clientes aparecem <strong>sem o nome da empresa</strong>.</p>
 
@@ -456,13 +471,13 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
         <article class="fase surge" id="fase-hub" style="--c:var(--magenta)" data-nome="UkeZaraa Hub">
           <div class="info">
-            <div class="num">FASE 01 · CHEFÃO</div>
+            
             <h3 class="cromo">UkeZaraa Hub</h3>
-            <p class="tipo">Estúdio de publicação e agendamento · projeto próprio</p>
+            <p class="tipo">Chefão · estúdio de publicação e agendamento · projeto próprio</p>
             <p>Sobe um vídeo uma vez e o Hub publica no <strong>TikTok</strong>, no <strong>Instagram</strong> (Reels, feed, carrossel e Stories) e no <strong>YouTube Shorts</strong>, na hora ou agendado. Tem um <strong>servidor MCP com login OAuth</strong>: dá pra pedir ao Claude, em conversa, "agenda a parte 5 pra sexta às 11h", e ele agenda.</p>
             <ul class="stats">
               <li><b>3</b><span>redes num envio só</span></li>
-              <li><b>9</b><span>ferramentas MCP para a IA</span></li>
+              <li><b>12</b><span>ferramentas MCP para a IA</span></li>
               <li><b>5 min</b><span>despertador que publica sozinho</span></li>
             </ul>
             <ul class="chips"><li class="chip">NEXT.JS 16</li><li class="chip">REACT 19</li><li class="chip">SUPABASE</li><li class="chip">CLOUDFLARE R2</li><li class="chip">MCP + OAUTH</li></ul>
@@ -476,14 +491,14 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
               <div class="barra"><i></i><i></i><i></i><span>hub / estúdio</span></div>
               <div class="hub-demo">
                 <div class="redes" id="redes">
-                  <div class="rede" style="--c:var(--ciano)"><svg class="ico m" aria-hidden="true"><use href="#si-tiktok"/></svg>TikTok<span class="st">na fila</span></div>
-                  <div class="rede" style="--c:var(--magenta)"><svg class="ico m" aria-hidden="true"><use href="#si-instagram"/></svg>Instagram<span class="st">na fila</span></div>
-                  <div class="rede" style="--c:var(--vermelho)"><svg class="ico m" aria-hidden="true"><use href="#si-youtube"/></svg>YouTube<span class="st">na fila</span></div>
-                  <button class="btn cheio" id="publicar" type="button"><svg class="ico t" aria-hidden="true"><use href="#lu-send"/></svg>Simular publicação</button>
+                  <div class="rede" style="--c:var(--ciano)"><svg class="ico m" aria-hidden="true"><use href="#si-tiktok"/></svg>TikTok<span class="st">conectado</span></div>
+                  <div class="rede" style="--c:var(--magenta)"><svg class="ico m" aria-hidden="true"><use href="#si-instagram"/></svg>Instagram<span class="st">conectado</span></div>
+                  <div class="rede" style="--c:var(--vermelho)"><svg class="ico m" aria-hidden="true"><use href="#si-youtube"/></svg>YouTube<span class="st">conectado</span></div>
+                  <button class="btn cheio" id="publicar" type="button"><svg class="ico t" aria-hidden="true"><use href="#lu-send"/></svg>Simular agendamento</button>
                 </div>
                 <div class="mcp" aria-live="polite">
                   <span class="eu">agenda a parte 5 pra sexta às 11h no TikTok e no YouTube</span>
-                  <span class="ia" id="resposta-mcp">listando contas… pegando o vídeo na biblioteca…</span>
+                  <span class="ia" id="resposta-mcp">aperte "Simular agendamento"</span>
                 </div>
                 <div class="mini-cal" id="mini-cal" aria-label="Agenda de dezembro, exemplo"></div>
               </div>
@@ -494,9 +509,9 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
         <article class="fase inverte surge" id="fase-crm" style="--c:var(--verde)" data-nome="CRM com IA">
           <div class="info">
-            <div class="num">FASE 02 · MÁQUINA DE VENDAS</div>
+            
             <h3>CRM com IA no WhatsApp</h3>
-            <p class="tipo">CRM da Ascend Digital · projeto próprio</p>
+            <p class="tipo">Máquina de vendas · CRM da Ascend Digital · projeto próprio</p>
             <p>Um CRM inteiro feito sob medida: <strong>atendente de IA</strong> no WhatsApp oficial da Meta e por QR Code, <strong>IA no Direct do Instagram</strong> levando o lead pro WhatsApp, <strong>funil de vendas</strong>, <strong>prospecção no Google Maps</strong> por nicho e cidade com nota de potencial, agente de conteúdo para redes e piloto automático de ofertas.</p>
             <ul class="stats">
               <li><b>12</b><span>funções no servidor (edge functions)</span></li>
@@ -512,7 +527,7 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
           <div class="demo">
             <div class="vidro">
               <div class="barra"><i></i><i></i><i></i><span>crm / atendimentos</span></div>
-              <div class="chat" id="chat" aria-live="polite"></div>
+              <div class="chat" id="chat" aria-live="polite"><div class="msg cli">Oi! Vi o anúncio. Vocês fazem site pra barbearia?</div></div>
               <div class="funil" aria-hidden="true"><div>NOVO<span class="cartao" data-etapa="0">Lead do Instagram</span></div><div>QUALIFICADO</div><div>PROPOSTA</div><div>FECHADO</div></div>
             </div>
             <p class="aviso">Conversa de exemplo, para mostrar o fluxo. Sem dados de clientes.</p>
@@ -521,9 +536,9 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
         <article class="fase surge" id="fase-termica" style="--c:var(--ciano)" data-nome="Engenharia térmica">
           <div class="info">
-            <div class="num">FASE 03 · CLIENTE</div>
+            
             <h3>Site 3D para engenharia térmica</h3>
-            <p class="tipo">Renovação de site · empresa de instalações em prédios</p>
+            <p class="tipo">Cliente · renovação de site · empresa de instalações em prédios</p>
             <p>O site não mostra fachada: mostra <strong>o que a empresa instala por dentro do prédio</strong>. A abertura é um <strong>modelo 3D interativo</strong> do edifício, e cada sistema aparece onde é instalado: pressurização da escada, detecção nos halls, exaustão e ar-condicionado. Ligue e desligue cada sistema na demonstração.</p>
             <ul class="chips"><li class="chip">MODELO 3D</li><li class="chip">HTML ÚNICO, SEM BUILD</li><li class="chip">CONCEITO "ENGENHARIA QUE RESPIRA"</li></ul>
           </div>
@@ -539,9 +554,9 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
         <article class="fase inverte surge" id="fase-locais" style="--c:var(--violeta)" data-nome="Negócios locais">
           <div class="info">
-            <div class="num">FASE 04 · CLIENTES</div>
+            
             <h3>Negócios locais com IA no balcão</h3>
-            <p class="tipo">Barbearia e hamburgueria/pizzaria · Grande São Paulo</p>
+            <p class="tipo">Clientes · barbearia e hamburgueria/pizzaria · Grande São Paulo</p>
             <p>Pacote completo para quem vive de agenda e pedido: <strong>landing page</strong> que abre rápido no celular, <strong>identidade visual</strong>, logo vetorizada a partir da arte do cliente, selo <strong>"Aberto agora"</strong> calculado pelo horário de Brasília e o <strong>roteiro do atendente de IA</strong> que responde no WhatsApp.</p>
             <ul class="chips"><li class="chip">LANDING PAGE</li><li class="chip">IDENTIDADE VISUAL</li><li class="chip">ATENDENTE IA</li><li class="chip">GOOGLE MAPS</li></ul>
           </div>
@@ -549,14 +564,16 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
             <div class="vidro">
               <div class="barra"><i></i><i></i><i></i><span>no celular do cliente</span></div>
               <div class="celulares" aria-hidden="true">
-                <div class="cel"><div class="t">
-                  <div class="topo-cel"><svg class="ico t" style="margin:0 auto 10px;font-size:28px;color:var(--violeta)"><use href="#lu-scissors"/></svg><b>BARBEARIA</b><small>corte · barba · sobrancelha</small><span class="bt-cel">Agendar no WhatsApp</span></div>
-                  <span class="linha-cel"></span><span class="linha-cel curta"></span>
+                <div class="cel" style="--c:var(--violeta)"><div class="tela-cel">
+                  <div class="cab-cel"><svg class="ico t"><use href="#lu-scissors"/></svg>BARBEARIA</div>
+                  <div class="heroi"><svg class="ico t"><use href="#lu-scissors"/></svg><b>corte · barba · sobrancelha</b></div>
+                  <div class="corpo-cel"><span class="bt-cel">Agendar no WhatsApp</span></div>
                   <div class="zap"><span class="z1">tem horário amanhã?</span><span class="z2">Tem sim! 10h ou 15h30. Qual fica melhor?</span></div>
                 </div></div>
-                <div class="cel"><div class="t">
-                  <div class="topo-cel"><svg class="ico t" style="margin:0 auto 10px;font-size:28px;color:var(--vermelho)"><use href="#lu-pizza"/></svg><b>HAMBURGUERIA</b><small>rodízio · pizza · delivery</small><span class="selo" id="selo">calculando…</span></div>
-                  <span class="linha-cel"></span><span class="linha-cel curta"></span>
+                <div class="cel" style="--c:var(--vermelho)"><div class="tela-cel">
+                  <div class="cab-cel"><svg class="ico t"><use href="#lu-pizza"/></svg>HAMBURGUERIA</div>
+                  <div class="heroi"><svg class="ico t"><use href="#lu-pizza"/></svg><b>rodízio · pizza · delivery</b></div>
+                  <div class="corpo-cel"><span class="selo" id="selo">calculando…</span><span class="bt-cel">Pedir no WhatsApp</span></div>
                   <div class="zap"><span class="z1">vcs entregam aqui?</span><span class="z2">Entregamos! Me passa o bairro que eu confiro a taxa.</span></div>
                 </div></div>
               </div>
@@ -567,9 +584,9 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
         <article class="fase surge" id="fase-canal" style="--c:var(--amarelo)" data-nome="Canal UkeZaraa">
           <div class="info">
-            <div class="num">FASE 05 · BÔNUS</div>
+            
             <h3>O canal UkeZaraa</h3>
-            <p class="tipo">Histórias animadas · TikTok, Reels e Shorts</p>
+            <p class="tipo">Bônus · histórias animadas · TikTok, Reels e Shorts</p>
             <p>Eu também crio conteúdo: o <strong>UkeZaraa</strong> é meu canal de histórias animadas, como a série <strong>Fome Herdada</strong> (Renasci como Aranha). Foi para publicar esses episódios que eu construí o Hub, então cada ferramenta que eu entrego para criadores eu uso no meu próprio canal.</p>
             <ul class="chips"><li class="chip">ROTEIRO</li><li class="chip">ANIMAÇÃO</li><li class="chip">PUBLICAÇÃO AGENDADA</li></ul>
           </div>
@@ -593,7 +610,7 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
 <section id="power-ups">
   <div class="wrap">
-    <div class="titulo surge"><span class="rotulo">INVENTÁRIO</span><hr></div>
+    <div class="titulo surge" aria-hidden="true"><hr></div>
     <h2 class="surge">Power-ups que eu <em>já uso em produção</em></h2>
     <p class="lead surge">Sem barrinha de porcentagem: cada habilidade aparece junto do projeto em que ela está rodando.</p>
     <div class="cartuchos" id="cartuchos"></div>
@@ -602,7 +619,7 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
 <section id="metodo">
   <div class="wrap">
-    <div class="titulo surge"><span class="rotulo">COMO EU TRABALHO</span><hr></div>
+    <div class="titulo surge" aria-hidden="true"><hr></div>
     <h2 class="surge">Do papo no WhatsApp <em>ao sistema no ar</em></h2>
     <ol class="passos surge">
       <li style="--c:var(--ciano)"><h3>Conversa</h3><p>Você me conta o problema do jeito que ele acontece no dia a dia. Eu volto com o que dá pra resolver e quanto custa.</p></li>
@@ -615,7 +632,7 @@ h2 em{font-style:normal;color:var(--magenta);text-shadow:0 0 18px rgb(255 43 214
 
 <section id="creditos">
   <div class="wrap">
-    <div class="titulo surge"><span class="rotulo">CRÉDITOS</span><hr></div>
+    <div class="titulo surge" aria-hidden="true"><hr></div>
     <h2 class="surge">Escolha <em>sua ficha</em></h2>
     <p class="lead surge">Preço claro, sem letra miúda. A implantação é paga uma vez e a mensalidade cobre hospedagem, manutenção e ajustes.</p>
     <div class="fichas" id="fichas"></div>
@@ -678,9 +695,11 @@ function escolhe(i){
 }
 function aperta(el){ el.classList.add("apertado"); setTimeout(() => el.classList.remove("apertado"), 160); }
 botoes.addEventListener("click", e => { const b = e.target.closest(".bt"); if (b) escolhe(+b.dataset.i); });
+let gabineteVisivel = true;
+new IntersectionObserver(([en]) => { gabineteVisivel = en.intersectionRatio > .35; }, {threshold:[0, .35, 1]}).observe(document.querySelector(".gabinete"));
 document.addEventListener("keydown", e => {
-  if (e.metaKey || e.ctrlKey || e.altKey || /input|textarea|select/i.test(e.target.tagName)) return;
-  if (/^[1-4]$/.test(e.key)) { const b = botoes.querySelectorAll(".bt")[+e.key - 1]; aperta(b.querySelector(".tampa") ? b : b); escolhe(+e.key - 1); }
+  if (!gabineteVisivel || e.metaKey || e.ctrlKey || e.altKey || /^(input|textarea|select|button|a)$/i.test(e.target.tagName)) return;
+  if (/^[1-4]$/.test(e.key)) { const b = botoes.querySelectorAll(".bt")[+e.key - 1]; aperta(b); escolhe(+e.key - 1); }
   if (e.key === "Enter" && e.target === document.body) { aperta(start); window.open(start.href, "_blank", "noopener"); }
 });
 escolhe(0);
@@ -730,14 +749,19 @@ for (let d = 1; d <= 26; d++) g += `<span data-d="${d}" class="${POSTS[d] ? "pos
 cal.innerHTML = g;
 const redes = [...document.querySelectorAll("#redes .rede")], resposta = document.getElementById("resposta-mcp");
 let rodando = false;
+const ALVO = [0, 2]; // TikTok e YouTube, como no pedido
+function fimHub(){
+  redes.forEach((r, i) => { const alvo = ALVO.includes(i); r.classList.toggle("ok", alvo); r.querySelector(".st").textContent = alvo ? "agendado 18/12" : "conectado"; });
+  resposta.innerHTML = "<b>agendado</b> · sexta, 18/12 às 11h · TikTok e YouTube";
+  const d = cal.querySelector('[data-d="18"]'); d.classList.add("post", "novo");
+}
 function publica(){
   if (rodando) return; rodando = true;
-  redes.forEach(r => { r.classList.remove("ok"); r.querySelector(".st").textContent = "na fila"; });
-  cal.querySelector('[data-d="18"]').classList.remove("novo","post");
-  resposta.textContent = "listando contas… pegando o vídeo na biblioteca…";
-  redes.forEach((r, i) => setTimeout(() => { r.querySelector(".st").textContent = "enviando…"; }, 300 + i * 500));
-  redes.forEach((r, i) => setTimeout(() => { r.classList.add("ok"); r.querySelector(".st").textContent = "publicado"; }, 900 + i * 500));
-  setTimeout(() => { resposta.innerHTML = "<b>agendado</b> · sexta, 18/12 às 11h · TikTok e YouTube"; const d = cal.querySelector('[data-d="18"]'); d.classList.add("post","novo"); rodando = false; }, 2600);
+  redes.forEach(r => { r.classList.remove("ok"); r.querySelector(".st").textContent = "conectado"; });
+  cal.querySelector('[data-d="18"]').classList.remove("novo", "post");
+  resposta.textContent = "listando contas… pegando a parte 5 na biblioteca…";
+  ALVO.forEach((i, k) => setTimeout(() => { redes[i].querySelector(".st").textContent = "agendando…"; }, 500 + k * 500));
+  setTimeout(() => { fimHub(); rodando = false; }, 2000);
 }
 document.getElementById("publicar").addEventListener("click", publica);
 
@@ -804,11 +828,11 @@ cartuchos.innerHTML = CARTUCHOS.map(k => `<article class="cartucho surge" style=
 /* ---------------- créditos */
 const FICHAS = [
   {c:"var(--magenta)", nome:"Site Essencial", para:"Pra quem precisa aparecer no Google e receber cliente no WhatsApp.", valor:"R$ 450", mensal:"+ R$ 79,90/mês", itens:["Site rápido, pronto pro celular","Botão direto pro WhatsApp","Hospedagem e ajustes no mês"]},
-  {c:"var(--ciano)", nome:"Automação", para:"Pra quem perde venda porque demora pra responder.", valor:"R$ 900", desde:true, mensal:"+ R$ 129,90/mês", tag:"MAIS PEDIDO", itens:["Atendente de IA no WhatsApp","Funil no CRM","Integrações com o que você já usa"]},
+  {c:"var(--ciano)", nome:"Automação", para:"Pra quem perde venda porque demora pra responder.", valor:"R$ 900", desde:true, mensal:"+ R$ 129,90/mês", itens:["Atendente de IA no WhatsApp","Funil no CRM","Integrações com o que você já usa"]},
   {c:"var(--violeta)", nome:"Dashboard de KPIs", para:"Pra quem quer enxergar vendas, equipe e operação numa tela.", valor:"R$ 1.200", desde:true, mensal:"+ R$ 159,90/mês", itens:["Painel sob medida","Dados das suas planilhas e sistemas","Atualização automática"]},
-  {c:"var(--verde)", nome:"Ascend Completo", para:"Site, automação e painel juntos, com prioridade.", valor:"R$ 997", mensal:"+ R$ 249,90/mês · ou R$ 2.397/ano", itens:["Tudo dos outros planos","Prioridade nos ajustes","Plano anual com desconto"]},
+  {c:"var(--verde)", nome:"Ascend Completo", para:"Site, automação e painel juntos, com prioridade.", valor:"R$ 997", tag:"MAIS ESCOLHIDO", mensal:"+ R$ 249,90/mês · ou R$ 2.397/ano", itens:["Tudo dos outros planos","Prioridade nos ajustes","Plano anual com desconto"]},
 ];
-document.getElementById("fichas").innerHTML = FICHAS.map(f => `<article class="ficha surge${f.tag ? " destaque" : ""}" style="--c:${f.c}">${f.tag ? `<span class="tag">${f.tag}</span>` : ""}<span class="moeda" aria-hidden="true">1UP</span><h3>${f.nome}</h3><p class="para">${f.para}</p><p class="valor">${f.desde ? "<small>A PARTIR DE</small>" : "<small>IMPLANTAÇÃO</small>"}${f.valor}</p><p class="mensal">${f.mensal}</p><ul>${f.itens.map(i => `<li>${ico("lu-check")}<span>${i}</span></li>`).join("")}</ul><a class="btn${f.tag ? " cheio" : ""}" href="${linkZap(`Oi Kaique! Vi seu site e quero saber mais do plano ${f.nome}.`)}">${ico("lu-message-circle")}Quero esse</a></article>`).join("");
+document.getElementById("fichas").innerHTML = FICHAS.map(f => `<article class="ficha surge${f.tag ? " destaque" : ""}" style="--c:${f.c}">${f.tag ? `<span class="tag">${f.tag}</span>` : ""}<span class="moeda" aria-hidden="true">1UP</span><h3>${f.nome}</h3><p class="para">${f.para}</p><p class="valor">${f.desde ? "<small>A PARTIR DE</small>" : "<small>IMPLANTAÇÃO</small>"}${f.valor}</p><p class="mensal">${f.mensal}</p><ul>${f.itens.map(i => `<li>${ico("lu-check")}<span>${i}</span></li>`).join("")}</ul><a class="btn fenda${f.tag ? " cheio" : ""}" href="${linkZap(`Oi Kaique! Vi seu site e quero saber mais do plano ${f.nome}.`)}" aria-label="Quero o plano ${f.nome}, falar no WhatsApp"><span class="slot" aria-hidden="true"></span>Inserir ficha</a></article>`).join("");
 document.querySelectorAll(".fichas .surge, .cartuchos .surge").forEach(el => { if (semMovimento || !("IntersectionObserver" in window)) el.classList.add("visivel"); });
 if (!semMovimento && "IntersectionObserver" in window) { const o2 = new IntersectionObserver(ents => ents.forEach(en => { if (en.isIntersecting) { en.target.classList.add("visivel"); o2.unobserve(en.target); } }), {threshold:.12}); document.querySelectorAll(".fichas .surge, .cartuchos .surge").forEach(el => o2.observe(el)); }
 inclina(".cartucho", 10); inclina(".ficha", 10); inclina(".demo .vidro", 7);
@@ -824,7 +848,7 @@ const autoplay = new IntersectionObserver(ents => ents.forEach(en => {
   if (en.target.id === "fase-crm") rodaChat();
   autoplay.unobserve(en.target);
 }), {threshold:.35});
-if (semMovimento) { ROTEIRO.forEach(([q, t]) => { const el = document.createElement("div"); el.className = "msg " + q; el.textContent = t; chat.appendChild(el); }); colunas[2].appendChild(cartao); }
+if (semMovimento) { chat.innerHTML = ""; ROTEIRO.forEach(([q, t]) => { const el = document.createElement("div"); el.className = "msg " + q; el.textContent = t; chat.appendChild(el); }); colunas[2].appendChild(cartao); fimHub(); }
 else { autoplay.observe(document.getElementById("fase-hub")); autoplay.observe(document.getElementById("fase-crm")); }
 }
 </script>
