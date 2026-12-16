@@ -1,5 +1,15 @@
 # Vídeo LinkedIn · Automação com IA
 
+Duas versões com o mesmo roteiro e os mesmos tempos:
+
+| Versão | Arquivo | Visual |
+| --- | --- | --- |
+| **Pro / editorial** | `out/linkedin-automacao-pro.mp4` | Fundo papel claro, Inter + Instrument Serif itálico, um verde só, cards com sombra suave, mockup de celular realista, trilha de piano elétrico. Projetos: `hyperframes/hook-pro` + `remotion/src/pro` (composição `MainPro`), `audio/make_audio_pro.py` |
+| Synthwave neon | `out/linkedin-automacao.mp4` | Identidade do perfil (neon, Orbitron). Detalhes abaixo |
+
+Transições da versão pro: cortina (o quadro verde sobe), push-in, slide horizontal com desfoque, cover (a cena seguinte sobe por cima) e abertura em círculo para o fechamento escuro. O disco verde que fecha o gancho no HyperFrames é o mesmo quadro que abre o Remotion.
+
+
 Vídeo de 34 s (1080×1350, 4:5) feito com **HyperFrames** (gancho) + **Remotion** (parte principal) + trilha sintetizada.
 
 | Trecho | Ferramenta | O que acontece |
@@ -13,7 +23,7 @@ Transições (Remotion, CSS próprio): zoom-through, whip vertical com motion bl
 
 ```bash
 cd remotion && npm i && cd ../hyperframes && npm i && cd ..
-./build.sh          # renderiza os dois, gera a trilha e junta tudo em out/linkedin-automacao.mp4
+./build.sh          # as duas versões (ou ./build.sh pro / ./build.sh neon)
 ```
 
 - Editar o Remotion ao vivo: `cd remotion && npm run studio`

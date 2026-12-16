@@ -3,3 +3,7 @@ node_modules/
 out/hook.mp4
 out/main.mp4
 audio/trilha.wav
+out/hook-pro.mp4
+out/main-pro.mp4
+audio/trilha-pro.wav
+audio/__pycache__/

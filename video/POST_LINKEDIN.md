@@ -1,7 +1,11 @@
 # Post LinkedIn · Agente de IA no WhatsApp
 
-**Vídeo:** `out/linkedin-automacao.mp4` (1080×1350, 4:5, 34 s, com trilha)
-**Capa:** `out/capa.jpg`
+Duas versões do mesmo vídeo (1080×1350, 4:5, 34 s, com trilha):
+
+- **Pro / editorial (recomendada):** `out/linkedin-automacao-pro.mp4` · capa `out/linkedin-automacao-pro-capa.jpg`
+- **Synthwave neon:** `out/linkedin-automacao.mp4` · capa `out/linkedin-automacao-capa.jpg`
+
+A legenda abaixo serve para as duas. Para a versão pro, existe uma legenda mais sóbria no fim deste arquivo.
 
 ---
 
@@ -59,3 +63,34 @@ Quem comentar "IA" recebe no privado um exemplo do fluxo completo (n8n + WhatsAp
 - Escolha `out/capa.jpg` como miniatura.
 - Melhor janela: terça a quinta, 8h–10h ou 12h–13h (Brasília).
 - Responda todo comentário na primeira hora: é o que mais empurra o alcance.
+
+---
+
+## Legenda sóbria (combina com a versão pro)
+
+23:47. Dezessete mensagens sem resposta. Uma delas: "Deixa, vou fechar com outro."
+
+Todo negócio que atende pelo WhatsApp perde clientes assim, fora do horário comercial.
+
+O que eu construo para resolver isso é um agente de IA que:
+
+→ responde na hora, em linguagem natural (OpenAI ou Claude)
+→ consulta a agenda, oferece horários e confirma
+→ envia lembrete e faz o follow-up, reduzindo faltas
+→ passa a conversa para uma pessoa quando o caso exige
+
+Por trás: n8n orquestrando o fluxo, API oficial do WhatsApp, Node.js e Supabase guardando o histórico de cada cliente.
+
+O ponto mais importante não é a IA responder tudo. É saber quando não responder.
+
+Se fizer sentido para o seu negócio, comente "IA" que eu explico como funcionaria no seu caso.
+
+—
+
+11:47 PM. Seventeen unanswered messages. One of them: "Never mind, I'll book somewhere else."
+
+I build AI agents that answer on WhatsApp instantly, book appointments, send reminders and hand the conversation to a person when it matters. The key isn't answering everything. It's knowing when not to.
+
+Comment "AI" and I'll walk you through how it would work for your business.
+
+#inteligenciaartificial #automacao #whatsapp #n8n #ia #ai

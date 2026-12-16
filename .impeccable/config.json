@@ -80,6 +80,18 @@
         ],
         "createdAt": "2026-12-15T17:23:45.177Z",
         "reason": "Pedido do usuário: voltar o synthwave total do perfil antigo (brilho neon, título cromado, animações)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "inter",
+        "createdAt": "2026-12-16T10:27:31.973Z",
+        "reason": "Pro/mature video version the user requested, deliberately outside the synthwave system"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "instrument serif",
+        "createdAt": "2026-12-16T10:27:31.981Z",
+        "reason": "Pro/mature video version the user requested, deliberately outside the synthwave system"
       }
     ]
   }
