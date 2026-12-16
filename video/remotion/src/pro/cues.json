@@ -181,7 +181,7 @@
     "sendComment": 96
   },
   "voice": {
-    "_doc": "Narrator lines (Fish Audio, voice NARRADOR d0a1020822f64d07905bd4f4cb37fba9, model s3-pro). 'at' = absolute seconds in the final video; 'speed' = pitch-preserving tempo applied before mixing.",
+    "_doc": "Narrator lines (Fish Audio, voice NARRADOR d0a1020822f64d07905bd4f4cb37fba9, model s3-pro). 'at' = absolute seconds in the final video; 'speed' = pitch-preserving tempo applied before mixing. 'IA' is written as 'í-á' (normalize=false) so it is spoken as the two letters; after a vowel it needs <stress> and, in the CTA, commas, or it merges into the previous word ('comentaí').",
     "lines": [
       {
         "file": "fala1.mp3",
@@ -199,13 +199,13 @@
         "file": "fala3.mp3",
         "at": 6.6,
         "speed": 1.0,
-        "text": "Um agente de IA que atende, agenda e vende. Vinte e quatro horas por dia."
+        "text": "Um agente de í-á que atende, agenda e vende. Vinte e quatro horas por dia."
       },
       {
         "file": "fala4.mp3",
-        "at": 11.45,
+        "at": 11.62,
         "speed": 1.0,
-        "text": "O cliente pergunta. A IA responde na hora, oferece os horários e confirma. E já deixa o lembrete marcado."
+        "text": "O cliente pergunta. A <stress>í-á</stress> responde na hora, oferece os horários e confirma. E já deixa o lembrete marcado."
       },
       {
         "file": "fala5.mp3",
@@ -229,7 +229,7 @@
         "file": "fala8.mp3",
         "at": 36.0,
         "speed": 1.0,
-        "text": "Quer isso no seu negócio? Comenta IA, que eu te mostro."
+        "text": "Quer isso no seu negócio? Comenta, <stress>í-á</stress>, que eu te mostro."
       }
     ]
   }
