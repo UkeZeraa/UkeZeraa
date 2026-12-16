@@ -4,8 +4,14 @@ Duas versões com o mesmo roteiro e os mesmos tempos:
 
 | Versão | Arquivo | Visual |
 | --- | --- | --- |
-| **Pro / editorial** | `out/linkedin-automacao-pro.mp4` | Fundo papel claro, Inter + Instrument Serif itálico, um verde só, cards com sombra suave, mockup de celular realista, trilha de piano elétrico. Projetos: `hyperframes/hook-pro` + `remotion/src/pro` (composição `MainPro`), `audio/make_audio_pro.py` |
+| **Pro / editorial** | `out/linkedin-automacao-pro.mp4` | Fundo papel claro, Inter + Instrument Serif itálico, um verde só, mockup de celular realista, animação em cada elemento. Projetos: `hyperframes/hook-pro` + `remotion/src/pro` (composição `MainPro`), trilha `audio/trilhasonora.py` |
 | Synthwave neon | `out/linkedin-automacao.mp4` | Identidade do perfil (neon, Orbitron). Detalhes abaixo |
+
+### Versão pro: tempo, animação e som
+
+`remotion/src/pro/cues.json` é a fonte única dos tempos: as cenas do Remotion leem os quadros de lá e `audio/trilhasonora.py` também, então cada animação tem o seu som no quadro exato (tecla digitada, mensagem enviada, bolha recebida, chip tocado, slot da agenda preenchendo, check, sino, contador, clique). Os tempos do gancho estão espelhados à mão em `hyperframes/hook-pro/index.html`.
+
+`trilhasonora.py` é só numpy: piano elétrico FM, cordas Karplus-Strong, supersaw, bateria estilo 808, filtros com varredura, reverb estéreo por convolução, delay ping-pong, sidechain do bumbo, ducking sob os sons de interface, compressor e limitador. A bateria abre no gancho, fica filtrada durante a demo do chat (espaço para os sons do celular), volta cheia e sai no fechamento.
 
 Transições da versão pro: cortina (o quadro verde sobe), push-in, slide horizontal com desfoque, cover (a cena seguinte sobe por cima) e abertura em círculo para o fechamento escuro. O disco verde que fecha o gancho no HyperFrames é o mesmo quadro que abre o Remotion.
 

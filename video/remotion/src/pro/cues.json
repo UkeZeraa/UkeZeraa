@@ -1,0 +1,32 @@
+{
+  "_doc": "Single source of truth for timing. Remotion scenes read local frames from here; trilhasonora.py reads the same file. Hook times are seconds (mirrored by hand in hyperframes/hook-pro/index.html).",
+  "fps": 30,
+  "hookDur": 6.5,
+  "T": 16,
+  "scenes": [105, 225, 180, 165, 105, 150],
+  "hook": {
+    "notifs": [0.45, 0.95, 1.4, 1.8, 2.15],
+    "push": 2.4,
+    "tag": 2.55,
+    "swapOut": 3.3,
+    "h2Words": [3.6, 3.68, 3.76, 3.84],
+    "sozinho": 3.95,
+    "typing": 4.35,
+    "exit": 5.0,
+    "disc": 5.35,
+    "discEnd": 6.25
+  },
+  "p1": { "eyebrow": 2, "lines": [6, 14, 22], "icons": [10, 18, 26], "sweep": 34, "sub": 40, "ring": [44, 84] },
+  "p2": {
+    "type1": [4, 20], "send1": 22, "bubble1": 24,
+    "aiTyping1": [30, 54], "ai1": 56, "chips": [62, 66, 70],
+    "tapChip": 84, "bubble2": 90,
+    "aiTyping2": [98, 122], "ai2": 124,
+    "punch": [138, 150], "swap": 150,
+    "card": 160, "slotFill": 172, "check": 180, "bar": [182, 204], "bell": 200
+  },
+  "p3": { "title": [2, 8], "rows": [18, 36, 54, 72], "packet": [18, 90], "chips": [44, 48], "handoff": 112, "toggle": 128 },
+  "p4": { "title": [2, 8], "cards": [16, 21, 26, 31], "flowPulse": 30, "bars": 40, "siteClick": 78 },
+  "p5": { "count": [4, 28], "slash": 28, "line": [20, 44], "text": [30, 36], "dot": [40, 100], "ticks": [46, 54, 62, 70, 78, 86, 94] },
+  "p6": { "title": [4, 10], "line": [16, 40], "name": 22, "role": 28, "button": 44, "cursor": [50, 64], "click": 66, "comment": 76, "typeIA": [84, 90], "sendComment": 96 }
+}

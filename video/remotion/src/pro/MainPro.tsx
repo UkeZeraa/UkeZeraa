@@ -1,6 +1,6 @@
 import { linearTiming, TransitionSeries } from "@remotion/transitions";
 import { AbsoluteFill } from "remotion";
-import { MAIN_DURATION, SCENES, T } from "../Main";
+import cues from "./cues.json";
 import { Preload } from "../ui";
 import { Grain } from "./Grain";
 import { P1Title } from "./scenes/P1Title";
@@ -12,8 +12,10 @@ import { P6CTA } from "./scenes/P6CTA";
 import { P } from "./theme";
 import { circle, cover, curtain, pushIn, slide } from "./transitions";
 
-// Same scene lengths and seams as the synthwave cut, so the soundtrack events line up.
-export const PRO_DURATION = MAIN_DURATION;
+// Scene lengths and seams come from cues.json (shared with trilhasonora.py).
+const SCENES = cues.scenes;
+const T = cues.T;
+export const PRO_DURATION = SCENES.reduce((a, b) => a + b, 0) - T * (SCENES.length - 1);
 const timing = linearTiming({ durationInFrames: T });
 
 export const MainPro: React.FC = () => (

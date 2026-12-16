@@ -30,7 +30,15 @@
 
       #meta { position: absolute; left: 96px; right: 96px; top: 96px; display: flex; justify-content: space-between; align-items: center; font: 600 28px/1 "Inter", sans-serif; color: var(--ink-3); letter-spacing: -0.01em; }
       #pending { display: inline-flex; align-items: center; gap: 12px; padding: 12px 20px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--ink); font: 600 28px/1 "Inter", sans-serif; font-variant-numeric: tabular-nums; }
-      #pending i { width: 12px; height: 12px; border-radius: 50%; background: var(--loss); }
+      #pending i { position: relative; width: 12px; height: 12px; border-radius: 50%; background: var(--loss); }
+      #ring { position: absolute; left: -6px; top: -6px; width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--loss); opacity: 0; }
+      #countWrap { display: inline-block; overflow: hidden; height: 30px; vertical-align: -4px; }
+      #count { display: inline-block; }
+      .w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 6px; margin-bottom: -6px; }
+      .w > b { display: inline-block; font-weight: inherit; }
+      #typing { position: absolute; left: 96px; top: 470px; width: 150px; height: 84px; border-radius: 8px 42px 42px 42px; background: var(--green); display: flex; gap: 14px; align-items: center; justify-content: center; }
+      #typing span { width: 16px; height: 16px; border-radius: 50%; background: #fff; }
+      #typingLabel { position: absolute; left: 270px; top: 497px; font: 600 28px/1 "Inter", sans-serif; color: var(--green); }
 
       .head { position: absolute; left: 96px; right: 96px; top: 168px; }
       .line { display: block; overflow: hidden; padding-bottom: 6px; }
@@ -50,7 +58,7 @@
       .n.lost .msg { color: var(--loss); }
       #tag { position: absolute; right: 30px; bottom: 24px; padding: 10px 18px; border-radius: 999px; background: var(--loss); color: #fff; font: 700 28px/1 "Inter", sans-serif; letter-spacing: 0.01em; }
 
-      #disc { position: absolute; left: 540px; top: 675px; width: 2000px; height: 2000px; margin: -1000px 0 0 -1000px; border-radius: 50%; background: var(--green); }
+      #disc { position: absolute; left: 171px; top: 512px; width: 2700px; height: 2700px; margin: -1350px 0 0 -1350px; border-radius: 50%; background: var(--green); }
     </style>
   </head>
   <body>
@@ -59,15 +67,15 @@
 
       <div id="scene" class="clip" data-start="0" data-duration="6.5" data-track-index="1" data-layout-allow-overlap>
         <div id="cam">
-          <div id="meta"><span id="clock">Terça, 23:47</span><span id="pending"><i></i><span id="count">2</span>&nbsp;sem resposta</span></div>
+          <div id="meta"><span id="clock">Terça, 23:47</span><span id="pending"><i><em id="ring"></em></i><span id="countWrap"><span id="count">2</span></span>&nbsp;sem resposta</span></div>
 
           <div class="head" id="h1" data-layout-allow-overflow>
             <span class="line"><span>Seu WhatsApp</span></span>
             <span class="line"><span class="gray">nunca dorme.</span></span>
           </div>
           <div class="head" id="h2" data-layout-allow-overflow>
-            <span class="line"><span style="font-size:84px">E se ele respondesse</span></span>
-            <span class="line"><span class="serif">sozinho?</span></span>
+            <span class="line"><span style="font-size:84px"><span class="w"><b>E</b></span> <span class="w"><b>se</b></span> <span class="w"><b>ele</b></span> <span class="w"><b>respondesse</b></span></span></span>
+            <span class="line"><span class="serif" id="soz"><span class="w"><b>s</b></span><span class="w"><b>o</b></span><span class="w"><b>z</b></span><span class="w"><b>i</b></span><span class="w"><b>n</b></span><span class="w"><b>h</b></span><span class="w"><b>o</b></span><span class="w"><b>?</b></span></span></span>
           </div>
 
           <div id="stackWrap" data-layout-allow-overflow>
@@ -79,6 +87,8 @@
             <div class="n lost" id="n6"><div class="ic"><svg viewBox="0 0 24 24"><use href="#wa" /></svg></div><div class="tx"><div class="row"><span>WhatsApp</span><span>23:47</span></div><div class="who">Fábio</div><div class="msg">Deixa, vou fechar com outro.</div></div><div id="tag">Cliente perdido</div></div>
           </div>
         </div>
+        <div id="typing"><span></span><span></span><span></span></div>
+          <div id="typingLabel">digitando…</div>
         <div id="disc"></div>
       </div>
     </div>
@@ -90,47 +100,70 @@
     <script>
       window.__timelines = window.__timelines || {};
       const tl = gsap.timeline({ paused: true });
-      const STEP = 166; // card height + gap
 
-      // initial state: n1 visible at frame 0 (thumbnail), the rest wait above the stack
-      gsap.set("#h2 .line > span", { yPercent: 110 });
+      // Timing mirrors remotion/src/pro/cues.json ("hook"); trilhasonora.py places its sounds on these same seconds.
+      const STEP = 166; // card height + gap
+      const NOTIFS = [0.45, 0.95, 1.4, 1.8, 2.15];
+      const CLOCK = ["23:42", "23:44", "23:45", "23:46", "23:47"];
+      const COUNT = ["3", "5", "8", "12", "17"];
+
+      // initial states (outside the timeline so frame 0 renders them)
+      gsap.set("#h2 .w > b", { yPercent: 115 });
       gsap.set(["#n2", "#n3", "#n4", "#n5", "#n6"], { y: -40, opacity: 0, scale: 0.96 });
       gsap.set("#tag", { opacity: 0, scale: 0.8 });
       gsap.set("#disc", { scale: 0 });
+      gsap.set("#typing", { scale: 0, transformOrigin: "0% 0%" });
+      gsap.set("#typingLabel", { opacity: 0, x: -16 });
+      gsap.set("#clock", { textContent: "Terça, 23:41" });
 
-      // tiny settle on frame 0 content (already readable)
+      // frame 0 is already readable; it settles
       tl.fromTo("#h1 .line > span", { y: 8 }, { y: 0, duration: 0.6, ease: "expo.out", stagger: 0.06 }, 0);
 
-      // notifications arrive on top, pushing the older ones down (newest first, like a lock screen)
+      // notifications land on top and push the older ones down, each with a haptic buzz
       const order = ["#n1", "#n2", "#n3", "#n4", "#n5", "#n6"];
-      const ins = [0.45, 0.95, 1.4, 1.8, 2.15];
-      ins.forEach((t, k) => {
+      NOTIFS.forEach((t, k) => {
         const incoming = order[k + 1];
-        // push every card already on screen down one slot
-        order.slice(0, k + 1).forEach((id, j) => {
-          tl.to(id, { y: (k + 1 - j) * STEP, duration: 0.5, ease: "expo.out" }, t);
-        });
+        order.slice(0, k + 1).forEach((id, j) => tl.to(id, { y: (k + 1 - j) * STEP, duration: 0.5, ease: "expo.out" }, t));
         tl.to(incoming, { y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "expo.out" }, t);
+        tl.fromTo(incoming + " .ic", { scale: 0.6, rotation: -12 }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)" }, t + 0.04);
+        [-7, 7, -5, 4, 0].forEach((x, i) => tl.to(incoming, { x, duration: 0.035, ease: "none" }, t + 0.12 + i * 0.035));
+        // unread counter rolls, the clock ticks, the red dot pulses
+        tl.to("#count", { yPercent: -100, opacity: 0, duration: 0.12, ease: "power2.in" }, t);
+        tl.set("#count", { textContent: COUNT[k], yPercent: 100 }, t + 0.12);
+        tl.to("#count", { yPercent: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, t + 0.12);
+        tl.set("#clock", { textContent: "Terça, " + CLOCK[k] }, t);
+        tl.fromTo("#ring", { scale: 1, opacity: 0.8 }, { scale: 2.8, opacity: 0, duration: 0.45, ease: "power2.out" }, t);
       });
 
-      // unread counter
-      [[0.45, "3"], [0.95, "5"], [1.4, "8"], [1.8, "12"], [2.15, "17"]].forEach(([t, v]) => tl.set("#count", { textContent: v }, t));
-
-      // the lost customer: camera pushes in on it, tag lands
+      // the lost customer: everything else fades to grey, camera pushes in, the tag lands
+      tl.to(["#n2", "#n3", "#n4", "#n5"], { filter: "grayscale(1)", opacity: 0.55, duration: 0.5, ease: "power2.inOut" }, 2.5);
       tl.to("#cam", { scale: 1.07, duration: 1.0, ease: "power2.inOut" }, 2.4);
       tl.to("#tag", { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, 2.55);
 
-      // headline swap with line masks
+      // headline swap: old lines leave through their masks, new words rise one by one
       tl.to("#h1 .line > span", { yPercent: -110, duration: 0.45, ease: "power3.in", stagger: 0.05 }, 3.3);
       tl.to("#cam", { scale: 1, duration: 0.8, ease: "power2.inOut" }, 3.4);
-      tl.to("#h2 .line > span", { yPercent: 0, duration: 0.7, ease: "expo.out", stagger: 0.1 }, 3.7);
-      tl.to("#stackWrap", { opacity: 0.25, y: 90, duration: 0.6, ease: "power2.inOut" }, 3.6);
+      tl.to("#stackWrap", { opacity: 0.22, y: 150, duration: 0.6, ease: "power2.inOut" }, 3.6);
+      tl.to("#h2 .line:first-child .w > b", { yPercent: 0, duration: 0.6, ease: "expo.out", stagger: 0.08 }, 3.6);
+      tl.to("#soz .w > b", { yPercent: 0, duration: 0.6, ease: "expo.out", stagger: 0.04 }, 3.95);
 
-      // exit: stack sinks away, then the green disc grows from the centre and becomes the next frame
-      tl.to("#stackWrap", { y: 320, opacity: 0, duration: 0.55, ease: "power3.in" }, 5.0);
-      tl.to("#h2 .line > span", { yPercent: -110, duration: 0.4, ease: "power3.in", stagger: 0.05 }, 5.15);
-      tl.to("#meta", { opacity: 0, duration: 0.3, ease: "power2.in" }, 5.15);
-      tl.to("#disc", { scale: 1, duration: 0.9, ease: "power3.inOut" }, 5.3);
+      // the answer starts: a typing bubble appears ...
+      tl.to("#typing", { scale: 1, duration: 0.5, ease: "back.out(1.8)" }, 4.35);
+      tl.to("#typingLabel", { opacity: 1, x: 0, duration: 0.4, ease: "expo.out" }, 4.45);
+      for (let c = 0; c < 4; c++) {
+        [0, 1, 2].forEach((i) => {
+          const t0 = 4.5 + c * 0.24 + i * 0.07;
+          tl.to(`#typing span:nth-child(${i + 1})`, { y: -9, duration: 0.1, ease: "power2.out" }, t0);
+          tl.to(`#typing span:nth-child(${i + 1})`, { y: 0, duration: 0.12, ease: "power2.in" }, t0 + 0.1);
+        });
+      }
+
+      // ... and becomes the world: the stack sinks, the headline leaves, the green grows out of the bubble
+      tl.to("#stackWrap", { y: 420, opacity: 0, duration: 0.55, ease: "power3.in" }, 5.0);
+      tl.to("#h2 .w > b", { yPercent: -115, duration: 0.35, ease: "power3.in", stagger: 0.015 }, 5.1);
+      tl.to(["#meta", "#typingLabel"], { opacity: 0, duration: 0.25, ease: "power2.in" }, 5.15);
+      tl.to("#typing", { scale: 1.25, duration: 0.25, ease: "power2.out" }, 5.2);
+      tl.to("#disc", { scale: 1, duration: 0.9, ease: "power3.inOut" }, 5.35);
 
       window.__timelines["main"] = tl;
     </script>
