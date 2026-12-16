@@ -80,6 +80,168 @@
         ],
         "createdAt": "2026-12-15T17:23:45.177Z",
         "reason": "Pedido do usuário: voltar o synthwave total do perfil antigo (brilho neon, título cromado, animações)"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:33:47.544Z",
+        "reason": "Mundo synthwave fixado pelo usuário (brilho neon, nome cromado, animações em loop)"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:33:47.551Z",
+        "reason": "Mundo synthwave fixado pelo usuário (brilho neon, nome cromado, animações em loop)"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:33:47.558Z",
+        "reason": "Mundo synthwave fixado pelo usuário (brilho neon, nome cromado, animações em loop)"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:33:47.565Z",
+        "reason": "Mundo synthwave fixado pelo usuário (brilho neon, nome cromado, animações em loop)"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:33:47.573Z",
+        "reason": "Mundo synthwave fixado pelo usuário (brilho neon, nome cromado, animações em loop)"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:33:47.581Z",
+        "reason": "Mundo synthwave fixado pelo usuário (brilho neon, nome cromado, animações em loop)"
+      },
+      {
+        "rule": "hard-offset-shadow",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.811Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.818Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.825Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.833Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.841Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.848Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "hard-offset-shadow",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.856Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.864Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.872Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.880Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.887Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "site/modelo.html"
+        ],
+        "createdAt": "2026-12-16T21:34:08.895Z",
+        "reason": "Gabinete de fliperama: botões com lateral física, luzes do letreiro, linhas de CRT e telas de app recriadas"
       }
     ]
   }
