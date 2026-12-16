@@ -1,0 +1,22 @@
+{
+  "name": "linkedin-automacao",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Main ../out/main.mp4 --browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell --crf=16",
+    "still": "remotion still src/index.ts Main"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/fonts": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "react": "^19",
+    "react-dom": "^19",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^5.9.3"
+  }
+}

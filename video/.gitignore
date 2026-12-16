@@ -1,0 +1,5 @@
+node_modules/
+.hyperframes/
+out/hook.mp4
+out/main.mp4
+audio/trilha.wav
