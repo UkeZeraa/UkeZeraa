@@ -3,30 +3,234 @@
   "fps": 30,
   "hookDur": 6.5,
   "T": 16,
-  "scenes": [105, 225, 180, 165, 105, 150],
+  "scenes": [
+    160,
+    240,
+    290,
+    165,
+    105,
+    150
+  ],
   "hook": {
-    "notifs": [0.45, 0.95, 1.4, 1.8, 2.15],
+    "notifs": [
+      0.45,
+      0.95,
+      1.4,
+      1.8,
+      2.15
+    ],
     "push": 2.4,
     "tag": 2.55,
     "swapOut": 3.3,
-    "h2Words": [3.6, 3.68, 3.76, 3.84],
+    "h2Words": [
+      3.6,
+      3.68,
+      3.76,
+      3.84
+    ],
     "sozinho": 3.95,
     "typing": 4.35,
     "exit": 5.0,
     "disc": 5.35,
     "discEnd": 6.25
   },
-  "p1": { "eyebrow": 2, "lines": [6, 14, 22], "icons": [10, 18, 26], "sweep": 34, "sub": 40, "ring": [44, 84] },
-  "p2": {
-    "type1": [4, 20], "send1": 22, "bubble1": 24,
-    "aiTyping1": [30, 54], "ai1": 56, "chips": [62, 66, 70],
-    "tapChip": 84, "bubble2": 90,
-    "aiTyping2": [98, 122], "ai2": 124,
-    "punch": [138, 150], "swap": 150,
-    "card": 160, "slotFill": 172, "check": 180, "bar": [182, 204], "bell": 200
+  "p1": {
+    "eyebrow": 2,
+    "lines": [
+      44,
+      58,
+      72
+    ],
+    "icons": [
+      48,
+      62,
+      76
+    ],
+    "sweep": 86,
+    "sub": 98,
+    "ring": [
+      100,
+      140
+    ]
   },
-  "p3": { "title": [2, 8], "rows": [18, 36, 54, 72], "packet": [18, 90], "chips": [44, 48], "handoff": 112, "toggle": 128 },
-  "p4": { "title": [2, 8], "cards": [16, 21, 26, 31], "flowPulse": 30, "bars": 40, "siteClick": 78 },
-  "p5": { "count": [4, 28], "slash": 28, "line": [20, 44], "text": [30, 36], "dot": [40, 100], "ticks": [46, 54, 62, 70, 78, 86, 94] },
-  "p6": { "title": [4, 10], "line": [16, 40], "name": 22, "role": 28, "button": 44, "cursor": [50, 64], "click": 66, "comment": 76, "typeIA": [84, 90], "sendComment": 96 }
+  "p2": {
+    "type1": [
+      4,
+      20
+    ],
+    "send1": 22,
+    "bubble1": 24,
+    "aiTyping1": [
+      30,
+      54
+    ],
+    "ai1": 56,
+    "chips": [
+      62,
+      66,
+      70
+    ],
+    "tapChip": 84,
+    "bubble2": 90,
+    "aiTyping2": [
+      98,
+      122
+    ],
+    "ai2": 124,
+    "punch": [
+      138,
+      150
+    ],
+    "swap": 150,
+    "card": 160,
+    "slotFill": 172,
+    "check": 180,
+    "bar": [
+      182,
+      204
+    ],
+    "bell": 200
+  },
+  "p3": {
+    "title": [
+      2,
+      8
+    ],
+    "rows": [
+      18,
+      45,
+      72,
+      99
+    ],
+    "packet": [
+      18,
+      117
+    ],
+    "chips": [
+      112,
+      118
+    ],
+    "handoff": 181,
+    "toggle": 235
+  },
+  "p4": {
+    "title": [
+      2,
+      8
+    ],
+    "cards": [
+      24,
+      34,
+      44,
+      54
+    ],
+    "flowPulse": 40,
+    "bars": 52,
+    "siteClick": 90
+  },
+  "p5": {
+    "count": [
+      4,
+      28
+    ],
+    "slash": 28,
+    "line": [
+      20,
+      44
+    ],
+    "text": [
+      30,
+      36
+    ],
+    "dot": [
+      40,
+      100
+    ],
+    "ticks": [
+      46,
+      54,
+      62,
+      70,
+      78,
+      86,
+      94
+    ]
+  },
+  "p6": {
+    "title": [
+      4,
+      10
+    ],
+    "line": [
+      16,
+      40
+    ],
+    "name": 22,
+    "role": 28,
+    "button": 44,
+    "cursor": [
+      50,
+      64
+    ],
+    "click": 66,
+    "comment": 76,
+    "typeIA": [
+      84,
+      90
+    ],
+    "sendComment": 96
+  },
+  "voice": {
+    "_doc": "Narrator lines (Fish Audio, voice NARRADOR d0a1020822f64d07905bd4f4cb37fba9, model s3-pro). 'at' = absolute seconds in the final video; 'speed' = pitch-preserving tempo applied before mixing.",
+    "lines": [
+      {
+        "file": "fala1.mp3",
+        "at": 0.12,
+        "speed": 1.1,
+        "text": "Onze e quarenta e sete. Dezessete mensagens sem resposta."
+      },
+      {
+        "file": "fala2.mp3",
+        "at": 3.85,
+        "speed": 1.0,
+        "text": "E se ele respondesse sozinho?"
+      },
+      {
+        "file": "fala3.mp3",
+        "at": 6.6,
+        "speed": 1.0,
+        "text": "Um agente de IA que atende, agenda e vende. Vinte e quatro horas por dia."
+      },
+      {
+        "file": "fala4.mp3",
+        "at": 11.45,
+        "speed": 1.0,
+        "text": "O cliente pergunta. A IA responde na hora, oferece os horários e confirma. E já deixa o lembrete marcado."
+      },
+      {
+        "file": "fala5.mp3",
+        "at": 19.0,
+        "speed": 1.0,
+        "text": "Por trás, n8n, a API do WhatsApp e um modelo como OpenAI ou Claude. E se o caso for difícil, a conversa passa para uma pessoa."
+      },
+      {
+        "file": "fala6.mp3",
+        "at": 28.1,
+        "speed": 1.0,
+        "text": "Eu também construo automações, sistemas e sites que vendem."
+      },
+      {
+        "file": "fala7.mp3",
+        "at": 33.85,
+        "speed": 1.0,
+        "text": "Nenhuma mensagem sem resposta."
+      },
+      {
+        "file": "fala8.mp3",
+        "at": 36.0,
+        "speed": 1.0,
+        "text": "Quer isso no seu negócio? Comenta IA, que eu te mostro."
+      }
+    ]
+  }
 }

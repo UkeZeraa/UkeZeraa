@@ -27,7 +27,8 @@ build_pro() {
   (cd hyperframes/hook-pro && npx hyperframes render . -o ../../out/hook-pro.mp4 -q delivery)
   (cd remotion && npx remotion render src/index.ts MainPro ../out/main-pro.mp4 --browser-executable="$BROWSER" --crf=16)
   python3 -I audio/trilhasonora.py
-  assemble out/hook-pro.mp4 out/main-pro.mp4 audio/trilhasonora.wav out/linkedin-automacao-pro.mp4 2.9
+  python3 -I audio/narracao.py
+  assemble out/hook-pro.mp4 out/main-pro.mp4 audio/trilha_narrada.wav out/linkedin-automacao-pro.mp4 2.9
 }
 
 case "${1:-all}" in
