@@ -1,0 +1,25 @@
+[
+  {
+    "data": "2026-12-20",
+    "hora": "12:00",
+    "status": "rascunho",
+    "observacao": "Gerado na sessão da nuvem (sem acesso ao Mac nem ao Claude in Chrome). Não foi agendado no LinkedIn. Mesclar no historico.json do Mac quando for agendado.",
+    "formato": "imagem",
+    "tema": "Não buscar dados no useEffect: Server Components no App Router",
+    "pilar": "2 - Dica técnica prática",
+    "gancho": "useEffect não é lugar de buscar dados. Pelo menos não no Next.js com App Router.",
+    "tipo_gancho": "opinião polêmica / contraintuitivo",
+    "ganchos_considerados": [
+      "useEffect não é lugar de buscar dados.",
+      "Parei de buscar dados no useEffect e a tela parou de piscar.",
+      "Seu fetch no useEffect custa 3 coisas que você não vê.",
+      "Antes: useState vazio + useEffect. Depois: await no servidor.",
+      "Quem nunca escreveu fetch dentro de useEffect?"
+    ],
+    "gatilhos": ["identificação", "opinião clara", "utilidade para salvar", "prova (migração Nextrack)"],
+    "cta": "Ainda busca dados no useEffect ou já migrou? + salvar",
+    "layout": "antes e depois com duas janelas de editor de código + 3 cards de ganhos",
+    "paleta": "grafite e amarelo",
+    "arquivo": "posts/2026-12-20-useeffect-fetch.png"
+  }
+]

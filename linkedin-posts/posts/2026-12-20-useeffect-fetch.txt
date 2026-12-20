@@ -1,0 +1,52 @@
+useEffect não é lugar de buscar dados.
+Pelo menos não no Next.js com App Router.
+
+Quem nunca escreveu isso? 👇
+useState vazio, useEffect com fetch, a tela pisca com "carregando…" e só depois aparecem os dados.
+
+Funciona. Mas você está pagando 3 vezes:
+
+1️⃣ O usuário vê a tela vazia primeiro (loading flash)
+2️⃣ O HTML chega sem conteúdo, e o SEO sofre
+3️⃣ Vai mais JavaScript para o navegador só para buscar algo que o servidor já poderia entregar
+
+No App Router, a página pode ser um Server Component assíncrono:
+• await direto na função
+• o HTML já sai com os dados
+• "use client" só onde tem interação de verdade
+
+Senti essa diferença na prática quando liderei a migração de um monolito React legado para Next.js no Nextrack CRM: páginas mais rápidas e SEO melhor.
+
+useEffect continua ótimo para efeitos de verdade: assinar eventos, sincronizar com APIs do navegador, medir elementos.
+Buscar dado para renderizar? Deixa o servidor fazer.
+
+E você: ainda busca dados no useEffect ou já migrou? 🤔
+Salve para consultar depois 🔖
+
+🇺🇸 English
+
+useEffect is not the place to fetch data.
+At least not in Next.js with the App Router.
+
+We've all written it: empty useState, fetch inside useEffect, a "loading…" flash, then the data.
+
+It works, but you pay three times:
+
+1️⃣ Users see an empty screen first
+2️⃣ The HTML ships without content, and SEO suffers
+3️⃣ More JavaScript goes to the browser just to fetch what the server could already send
+
+In the App Router, the page can be an async Server Component:
+• await right in the function
+• the HTML already has the data
+• "use client" only where there's real interaction
+
+I felt the difference leading the migration of a legacy React monolith to Next.js on Nextrack CRM: faster pages and better SEO.
+
+useEffect is still great for real effects: subscriptions, browser APIs, measuring elements.
+Fetching data to render? Let the server do it.
+
+What about you: still fetching in useEffect, or already moved? 🤔
+Save it for later 🔖
+
+#nextjs #react #typescript #webdev #fullstack
