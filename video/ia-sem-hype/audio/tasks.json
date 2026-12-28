@@ -1,0 +1,44 @@
+{
+ "ep1-chatbot": {
+  "l1": "348118549b8643d18574bb5e4fb34cc7",
+  "l2": "3101eb73d2154621a65a39e6b61af92b",
+  "l3": "ccdb0f7dc9924bf7b1e0d42685cce14e",
+  "l4": "e0307d5a1fb343b2b8a3321a301970ca",
+  "l5": "a53a06bed8d54d77bb4325fc28f62ae6",
+  "l6": "e48ff7910c7d478493e225ec8e52e9c4",
+  "l7": "f507f2a5f4df414899eb1d7e4ef332f0",
+  "l8": "ac611b8b96524aa4808656550bd1cffe"
+ },
+ "ep2-rag": {
+  "l1": "ec314ee7601d453b8e90ea946cf4a3d8",
+  "l2": "59289c9713714935a4bee3da29bb99bb",
+  "l3": "8d1e92e3496f4a3e86f548a500ef822d",
+  "l4": "f1924b7b538d4a288f5c852e73790a5a",
+  "l5": "b8a5b0675b6e4d61a62900e562ef0c23",
+  "l6": "094243d2040442a08300ccb371ffcc91",
+  "l7": "28a02392175c4797a5a1dfff493d832b"
+ },
+ "ep3-crm": {
+  "l1": "4d495f661d734febbb3a9c7f314c4be5",
+  "l2": "4faf03a90e084a34a7c95b20b2f669a9",
+  "l3": "d99f9bf6d4cb4026983362a68296d9f1",
+  "l4": "4443a1ede20044a0b3d6cab5b5b97b35",
+  "l5": "7d355a56b5e644e1b85ecce1dba6910d",
+  "l6": "31413dc495e04b11abdbb8e9e0d88019"
+ },
+ "ep4-custo": {
+  "l1": "51e86f8f4e8447fa8c9f71bdf5eca6ff",
+  "l2": "9b791fdac78e4eb0afab7a2c36a13503",
+  "l3": "dcfafa2a178547478bcbff8e7ca54870",
+  "l4": "63f885d21a184fdf8fc65fcf378de062",
+  "l5": "a9ea5e34ef954a6bb7135edcf61e907c",
+  "l6": "62fbf74e8b604018a84ee2d98c4e4888"
+ },
+ "ep5-time": {
+  "l1": "ecfa43f7643845f491ba94d7349af880",
+  "l2": "45ecd5f2b28b4406bfd922ffc3abf571",
+  "l3": "d8bf952218544c3bb6e4470b40f5e537",
+  "l4": "5202f5cb99fb4f84a6961ca720bb5587",
+  "l5": "ea2b8b107b564fed9a664dd813cba64b"
+ }
+}

@@ -9,3 +9,7 @@ audio/trilha-pro.wav
 audio/__pycache__/
 audio/trilhasonora.wav
 audio/trilha_narrada.wav
+ia-sem-hype/out/*-video.mp4
+ia-sem-hype/audio/*/l*.wav
+ia-sem-hype/audio/*/mix.wav
+__pycache__/

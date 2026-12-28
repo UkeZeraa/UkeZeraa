@@ -1,0 +1,1753 @@
+{
+ "fps": 30,
+ "T": 14,
+ "videos": {
+  "ep1-chatbot": {
+   "slug": "ep1-chatbot",
+   "ep": 1,
+   "theme": {
+    "bg": "#f4f2ee",
+    "ink": "#111113",
+    "muted": "#6b6a72",
+    "card": "#ffffff",
+    "line": "#e2dfd8",
+    "accent": "#0e8f4e",
+    "accentSoft": "#e3f1e8",
+    "dark": false
+   },
+   "music": {
+    "bpm": 104,
+    "key": "F",
+    "mood": "curious"
+   },
+   "post": {
+    "date": "2026-12-28",
+    "time": "18:00"
+   },
+   "total": 1311,
+   "scenes": [
+    {
+     "type": "hook",
+     "dur": 128,
+     "transition": null,
+     "props": {
+      "eyebrow": "IA sem hype · EP 01",
+      "title": "Seu chatbot é *bom* ou só *parece* bom?",
+      "sub": "Is your AI chatbot good, or does it just look good?"
+     },
+     "lines": [
+      {
+       "id": "l1",
+       "at": 8,
+       "dur": 90,
+       "caption": "Seu chatbot com IA é bom… ou só parece bom?"
+      }
+     ],
+     "beats": {
+      "title": 2
+     }
+    },
+    {
+     "type": "contrast",
+     "dur": 174,
+     "transition": "slide",
+     "props": {
+      "a": {
+       "label": "Na demo",
+       "text": "Um gênio.",
+       "icon": "spark"
+      },
+      "b": {
+       "label": "Na vida real",
+       "text": "Inventa, esquece, trava.",
+       "icon": "alert"
+      },
+      "bAt": 0.55
+     },
+     "lines": [
+      {
+       "id": "l2",
+       "at": 13,
+       "dur": 131,
+       "caption": "Na demo, todo chatbot é um gênio. O problema começa na vida real."
+      }
+     ],
+     "beats": {
+      "a": 13,
+      "b": 85
+     }
+    },
+    {
+     "type": "chat",
+     "dur": 300,
+     "transition": "push",
+     "props": {
+      "tag": "Teste 1 · Test 1",
+      "title": "Pergunte o que ele *não sabe*",
+      "msgs": [
+       {
+        "who": "user",
+        "text": "Vocês atendem no domingo às 7h?",
+        "line": 0,
+        "at": 0.55
+       },
+       {
+        "who": "bot",
+        "text": "Sim! Domingo às 7h está livre 😊",
+        "line": 1,
+        "at": 0.15,
+        "bad": true
+       }
+      ],
+      "verdict": {
+       "line": 1,
+       "at": 0.6,
+       "ok": false,
+       "text": "Inventou um horário"
+      }
+     },
+     "lines": [
+      {
+       "id": "l3",
+       "at": 13,
+       "dur": 114,
+       "caption": "Faz três testes. Primeiro: pergunta uma coisa que ele não sabe."
+      },
+      {
+       "id": "l4",
+       "at": 135,
+       "dur": 135,
+       "caption": "Se ele inventa em vez de admitir, vai inventar horário pro seu cliente também."
+      }
+     ],
+     "beats": {
+      "msg0": 76,
+      "msg1": 155,
+      "typing1": 139,
+      "verdict": 216
+     }
+    },
+    {
+     "type": "chat",
+     "dur": 180,
+     "transition": "slide",
+     "props": {
+      "tag": "Teste 2 · Test 2",
+      "title": "Ele *lembra* da conversa?",
+      "msgs": [
+       {
+        "who": "user",
+        "text": "Quero marcar uma limpeza.",
+        "line": 0,
+        "at": 0.05
+       },
+       {
+        "who": "user",
+        "text": "Ah, e vocês aceitam cartão?",
+        "line": 0,
+        "at": 0.3
+       },
+       {
+        "who": "bot",
+        "text": "Aceitamos! Voltando à limpeza: quinta às 14h serve?",
+        "line": 0,
+        "at": 0.62
+       }
+      ],
+      "verdict": {
+       "line": 0,
+       "at": 0.85,
+       "ok": true,
+       "text": "Manteve o contexto"
+      }
+     },
+     "lines": [
+      {
+       "id": "l5",
+       "at": 13,
+       "dur": 136,
+       "caption": "Segundo: muda de assunto e depois volta. Ele lembrou do que você disse?"
+      }
+     ],
+     "beats": {
+      "msg0": 20,
+      "msg1": 54,
+      "msg2": 97,
+      "typing2": 81,
+      "verdict": 129
+     }
+    },
+    {
+     "type": "handoff",
+     "dur": 165,
+     "transition": "cover",
+     "props": {
+      "tag": "Teste 3 · Test 3",
+      "title": "Peça para falar com *uma pessoa*",
+      "sub": "The one almost nobody tests."
+     },
+     "lines": [
+      {
+       "id": "l6",
+       "at": 13,
+       "dur": 122,
+       "caption": "E o terceiro, que quase ninguém testa: pede pra falar com uma pessoa."
+      }
+     ],
+     "beats": {
+      "ask": 59,
+      "toggle": 89,
+      "human": 113
+     }
+    },
+    {
+     "type": "quote",
+     "dur": 288,
+     "transition": "circle",
+     "props": {
+      "eyebrow": "Regra nº 1 · Rule #1",
+      "text": "Saber a hora de passar a conversa para um *humano*.",
+      "foot": "Agentes de IA no WhatsApp para clínicas"
+     },
+     "lines": [
+      {
+       "id": "l7",
+       "at": 13,
+       "dur": 245,
+       "caption": "Nos agentes que construí pra clínicas, essa é a regra nº 1: saber a hora de passar pra um humano."
+      }
+     ],
+     "beats": {
+      "text": 13
+     }
+    },
+    {
+     "type": "cta",
+     "dur": 160,
+     "transition": "curtain",
+     "props": {
+      "question": "Seu chatbot passou nos *3 testes*?",
+      "checks": [
+       "Admite quando não sabe",
+       "Lembra do contexto",
+       "Passa para um humano"
+      ],
+      "en": "Did yours pass all 3?",
+      "reply": "Passou em 2 de 3 😅"
+     },
+     "lines": [
+      {
+       "id": "l8",
+       "at": 13,
+       "dur": 76,
+       "caption": "Faz o teste no seu e me conta: passou nos três?"
+      }
+     ],
+     "beats": {
+      "q": 13,
+      "check0": 22,
+      "check1": 38,
+      "check2": 54,
+      "card": 55,
+      "comment": 78
+     }
+    }
+   ],
+   "captions": [
+    {
+     "from": 8,
+     "to": 98,
+     "text": "Seu chatbot com IA é bom… ou só parece bom?"
+    },
+    {
+     "from": 127,
+     "to": 258,
+     "text": "Na demo, todo chatbot é um gênio. O problema começa na vida real."
+    },
+    {
+     "from": 287,
+     "to": 401,
+     "text": "Faz três testes. Primeiro: pergunta uma coisa que ele não sabe."
+    },
+    {
+     "from": 409,
+     "to": 544,
+     "text": "Se ele inventa em vez de admitir, vai inventar horário pro seu cliente também."
+    },
+    {
+     "from": 573,
+     "to": 709,
+     "text": "Segundo: muda de assunto e depois volta. Ele lembrou do que você disse?"
+    },
+    {
+     "from": 739,
+     "to": 861,
+     "text": "E o terceiro, que quase ninguém testa: pede pra falar com uma pessoa."
+    },
+    {
+     "from": 890,
+     "to": 1135,
+     "text": "Nos agentes que construí pra clínicas, essa é a regra nº 1: saber a hora de passar pra um humano."
+    },
+    {
+     "from": 1164,
+     "to": 1240,
+     "text": "Faz o teste no seu e me conta: passou nos três?"
+    }
+   ],
+   "voice": [
+    {
+     "file": "ep1-chatbot/l1.wav",
+     "at": 0.26666666666666666
+    },
+    {
+     "file": "ep1-chatbot/l2.wav",
+     "at": 4.233333333333333
+    },
+    {
+     "file": "ep1-chatbot/l3.wav",
+     "at": 9.566666666666666
+    },
+    {
+     "file": "ep1-chatbot/l4.wav",
+     "at": 13.633333333333333
+    },
+    {
+     "file": "ep1-chatbot/l5.wav",
+     "at": 19.1
+    },
+    {
+     "file": "ep1-chatbot/l6.wav",
+     "at": 24.633333333333333
+    },
+    {
+     "file": "ep1-chatbot/l7.wav",
+     "at": 29.666666666666668
+    },
+    {
+     "file": "ep1-chatbot/l8.wav",
+     "at": 38.8
+    }
+   ],
+   "events": [
+    {
+     "t": 0.06666666666666667,
+     "kind": "hit"
+    },
+    {
+     "t": 3.8,
+     "kind": "tr_slide",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 4.233333333333333,
+     "kind": "pop"
+    },
+    {
+     "t": 6.633333333333334,
+     "kind": "flip"
+    },
+    {
+     "t": 9.133333333333333,
+     "kind": "tr_push",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 11.666666666666666,
+     "kind": "send"
+    },
+    {
+     "t": 13.766666666666667,
+     "kind": "typing"
+    },
+    {
+     "t": 14.3,
+     "kind": "receive"
+    },
+    {
+     "t": 16.333333333333332,
+     "kind": "stamp_bad"
+    },
+    {
+     "t": 18.666666666666668,
+     "kind": "tr_slide",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 19.333333333333332,
+     "kind": "send"
+    },
+    {
+     "t": 20.466666666666665,
+     "kind": "send"
+    },
+    {
+     "t": 21.366666666666667,
+     "kind": "typing"
+    },
+    {
+     "t": 21.9,
+     "kind": "receive"
+    },
+    {
+     "t": 22.966666666666665,
+     "kind": "stamp_ok"
+    },
+    {
+     "t": 24.2,
+     "kind": "tr_cover",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 26.166666666666668,
+     "kind": "send"
+    },
+    {
+     "t": 27.166666666666668,
+     "kind": "toggle"
+    },
+    {
+     "t": 27.966666666666665,
+     "kind": "receive"
+    },
+    {
+     "t": 29.233333333333334,
+     "kind": "tr_circle",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 29.666666666666668,
+     "kind": "soft"
+    },
+    {
+     "t": 38.36666666666667,
+     "kind": "tr_curtain",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 39.1,
+     "kind": "check"
+    },
+    {
+     "t": 39.63333333333333,
+     "kind": "check"
+    },
+    {
+     "t": 40.166666666666664,
+     "kind": "check"
+    },
+    {
+     "t": 40.2,
+     "kind": "pop"
+    },
+    {
+     "t": 40.96666666666667,
+     "kind": "send"
+    }
+   ],
+   "sceneStarts": [
+    0,
+    114,
+    274,
+    560,
+    726,
+    877,
+    1151
+   ]
+  },
+  "ep2-rag": {
+   "slug": "ep2-rag",
+   "ep": 2,
+   "theme": {
+    "bg": "#0d1220",
+    "ink": "#eef2ff",
+    "muted": "#94a0c0",
+    "card": "#151c30",
+    "line": "#26304d",
+    "accent": "#4f8cff",
+    "accentSoft": "#1a2b52",
+    "dark": true
+   },
+   "music": {
+    "bpm": 96,
+    "key": "D",
+    "mood": "focused"
+   },
+   "post": {
+    "date": "2026-12-29",
+    "time": "08:30"
+   },
+   "total": 1259,
+   "scenes": [
+    {
+     "type": "hook",
+     "dur": 130,
+     "transition": null,
+     "props": {
+      "eyebrow": "IA sem hype · EP 02",
+      "title": "Você *não precisa* treinar uma IA.",
+      "sub": "You don't need to train an AI to know your company."
+     },
+     "lines": [
+      {
+       "id": "l1",
+       "at": 8,
+       "dur": 92,
+       "caption": "Você não precisa treinar uma IA pra ela conhecer a sua empresa."
+      }
+     ],
+     "beats": {
+      "title": 2
+     }
+    },
+    {
+     "type": "quote",
+     "dur": 195,
+     "transition": "push",
+     "props": {
+      "eyebrow": "O reflexo comum · The usual reflex",
+      "text": "“Vamos fazer *fine-tuning*.”",
+      "foot": "Na maioria dos casos, o caminho é outro."
+     },
+     "lines": [
+      {
+       "id": "l2",
+       "at": 13,
+       "dur": 152,
+       "caption": "Quase todo mundo pensa em fine-tuning primeiro. Mas, na maioria dos casos, o caminho é outro."
+      }
+     ],
+     "beats": {
+      "text": 13
+     }
+    },
+    {
+     "type": "compare",
+     "dur": 401,
+     "transition": "slide",
+     "props": {
+      "title": "Pensa numa *prova*",
+      "a": {
+       "label": "Fine-tuning",
+       "head": "Estudar meses antes",
+       "sub": "Fica na cabeça… e desatualiza",
+       "icon": "brain"
+      },
+      "b": {
+       "label": "RAG",
+       "head": "Prova com consulta",
+       "sub": "Busca o documento certo na hora",
+       "icon": "book"
+      }
+     },
+     "lines": [
+      {
+       "id": "l3",
+       "at": 13,
+       "dur": 186,
+       "caption": "Pensa numa prova. Fine-tuning é estudar meses antes: fica na cabeça, mas desatualiza."
+      },
+      {
+       "id": "l4",
+       "at": 207,
+       "dur": 163,
+       "caption": "RAG é prova com consulta: a IA busca o documento certo na hora e responde com base nele."
+      }
+     ],
+     "beats": {
+      "a": 22,
+      "vs": 199,
+      "b": 207
+     }
+    },
+    {
+     "type": "docswap",
+     "dur": 177,
+     "transition": "cover",
+     "props": {
+      "title": "Mudou o preço?",
+      "old": "Plano Pro · R$ 199",
+      "new": "Plano Pro · R$ 249",
+      "done": "Sem treinar nada de novo"
+     },
+     "lines": [
+      {
+       "id": "l5",
+       "at": 13,
+       "dur": 134,
+       "caption": "Mudou o preço? Atualiza o documento. Pronto! Sem treinar nada de novo."
+      }
+     ],
+     "beats": {
+      "strike": 40,
+      "new": 56,
+      "answer": 87,
+      "done": 118
+     }
+    },
+    {
+     "type": "rule",
+     "dur": 233,
+     "transition": "circle",
+     "props": {
+      "rows": [
+       {
+        "k": "RAG",
+        "v": "o que a IA *sabe*"
+       },
+       {
+        "k": "Fine-tuning",
+        "v": "o *jeito* que ela responde"
+       }
+      ]
+     },
+     "lines": [
+      {
+       "id": "l6",
+       "at": 13,
+       "dur": 189,
+       "caption": "Fine-tuning brilha quando você quer mudar o jeito de responder: tom, formato. Não o que ela sabe."
+      }
+     ],
+     "beats": {
+      "r0": 21,
+      "r1": 108
+     }
+    },
+    {
+     "type": "cta",
+     "dur": 193,
+     "transition": "curtain",
+     "props": {
+      "question": "No seu projeto: *RAG* ou *fine-tuning*?",
+      "checks": [],
+      "en": "RAG or fine-tuning: which fits your project?",
+      "reply": "RAG, sem dúvida 📚"
+     },
+     "lines": [
+      {
+       "id": "l7",
+       "at": 13,
+       "dur": 108,
+       "caption": "E aí: no seu projeto, faz mais sentido RAG ou fine-tuning?"
+      }
+     ],
+     "beats": {
+      "q": 13,
+      "card": 51,
+      "comment": 105
+     }
+    }
+   ],
+   "captions": [
+    {
+     "from": 8,
+     "to": 100,
+     "text": "Você não precisa treinar uma IA pra ela conhecer a sua empresa."
+    },
+    {
+     "from": 129,
+     "to": 281,
+     "text": "Quase todo mundo pensa em fine-tuning primeiro. Mas, na maioria dos casos, o caminho é outro."
+    },
+    {
+     "from": 310,
+     "to": 496,
+     "text": "Pensa numa prova. Fine-tuning é estudar meses antes: fica na cabeça, mas desatualiza."
+    },
+    {
+     "from": 504,
+     "to": 667,
+     "text": "RAG é prova com consulta: a IA busca o documento certo na hora e responde com base nele."
+    },
+    {
+     "from": 697,
+     "to": 831,
+     "text": "Mudou o preço? Atualiza o documento. Pronto! Sem treinar nada de novo."
+    },
+    {
+     "from": 860,
+     "to": 1049,
+     "text": "Fine-tuning brilha quando você quer mudar o jeito de responder: tom, formato. Não o que ela sabe."
+    },
+    {
+     "from": 1079,
+     "to": 1187,
+     "text": "E aí: no seu projeto, faz mais sentido RAG ou fine-tuning?"
+    }
+   ],
+   "voice": [
+    {
+     "file": "ep2-rag/l1.wav",
+     "at": 0.26666666666666666
+    },
+    {
+     "file": "ep2-rag/l2.wav",
+     "at": 4.3
+    },
+    {
+     "file": "ep2-rag/l3.wav",
+     "at": 10.333333333333334
+    },
+    {
+     "file": "ep2-rag/l4.wav",
+     "at": 16.8
+    },
+    {
+     "file": "ep2-rag/l5.wav",
+     "at": 23.233333333333334
+    },
+    {
+     "file": "ep2-rag/l6.wav",
+     "at": 28.666666666666668
+    },
+    {
+     "file": "ep2-rag/l7.wav",
+     "at": 35.96666666666667
+    }
+   ],
+   "events": [
+    {
+     "t": 0.06666666666666667,
+     "kind": "hit"
+    },
+    {
+     "t": 3.8666666666666667,
+     "kind": "tr_push",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 4.3,
+     "kind": "soft"
+    },
+    {
+     "t": 9.9,
+     "kind": "tr_slide",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 10.633333333333333,
+     "kind": "pop"
+    },
+    {
+     "t": 16.533333333333335,
+     "kind": "hit"
+    },
+    {
+     "t": 16.8,
+     "kind": "pop"
+    },
+    {
+     "t": 22.8,
+     "kind": "tr_cover",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 24.133333333333333,
+     "kind": "scratch"
+    },
+    {
+     "t": 24.666666666666668,
+     "kind": "type"
+    },
+    {
+     "t": 25.7,
+     "kind": "receive"
+    },
+    {
+     "t": 26.733333333333334,
+     "kind": "check"
+    },
+    {
+     "t": 28.233333333333334,
+     "kind": "tr_circle",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 28.933333333333334,
+     "kind": "pop"
+    },
+    {
+     "t": 31.833333333333332,
+     "kind": "pop"
+    },
+    {
+     "t": 35.53333333333333,
+     "kind": "tr_curtain",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 37.233333333333334,
+     "kind": "pop"
+    },
+    {
+     "t": 39.03333333333333,
+     "kind": "send"
+    }
+   ],
+   "sceneStarts": [
+    0,
+    116,
+    297,
+    684,
+    847,
+    1066
+   ]
+  },
+  "ep3-crm": {
+   "slug": "ep3-crm",
+   "ep": 3,
+   "theme": {
+    "bg": "#f7f1ea",
+    "ink": "#1d1410",
+    "muted": "#7a6a60",
+    "card": "#ffffff",
+    "line": "#eadfd3",
+    "accent": "#d2541f",
+    "accentSoft": "#fbe6da",
+    "dark": false
+   },
+   "music": {
+    "bpm": 112,
+    "key": "A",
+    "mood": "confident"
+   },
+   "post": {
+    "date": "2026-12-30",
+    "time": "12:00"
+   },
+   "total": 1191,
+   "scenes": [
+    {
+     "type": "stats",
+     "dur": 163,
+     "transition": null,
+     "props": {
+      "eyebrow": "IA sem hype · EP 03",
+      "items": [
+       {
+        "n": "1",
+        "label": "CRM"
+       },
+       {
+        "n": "10+",
+        "label": "empresas"
+       },
+       {
+        "n": "1",
+        "label": "código"
+       }
+      ],
+      "sub": "One CRM. 10+ companies. One codebase."
+     },
+     "lines": [
+      {
+       "id": "l1",
+       "at": 8,
+       "dur": 125,
+       "caption": "Um CRM. Mais de 10 empresas. Um código só."
+      }
+     ],
+     "beats": {
+      "title": 2,
+      "n0": 8,
+      "n1": 46,
+      "n2": 88
+     }
+    },
+    {
+     "type": "tenants",
+     "dur": 213,
+     "transition": "push",
+     "props": {
+      "title": "Cada empresa vê *só o que é dela*",
+      "companies": [
+       "Empresa A",
+       "Empresa B",
+       "Empresa C"
+      ]
+     },
+     "lines": [
+      {
+       "id": "l2",
+       "at": 13,
+       "dur": 169,
+       "caption": "Parece simples, né? O desafio é outro: cada empresa só pode ver os próprios dados."
+      }
+     ],
+     "beats": {
+      "boxes": 21,
+      "lock": 106,
+      "block": 138
+     }
+    },
+    {
+     "type": "code",
+     "dur": 190,
+     "transition": "slide",
+     "props": {
+      "title": "A permissão vai *na consulta*",
+      "file": "leads.service.ts",
+      "code": [
+       "export async function listarLeads(user: Usuario) {",
+       "  return db.lead.findMany({",
+       "    where: { empresaId: user.empresaId },",
+       "  });",
+       "}"
+      ],
+      "hl": 2,
+      "note": "Toda busca já sai filtrada pela empresa"
+     },
+     "lines": [
+      {
+       "id": "l3",
+       "at": 13,
+       "dur": 147,
+       "caption": "Por isso a permissão não pode ficar só na tela. Tem que estar em cada consulta ao banco."
+      }
+     ],
+     "beats": {
+      "type0": 16,
+      "type1": 94,
+      "hl": 107,
+      "note": 128
+     }
+    },
+    {
+     "type": "bento",
+     "dur": 285,
+     "transition": "cover",
+     "props": {
+      "title": "Em cima da fundação",
+      "items": [
+       {
+        "t": "Funil de vendas",
+        "icon": "funnel"
+       },
+       {
+        "t": "Painéis e relatórios",
+        "icon": "chart"
+       },
+       {
+        "t": "WhatsApp com IA",
+        "icon": "chat"
+       },
+       {
+        "t": "Orquestrado pelo n8n",
+        "icon": "flow"
+       }
+      ]
+     },
+     "lines": [
+      {
+       "id": "l4",
+       "at": 13,
+       "dur": 242,
+       "caption": "Em cima disso: funil de vendas, painéis e atendimento no WhatsApp com IA, orquestrado pelo n8n."
+      }
+     ],
+     "beats": {
+      "i0": 66,
+      "i1": 107,
+      "i2": 149,
+      "i3": 190
+     }
+    },
+    {
+     "type": "quote",
+     "dur": 216,
+     "transition": "circle",
+     "props": {
+      "eyebrow": "A lição · The lesson",
+      "text": "Segurança não é detalhe. É a *fundação*.",
+      "foot": "Security isn't a feature. It's the foundation."
+     },
+     "lines": [
+      {
+       "id": "l5",
+       "at": 13,
+       "dur": 172,
+       "caption": "A lição: em sistema multiempresa, segurança não é detalhe. É a fundação."
+      }
+     ],
+     "beats": {
+      "text": 13
+     }
+    },
+    {
+     "type": "cta",
+     "dur": 194,
+     "transition": "curtain",
+     "props": {
+      "question": "Qual foi o seu maior desafio *multiempresa*?",
+      "checks": [],
+      "en": "What was your biggest multi-tenant challenge?",
+      "reply": "Permissão por empresa 🔐"
+     },
+     "lines": [
+      {
+       "id": "l6",
+       "at": 13,
+       "dur": 109,
+       "caption": "Você já construiu algo multiempresa? Qual foi o maior desafio?"
+      }
+     ],
+     "beats": {
+      "q": 13,
+      "card": 51,
+      "comment": 106
+     }
+    }
+   ],
+   "captions": [
+    {
+     "from": 8,
+     "to": 133,
+     "text": "Um CRM. Mais de 10 empresas. Um código só."
+    },
+    {
+     "from": 162,
+     "to": 331,
+     "text": "Parece simples, né? O desafio é outro: cada empresa só pode ver os próprios dados."
+    },
+    {
+     "from": 361,
+     "to": 508,
+     "text": "Por isso a permissão não pode ficar só na tela. Tem que estar em cada consulta ao banco."
+    },
+    {
+     "from": 537,
+     "to": 779,
+     "text": "Em cima disso: funil de vendas, painéis e atendimento no WhatsApp com IA, orquestrado pelo n8n."
+    },
+    {
+     "from": 808,
+     "to": 980,
+     "text": "A lição: em sistema multiempresa, segurança não é detalhe. É a fundação."
+    },
+    {
+     "from": 1010,
+     "to": 1119,
+     "text": "Você já construiu algo multiempresa? Qual foi o maior desafio?"
+    }
+   ],
+   "voice": [
+    {
+     "file": "ep3-crm/l1.wav",
+     "at": 0.26666666666666666
+    },
+    {
+     "file": "ep3-crm/l2.wav",
+     "at": 5.4
+    },
+    {
+     "file": "ep3-crm/l3.wav",
+     "at": 12.033333333333333
+    },
+    {
+     "file": "ep3-crm/l4.wav",
+     "at": 17.9
+    },
+    {
+     "file": "ep3-crm/l5.wav",
+     "at": 26.933333333333334
+    },
+    {
+     "file": "ep3-crm/l6.wav",
+     "at": 33.666666666666664
+    }
+   ],
+   "events": [
+    {
+     "t": 0.06666666666666667,
+     "kind": "hit"
+    },
+    {
+     "t": 0.26666666666666666,
+     "kind": "count"
+    },
+    {
+     "t": 1.5333333333333334,
+     "kind": "count"
+    },
+    {
+     "t": 2.933333333333333,
+     "kind": "count"
+    },
+    {
+     "t": 4.966666666666667,
+     "kind": "tr_push",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 5.666666666666667,
+     "kind": "pop"
+    },
+    {
+     "t": 8.5,
+     "kind": "lock"
+    },
+    {
+     "t": 9.566666666666666,
+     "kind": "stamp_bad"
+    },
+    {
+     "t": 11.6,
+     "kind": "tr_slide",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 12.133333333333333,
+     "kind": "typing_long"
+    },
+    {
+     "t": 15.166666666666666,
+     "kind": "hit"
+    },
+    {
+     "t": 15.866666666666667,
+     "kind": "pop"
+    },
+    {
+     "t": 17.466666666666665,
+     "kind": "tr_cover",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 19.666666666666668,
+     "kind": "pop"
+    },
+    {
+     "t": 21.033333333333335,
+     "kind": "pop"
+    },
+    {
+     "t": 22.433333333333334,
+     "kind": "pop"
+    },
+    {
+     "t": 23.8,
+     "kind": "pop"
+    },
+    {
+     "t": 26.5,
+     "kind": "tr_circle",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 26.933333333333334,
+     "kind": "soft"
+    },
+    {
+     "t": 33.233333333333334,
+     "kind": "tr_curtain",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 34.93333333333333,
+     "kind": "pop"
+    },
+    {
+     "t": 36.766666666666666,
+     "kind": "send"
+    }
+   ],
+   "sceneStarts": [
+    0,
+    149,
+    348,
+    524,
+    795,
+    997
+   ]
+  },
+  "ep4-custo": {
+   "slug": "ep4-custo",
+   "ep": 4,
+   "theme": {
+    "bg": "#0e0d0b",
+    "ink": "#f6f1e7",
+    "muted": "#a59c8a",
+    "card": "#1a1814",
+    "line": "#2e2a23",
+    "accent": "#e8b54a",
+    "accentSoft": "#3a2f16",
+    "dark": true
+   },
+   "music": {
+    "bpm": 118,
+    "key": "Bb",
+    "mood": "festive"
+   },
+   "post": {
+    "date": "2026-12-31",
+    "time": "09:00"
+   },
+   "total": 1142,
+   "scenes": [
+    {
+     "type": "countdown",
+     "dur": 127,
+     "transition": null,
+     "props": {
+      "eyebrow": "IA sem hype · EP 04",
+      "from": "2026",
+      "to": "2027",
+      "title": "Bora fechar a *conta* da sua IA?",
+      "sub": "Let's settle your AI bill before 2027."
+     },
+     "lines": [
+      {
+       "id": "l1",
+       "at": 8,
+       "dur": 89,
+       "caption": "Último dia do ano. Bora fechar a conta da sua IA?"
+      }
+     ],
+     "beats": {
+      "title": 2,
+      "flip": 45
+     }
+    },
+    {
+     "type": "quote",
+     "dur": 186,
+     "transition": "push",
+     "props": {
+      "eyebrow": "Spoiler",
+      "text": "Não é o modelo. É o *jeito* que ele é usado.",
+      "foot": "It's not the model. It's how you use it."
+     },
+     "lines": [
+      {
+       "id": "l2",
+       "at": 13,
+       "dur": 143,
+       "caption": "Quando o agente de IA sai caro, quase nunca é culpa do modelo. É do jeito que ele é usado."
+      }
+     ],
+     "beats": {
+      "text": 13
+     }
+    },
+    {
+     "type": "router",
+     "dur": 249,
+     "transition": "slide",
+     "props": {
+      "n": "01",
+      "title": "Modelo menor na *triagem*",
+      "small": "Modelo leve",
+      "big": "Modelo grande"
+     },
+     "lines": [
+      {
+       "id": "l3",
+       "at": 13,
+       "dur": 206,
+       "caption": "1. Nem toda mensagem precisa do modelo mais caro: um menor faz a triagem."
+      }
+     ],
+     "beats": {
+      "flow": 87,
+      "big": 161
+     }
+    },
+    {
+     "type": "compress",
+     "dur": 212,
+     "transition": "slide",
+     "props": {
+      "n": "02",
+      "title": "Resuma o *histórico*"
+     },
+     "lines": [
+      {
+       "id": "l4",
+       "at": 13,
+       "dur": 169,
+       "caption": "2. Não mande o histórico inteiro: resuma e envie só o que importa."
+      }
+     ],
+     "beats": {
+      "squash": 98,
+      "meter": 118
+     }
+    },
+    {
+     "type": "cache",
+     "dur": 217,
+     "transition": "cover",
+     "props": {
+      "n": "03",
+      "title": "*Cache*: pague uma vez",
+      "q": "Qual o horário de vocês?"
+     },
+     "lines": [
+      {
+       "id": "l5",
+       "at": 13,
+       "dur": 174,
+       "caption": "3. Cache! Pergunta repetida não precisa ser paga duas vezes."
+      }
+     ],
+     "beats": {
+      "first": 76,
+      "second": 117,
+      "hit": 131
+     }
+    },
+    {
+     "type": "cta",
+     "dur": 221,
+     "transition": "circle",
+     "props": {
+      "question": "Meta 2027: uma IA que *se paga*.",
+      "checks": [
+       "Triagem com modelo menor",
+       "Histórico resumido",
+       "Cache ligado"
+      ],
+      "en": "Happy new year! 🥂",
+      "reply": "Já uso cache! ⚡"
+     },
+     "lines": [
+      {
+       "id": "l6",
+       "at": 13,
+       "dur": 136,
+       "caption": "A meta pra 2027 é ter uma IA que se paga. Feliz ano novo!"
+      }
+     ],
+     "beats": {
+      "q": 13,
+      "check0": 29,
+      "check1": 57,
+      "check2": 86,
+      "card": 88,
+      "comment": 129
+     }
+    }
+   ],
+   "captions": [
+    {
+     "from": 8,
+     "to": 97,
+     "text": "Último dia do ano. Bora fechar a conta da sua IA?"
+    },
+    {
+     "from": 126,
+     "to": 269,
+     "text": "Quando o agente de IA sai caro, quase nunca é culpa do modelo. É do jeito que ele é usado."
+    },
+    {
+     "from": 298,
+     "to": 504,
+     "text": "1. Nem toda mensagem precisa do modelo mais caro: um menor faz a triagem."
+    },
+    {
+     "from": 533,
+     "to": 702,
+     "text": "2. Não mande o histórico inteiro: resuma e envie só o que importa."
+    },
+    {
+     "from": 731,
+     "to": 905,
+     "text": "3. Cache! Pergunta repetida não precisa ser paga duas vezes."
+    },
+    {
+     "from": 934,
+     "to": 1070,
+     "text": "A meta pra 2027 é ter uma IA que se paga. Feliz ano novo!"
+    }
+   ],
+   "voice": [
+    {
+     "file": "ep4-custo/l1.wav",
+     "at": 0.26666666666666666
+    },
+    {
+     "file": "ep4-custo/l2.wav",
+     "at": 4.2
+    },
+    {
+     "file": "ep4-custo/l3.wav",
+     "at": 9.933333333333334
+    },
+    {
+     "file": "ep4-custo/l4.wav",
+     "at": 17.766666666666666
+    },
+    {
+     "file": "ep4-custo/l5.wav",
+     "at": 24.366666666666667
+    },
+    {
+     "file": "ep4-custo/l6.wav",
+     "at": 31.133333333333333
+    }
+   ],
+   "events": [
+    {
+     "t": 0.06666666666666667,
+     "kind": "hit"
+    },
+    {
+     "t": 1.5,
+     "kind": "flip_big"
+    },
+    {
+     "t": 3.7666666666666666,
+     "kind": "tr_push",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 4.2,
+     "kind": "soft"
+    },
+    {
+     "t": 9.5,
+     "kind": "tr_slide",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 12.4,
+     "kind": "flow"
+    },
+    {
+     "t": 14.866666666666667,
+     "kind": "hit"
+    },
+    {
+     "t": 17.333333333333332,
+     "kind": "tr_slide",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 20.6,
+     "kind": "squash"
+    },
+    {
+     "t": 21.266666666666666,
+     "kind": "check"
+    },
+    {
+     "t": 23.933333333333334,
+     "kind": "tr_cover",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 26.466666666666665,
+     "kind": "send"
+    },
+    {
+     "t": 27.833333333333332,
+     "kind": "send"
+    },
+    {
+     "t": 28.3,
+     "kind": "zap"
+    },
+    {
+     "t": 30.7,
+     "kind": "tr_circle",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 31.666666666666668,
+     "kind": "check"
+    },
+    {
+     "t": 32.6,
+     "kind": "check"
+    },
+    {
+     "t": 33.56666666666667,
+     "kind": "check"
+    },
+    {
+     "t": 33.63333333333333,
+     "kind": "pop"
+    },
+    {
+     "t": 35.0,
+     "kind": "send"
+    }
+   ],
+   "sceneStarts": [
+    0,
+    113,
+    285,
+    520,
+    718,
+    921
+   ]
+  },
+  "ep5-time": {
+   "slug": "ep5-time",
+   "ep": 5,
+   "theme": {
+    "bg": "#f3f1fa",
+    "ink": "#16131f",
+    "muted": "#6e6880",
+    "card": "#ffffff",
+    "line": "#e2ddf0",
+    "accent": "#6a4cdb",
+    "accentSoft": "#ebe5fb",
+    "dark": false
+   },
+   "music": {
+    "bpm": 92,
+    "key": "C",
+    "mood": "reflective"
+   },
+   "post": {
+    "date": "2027-01-01",
+    "time": "18:00"
+   },
+   "total": 1219,
+   "scenes": [
+    {
+     "type": "hook",
+     "dur": 187,
+     "transition": null,
+     "props": {
+      "eyebrow": "IA sem hype · EP 05",
+      "title": "3 lições de usar IA *no time*",
+      "sub": "3 lessons from using AI with my team."
+     },
+     "lines": [
+      {
+       "id": "l1",
+       "at": 8,
+       "dur": 149,
+       "caption": "Primeiro dia do ano. 3 coisas que trabalhar com IA no dia a dia do time me ensinou."
+      }
+     ],
+     "beats": {
+      "title": 2
+     }
+    },
+    {
+     "type": "lesson",
+     "dur": 252,
+     "transition": "slide",
+     "props": {
+      "n": "01",
+      "title": "Quem responde pelo código *é a gente*",
+      "visual": "review"
+     },
+     "lines": [
+      {
+       "id": "l2",
+       "at": 13,
+       "dur": 209,
+       "caption": "1. A IA escreve rápido, mas quem responde pelo código é a gente. Code review não é opcional."
+      }
+     ],
+     "beats": {
+      "title": 9,
+      "v": 76,
+      "v2": 149
+     }
+    },
+    {
+     "type": "lesson",
+     "dur": 248,
+     "transition": "push",
+     "props": {
+      "n": "02",
+      "title": "Teste virou o *freio*",
+      "visual": "tests"
+     },
+     "lines": [
+      {
+       "id": "l3",
+       "at": 13,
+       "dur": 205,
+       "caption": "2. Teste virou o freio: quanto mais rápido a IA gera, mais teste pra segurar."
+      }
+     ],
+     "beats": {
+      "title": 9,
+      "v": 74,
+      "v2": 146
+     }
+    },
+    {
+     "type": "lesson",
+     "dur": 289,
+     "transition": "cover",
+     "props": {
+      "n": "03",
+      "title": "IA tira o repetitivo. O time pensa no *produto*.",
+      "visual": "focus"
+     },
+     "lines": [
+      {
+       "id": "l4",
+       "at": 13,
+       "dur": 246,
+       "caption": "3. A IA não substitui o time: tira o repetitivo da frente, pra gente pensar no produto."
+      }
+     ],
+     "beats": {
+      "title": 9,
+      "v": 87,
+      "v2": 173
+     }
+    },
+    {
+     "type": "cta",
+     "dur": 299,
+     "transition": "circle",
+     "props": {
+      "question": "O que a IA mudou no *seu trabalho*?",
+      "checks": [],
+      "en": "What did AI change in your work this year?",
+      "reply": "Menos tarefa chata 🙌"
+     },
+     "lines": [
+      {
+       "id": "l5",
+       "at": 13,
+       "dur": 215,
+       "caption": "Que 2027 seja de mais produto e menos tarefa repetida. O que a IA mudou no seu trabalho?"
+      }
+     ],
+     "beats": {
+      "q": 13,
+      "card": 88,
+      "comment": 196
+     }
+    }
+   ],
+   "captions": [
+    {
+     "from": 8,
+     "to": 157,
+     "text": "Primeiro dia do ano. 3 coisas que trabalhar com IA no dia a dia do time me ensinou."
+    },
+    {
+     "from": 186,
+     "to": 395,
+     "text": "1. A IA escreve rápido, mas quem responde pelo código é a gente. Code review não é opcional."
+    },
+    {
+     "from": 424,
+     "to": 629,
+     "text": "2. Teste virou o freio: quanto mais rápido a IA gera, mais teste pra segurar."
+    },
+    {
+     "from": 658,
+     "to": 904,
+     "text": "3. A IA não substitui o time: tira o repetitivo da frente, pra gente pensar no produto."
+    },
+    {
+     "from": 933,
+     "to": 1148,
+     "text": "Que 2027 seja de mais produto e menos tarefa repetida. O que a IA mudou no seu trabalho?"
+    }
+   ],
+   "voice": [
+    {
+     "file": "ep5-time/l1.wav",
+     "at": 0.26666666666666666
+    },
+    {
+     "file": "ep5-time/l2.wav",
+     "at": 6.2
+    },
+    {
+     "file": "ep5-time/l3.wav",
+     "at": 14.133333333333333
+    },
+    {
+     "file": "ep5-time/l4.wav",
+     "at": 21.933333333333334
+    },
+    {
+     "file": "ep5-time/l5.wav",
+     "at": 31.1
+    }
+   ],
+   "events": [
+    {
+     "t": 0.06666666666666667,
+     "kind": "hit"
+    },
+    {
+     "t": 5.766666666666667,
+     "kind": "tr_slide",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 6.066666666666666,
+     "kind": "hit"
+    },
+    {
+     "t": 8.3,
+     "kind": "pop"
+    },
+    {
+     "t": 10.733333333333333,
+     "kind": "check"
+    },
+    {
+     "t": 13.7,
+     "kind": "tr_push",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 14.0,
+     "kind": "hit"
+    },
+    {
+     "t": 16.166666666666668,
+     "kind": "pop"
+    },
+    {
+     "t": 18.566666666666666,
+     "kind": "check"
+    },
+    {
+     "t": 21.5,
+     "kind": "tr_cover",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 21.8,
+     "kind": "hit"
+    },
+    {
+     "t": 24.4,
+     "kind": "pop"
+    },
+    {
+     "t": 27.266666666666666,
+     "kind": "check"
+    },
+    {
+     "t": 30.666666666666668,
+     "kind": "tr_circle",
+     "dur": 0.4666666666666667
+    },
+    {
+     "t": 33.6,
+     "kind": "pop"
+    },
+    {
+     "t": 37.2,
+     "kind": "send"
+    }
+   ],
+   "sceneStarts": [
+    0,
+    173,
+    411,
+    645,
+    920
+   ]
+  }
+ }
+}

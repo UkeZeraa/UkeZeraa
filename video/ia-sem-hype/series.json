@@ -1,0 +1,784 @@
+{
+  "_doc": "Série 'IA sem hype'. Cada fala vira 1 áudio no Fish Audio (voz NARRADOR, s3-pro). 'tts' é o texto falado (grafia fonética para termos técnicos), 'caption' é a legenda na tela. Cada cena usa as falas listadas em 'lines'; as animações da cena entram quando cada fala começa.",
+  "voice": "d0a1020822f64d07905bd4f4cb37fba9",
+  "videos": [
+    {
+      "slug": "ep1-chatbot",
+      "ep": 1,
+      "post": {
+        "date": "2026-12-28",
+        "time": "18:00"
+      },
+      "theme": {
+        "bg": "#f4f2ee",
+        "ink": "#111113",
+        "muted": "#6b6a72",
+        "card": "#ffffff",
+        "line": "#e2dfd8",
+        "accent": "#0e8f4e",
+        "accentSoft": "#e3f1e8",
+        "dark": false
+      },
+      "music": {
+        "bpm": 104,
+        "key": "F",
+        "mood": "curious"
+      },
+      "lines": {
+        "l1": {
+          "emo": "[curioso e provocativo]",
+          "tts": "Seu chatbot com í-á é bom... ou só parece bom?",
+          "caption": "Seu chatbot com IA é bom… ou só parece bom?"
+        },
+        "l2": {
+          "emo": "[descontraído, meio rindo]",
+          "tts": "Na dêmo, todo chatbot é um gênio. O problema começa na vida real.",
+          "caption": "Na demo, todo chatbot é um gênio. O problema começa na vida real."
+        },
+        "l3": {
+          "emo": "[animado, explicando]",
+          "tts": "Faz três testes. Primeiro: pergunta uma coisa que ele não sabe.",
+          "caption": "Faz três testes. Primeiro: pergunta uma coisa que ele não sabe."
+        },
+        "l4": {
+          "emo": "[sério]",
+          "tts": "Se ele inventa uma resposta em vez de admitir, vai inventar horário pro seu cliente também.",
+          "caption": "Se ele inventa em vez de admitir, vai inventar horário pro seu cliente também."
+        },
+        "l5": {
+          "emo": "[rápido, animado]",
+          "tts": "Segundo: muda de assunto no meio da conversa e depois volta. Ele lembrou do que você disse?",
+          "caption": "Segundo: muda de assunto e depois volta. Ele lembrou do que você disse?"
+        },
+        "l6": {
+          "emo": "[surpreso, com ênfase]",
+          "tts": "E o terceiro, que quase ninguém testa: pede pra falar com uma pessoa.",
+          "caption": "E o terceiro, que quase ninguém testa: pede pra falar com uma pessoa."
+        },
+        "l7": {
+          "emo": "[caloroso, confiante]",
+          "tts": "Nos agentes que eu construí pra clínicas, essa é a regra número um: saber a hora de passar a conversa pra um humano. É isso que gera confiança.",
+          "caption": "Nos agentes que construí pra clínicas, essa é a regra nº 1: saber a hora de passar pra um humano."
+        },
+        "l8": {
+          "emo": "[descontraído, convidativo]",
+          "tts": "Faz o teste no seu e me conta: passou nos três?",
+          "caption": "Faz o teste no seu e me conta: passou nos três?"
+        }
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "lines": [
+            "l1"
+          ],
+          "props": {
+            "eyebrow": "IA sem hype · EP 01",
+            "title": "Seu chatbot é *bom* ou só *parece* bom?",
+            "sub": "Is your AI chatbot good, or does it just look good?"
+          }
+        },
+        {
+          "type": "contrast",
+          "lines": [
+            "l2"
+          ],
+          "transition": "slide",
+          "props": {
+            "a": {
+              "label": "Na demo",
+              "text": "Um gênio.",
+              "icon": "spark"
+            },
+            "b": {
+              "label": "Na vida real",
+              "text": "Inventa, esquece, trava.",
+              "icon": "alert"
+            },
+            "bAt": 0.55
+          }
+        },
+        {
+          "type": "chat",
+          "lines": [
+            "l3",
+            "l4"
+          ],
+          "transition": "push",
+          "props": {
+            "tag": "Teste 1 · Test 1",
+            "title": "Pergunte o que ele *não sabe*",
+            "msgs": [
+              {
+                "who": "user",
+                "text": "Vocês atendem no domingo às 7h?",
+                "line": 0,
+                "at": 0.55
+              },
+              {
+                "who": "bot",
+                "text": "Sim! Domingo às 7h está livre 😊",
+                "line": 1,
+                "at": 0.15,
+                "bad": true
+              }
+            ],
+            "verdict": {
+              "line": 1,
+              "at": 0.6,
+              "ok": false,
+              "text": "Inventou um horário"
+            }
+          }
+        },
+        {
+          "type": "chat",
+          "lines": [
+            "l5"
+          ],
+          "transition": "slide",
+          "props": {
+            "tag": "Teste 2 · Test 2",
+            "title": "Ele *lembra* da conversa?",
+            "msgs": [
+              {
+                "who": "user",
+                "text": "Quero marcar uma limpeza.",
+                "line": 0,
+                "at": 0.05
+              },
+              {
+                "who": "user",
+                "text": "Ah, e vocês aceitam cartão?",
+                "line": 0,
+                "at": 0.3
+              },
+              {
+                "who": "bot",
+                "text": "Aceitamos! Voltando à limpeza: quinta às 14h serve?",
+                "line": 0,
+                "at": 0.62
+              }
+            ],
+            "verdict": {
+              "line": 0,
+              "at": 0.85,
+              "ok": true,
+              "text": "Manteve o contexto"
+            }
+          }
+        },
+        {
+          "type": "handoff",
+          "lines": [
+            "l6"
+          ],
+          "transition": "cover",
+          "props": {
+            "tag": "Teste 3 · Test 3",
+            "title": "Peça para falar com *uma pessoa*",
+            "sub": "The one almost nobody tests."
+          }
+        },
+        {
+          "type": "quote",
+          "lines": [
+            "l7"
+          ],
+          "transition": "circle",
+          "props": {
+            "eyebrow": "Regra nº 1 · Rule #1",
+            "text": "Saber a hora de passar a conversa para um *humano*.",
+            "foot": "Agentes de IA no WhatsApp para clínicas"
+          }
+        },
+        {
+          "type": "cta",
+          "lines": [
+            "l8"
+          ],
+          "transition": "curtain",
+          "props": {
+            "question": "Seu chatbot passou nos *3 testes*?",
+            "checks": [
+              "Admite quando não sabe",
+              "Lembra do contexto",
+              "Passa para um humano"
+            ],
+            "en": "Did yours pass all 3?",
+            "reply": "Passou em 2 de 3 😅"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ep2-rag",
+      "ep": 2,
+      "post": {
+        "date": "2026-12-29",
+        "time": "08:30"
+      },
+      "theme": {
+        "bg": "#0d1220",
+        "ink": "#eef2ff",
+        "muted": "#94a0c0",
+        "card": "#151c30",
+        "line": "#26304d",
+        "accent": "#4f8cff",
+        "accentSoft": "#1a2b52",
+        "dark": true
+      },
+      "music": {
+        "bpm": 96,
+        "key": "D",
+        "mood": "focused"
+      },
+      "lines": {
+        "l1": {
+          "emo": "[confiante e provocativo]",
+          "tts": "Você não precisa treinar uma í-á pra ela conhecer a sua empresa.",
+          "caption": "Você não precisa treinar uma IA pra ela conhecer a sua empresa."
+        },
+        "l2": {
+          "emo": "[descontraído]",
+          "tts": "Quase todo mundo pensa em fáin túning primeiro. Mas, na maioria dos casos, o caminho é outro.",
+          "caption": "Quase todo mundo pensa em fine-tuning primeiro. Mas, na maioria dos casos, o caminho é outro."
+        },
+        "l3": {
+          "emo": "[explicando, calmo]",
+          "tts": "Pensa numa prova. Fáin túning é estudar meses antes: o conhecimento fica na cabeça, mas desatualiza.",
+          "caption": "Pensa numa prova. Fine-tuning é estudar meses antes: fica na cabeça, mas desatualiza."
+        },
+        "l4": {
+          "emo": "[animado]",
+          "tts": "Rág é prova com consulta: a í-á busca o documento certo na hora e responde com base nele.",
+          "caption": "RAG é prova com consulta: a IA busca o documento certo na hora e responde com base nele."
+        },
+        "l5": {
+          "emo": "[empolgado, com ênfase]",
+          "tts": "Mudou o preço? Atualiza o documento. Pronto! Sem treinar nada de novo.",
+          "caption": "Mudou o preço? Atualiza o documento. Pronto! Sem treinar nada de novo."
+        },
+        "l6": {
+          "emo": "[ponderado]",
+          "tts": "O fáin túning brilha quando você quer mudar o jeito da í-á responder: o tom, o formato. Não o que ela sabe.",
+          "caption": "Fine-tuning brilha quando você quer mudar o jeito de responder: tom, formato. Não o que ela sabe."
+        },
+        "l7": {
+          "emo": "[curioso, convidativo]",
+          "tts": "E aí: no seu projeto, faz mais sentido rág ou fáin túning?",
+          "caption": "E aí: no seu projeto, faz mais sentido RAG ou fine-tuning?"
+        }
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "lines": [
+            "l1"
+          ],
+          "props": {
+            "eyebrow": "IA sem hype · EP 02",
+            "title": "Você *não precisa* treinar uma IA.",
+            "sub": "You don't need to train an AI to know your company."
+          }
+        },
+        {
+          "type": "quote",
+          "lines": [
+            "l2"
+          ],
+          "transition": "push",
+          "props": {
+            "eyebrow": "O reflexo comum · The usual reflex",
+            "text": "“Vamos fazer *fine-tuning*.”",
+            "foot": "Na maioria dos casos, o caminho é outro."
+          }
+        },
+        {
+          "type": "compare",
+          "lines": [
+            "l3",
+            "l4"
+          ],
+          "transition": "slide",
+          "props": {
+            "title": "Pensa numa *prova*",
+            "a": {
+              "label": "Fine-tuning",
+              "head": "Estudar meses antes",
+              "sub": "Fica na cabeça… e desatualiza",
+              "icon": "brain"
+            },
+            "b": {
+              "label": "RAG",
+              "head": "Prova com consulta",
+              "sub": "Busca o documento certo na hora",
+              "icon": "book"
+            }
+          }
+        },
+        {
+          "type": "docswap",
+          "lines": [
+            "l5"
+          ],
+          "transition": "cover",
+          "props": {
+            "title": "Mudou o preço?",
+            "old": "Plano Pro · R$ 199",
+            "new": "Plano Pro · R$ 249",
+            "done": "Sem treinar nada de novo"
+          }
+        },
+        {
+          "type": "rule",
+          "lines": [
+            "l6"
+          ],
+          "transition": "circle",
+          "props": {
+            "rows": [
+              {
+                "k": "RAG",
+                "v": "o que a IA *sabe*"
+              },
+              {
+                "k": "Fine-tuning",
+                "v": "o *jeito* que ela responde"
+              }
+            ]
+          }
+        },
+        {
+          "type": "cta",
+          "lines": [
+            "l7"
+          ],
+          "transition": "curtain",
+          "props": {
+            "question": "No seu projeto: *RAG* ou *fine-tuning*?",
+            "checks": [],
+            "en": "RAG or fine-tuning: which fits your project?",
+            "reply": "RAG, sem dúvida 📚"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ep3-crm",
+      "ep": 3,
+      "post": {
+        "date": "2026-12-30",
+        "time": "12:00"
+      },
+      "theme": {
+        "bg": "#f7f1ea",
+        "ink": "#1d1410",
+        "muted": "#7a6a60",
+        "card": "#ffffff",
+        "line": "#eadfd3",
+        "accent": "#d2541f",
+        "accentSoft": "#fbe6da",
+        "dark": false
+      },
+      "music": {
+        "bpm": 112,
+        "key": "A",
+        "mood": "confident"
+      },
+      "lines": {
+        "l1": {
+          "emo": "[confiante, orgulhoso]",
+          "tts": "Um cê erre eme. Mais de dez empresas. Um código só.",
+          "caption": "Um CRM. Mais de 10 empresas. Um código só."
+        },
+        "l2": {
+          "emo": "[descontraído]",
+          "tts": "Parece simples, né? O desafio de verdade é outro: cada empresa só pode ver os próprios dados.",
+          "caption": "Parece simples, né? O desafio é outro: cada empresa só pode ver os próprios dados."
+        },
+        "l3": {
+          "emo": "[explicando, firme]",
+          "tts": "Por isso a permissão não pode ficar só na tela. Ela tem que estar em cada consulta ao banco.",
+          "caption": "Por isso a permissão não pode ficar só na tela. Tem que estar em cada consulta ao banco."
+        },
+        "l4": {
+          "emo": "[animado, empolgado]",
+          "tts": "E em cima disso vem o resto: funil de vendas, painéis, e atendimento no uótsáp com í-á, orquestrado pelo ene oito ene.",
+          "caption": "Em cima disso: funil de vendas, painéis e atendimento no WhatsApp com IA, orquestrado pelo n8n."
+        },
+        "l5": {
+          "emo": "[reflexivo, sério]",
+          "tts": "A lição que eu levo: em sistema multiempresa, segurança não é um detalhe. É a fundação.",
+          "caption": "A lição: em sistema multiempresa, segurança não é detalhe. É a fundação."
+        },
+        "l6": {
+          "emo": "[curioso, convidativo]",
+          "tts": "Você já construiu algo multiempresa? Qual foi o maior desafio?",
+          "caption": "Você já construiu algo multiempresa? Qual foi o maior desafio?"
+        }
+      },
+      "scenes": [
+        {
+          "type": "stats",
+          "lines": [
+            "l1"
+          ],
+          "props": {
+            "eyebrow": "IA sem hype · EP 03",
+            "items": [
+              {
+                "n": "1",
+                "label": "CRM"
+              },
+              {
+                "n": "10+",
+                "label": "empresas"
+              },
+              {
+                "n": "1",
+                "label": "código"
+              }
+            ],
+            "sub": "One CRM. 10+ companies. One codebase."
+          }
+        },
+        {
+          "type": "tenants",
+          "lines": [
+            "l2"
+          ],
+          "transition": "push",
+          "props": {
+            "title": "Cada empresa vê *só o que é dela*",
+            "companies": [
+              "Empresa A",
+              "Empresa B",
+              "Empresa C"
+            ]
+          }
+        },
+        {
+          "type": "code",
+          "lines": [
+            "l3"
+          ],
+          "transition": "slide",
+          "props": {
+            "title": "A permissão vai *na consulta*",
+            "file": "leads.service.ts",
+            "code": [
+              "export async function listarLeads(user: Usuario) {",
+              "  return db.lead.findMany({",
+              "    where: { empresaId: user.empresaId },",
+              "  });",
+              "}"
+            ],
+            "hl": 2,
+            "note": "Toda busca já sai filtrada pela empresa"
+          }
+        },
+        {
+          "type": "bento",
+          "lines": [
+            "l4"
+          ],
+          "transition": "cover",
+          "props": {
+            "title": "Em cima da fundação",
+            "items": [
+              {
+                "t": "Funil de vendas",
+                "icon": "funnel"
+              },
+              {
+                "t": "Painéis e relatórios",
+                "icon": "chart"
+              },
+              {
+                "t": "WhatsApp com IA",
+                "icon": "chat"
+              },
+              {
+                "t": "Orquestrado pelo n8n",
+                "icon": "flow"
+              }
+            ]
+          }
+        },
+        {
+          "type": "quote",
+          "lines": [
+            "l5"
+          ],
+          "transition": "circle",
+          "props": {
+            "eyebrow": "A lição · The lesson",
+            "text": "Segurança não é detalhe. É a *fundação*.",
+            "foot": "Security isn't a feature. It's the foundation."
+          }
+        },
+        {
+          "type": "cta",
+          "lines": [
+            "l6"
+          ],
+          "transition": "curtain",
+          "props": {
+            "question": "Qual foi o seu maior desafio *multiempresa*?",
+            "checks": [],
+            "en": "What was your biggest multi-tenant challenge?",
+            "reply": "Permissão por empresa 🔐"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ep4-custo",
+      "ep": 4,
+      "post": {
+        "date": "2026-12-31",
+        "time": "09:00"
+      },
+      "theme": {
+        "bg": "#0e0d0b",
+        "ink": "#f6f1e7",
+        "muted": "#a59c8a",
+        "card": "#1a1814",
+        "line": "#2e2a23",
+        "accent": "#e8b54a",
+        "accentSoft": "#3a2f16",
+        "dark": true
+      },
+      "music": {
+        "bpm": 118,
+        "key": "Bb",
+        "mood": "festive"
+      },
+      "lines": {
+        "l1": {
+          "emo": "[animado, festivo]",
+          "tts": "Último dia do ano. Bora fechar a conta da sua í-á?",
+          "caption": "Último dia do ano. Bora fechar a conta da sua IA?"
+        },
+        "l2": {
+          "emo": "[descontraído]",
+          "tts": "Quando o agente de í-á sai caro, quase nunca é culpa do modelo. É do jeito que ele é usado.",
+          "caption": "Quando o agente de IA sai caro, quase nunca é culpa do modelo. É do jeito que ele é usado."
+        },
+        "l3": {
+          "emo": "[explicando, animado]",
+          "tts": "Um: nem toda mensagem precisa do modelo mais caro. Usa um modelo menor pra triagem, e chama o grande só quando precisa.",
+          "caption": "1. Nem toda mensagem precisa do modelo mais caro: um menor faz a triagem."
+        },
+        "l4": {
+          "emo": "[explicando]",
+          "tts": "Dois: não manda o histórico inteiro toda vez. Resume a conversa e envia só o que importa.",
+          "caption": "2. Não mande o histórico inteiro: resuma e envie só o que importa."
+        },
+        "l5": {
+          "emo": "[surpreso, empolgado]",
+          "tts": "E três, que quase ninguém usa: quéch! Pergunta repetida não precisa ser paga duas vezes.",
+          "caption": "3. Cache! Pergunta repetida não precisa ser paga duas vezes."
+        },
+        "l6": {
+          "emo": "[caloroso, festivo]",
+          "tts": "A meta pra dois mil e vinte e sete é ter uma <stress>í-á</stress> que se paga. Feliz ano novo!",
+          "caption": "A meta pra 2027 é ter uma IA que se paga. Feliz ano novo!"
+        }
+      },
+      "scenes": [
+        {
+          "type": "countdown",
+          "lines": [
+            "l1"
+          ],
+          "props": {
+            "eyebrow": "IA sem hype · EP 04",
+            "from": "2026",
+            "to": "2027",
+            "title": "Bora fechar a *conta* da sua IA?",
+            "sub": "Let's settle your AI bill before 2027."
+          }
+        },
+        {
+          "type": "quote",
+          "lines": [
+            "l2"
+          ],
+          "transition": "push",
+          "props": {
+            "eyebrow": "Spoiler",
+            "text": "Não é o modelo. É o *jeito* que ele é usado.",
+            "foot": "It's not the model. It's how you use it."
+          }
+        },
+        {
+          "type": "router",
+          "lines": [
+            "l3"
+          ],
+          "transition": "slide",
+          "props": {
+            "n": "01",
+            "title": "Modelo menor na *triagem*",
+            "small": "Modelo leve",
+            "big": "Modelo grande"
+          }
+        },
+        {
+          "type": "compress",
+          "lines": [
+            "l4"
+          ],
+          "transition": "slide",
+          "props": {
+            "n": "02",
+            "title": "Resuma o *histórico*"
+          }
+        },
+        {
+          "type": "cache",
+          "lines": [
+            "l5"
+          ],
+          "transition": "cover",
+          "props": {
+            "n": "03",
+            "title": "*Cache*: pague uma vez",
+            "q": "Qual o horário de vocês?"
+          }
+        },
+        {
+          "type": "cta",
+          "lines": [
+            "l6"
+          ],
+          "transition": "circle",
+          "props": {
+            "question": "Meta 2027: uma IA que *se paga*.",
+            "checks": [
+              "Triagem com modelo menor",
+              "Histórico resumido",
+              "Cache ligado"
+            ],
+            "en": "Happy new year! 🥂",
+            "reply": "Já uso cache! ⚡"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ep5-time",
+      "ep": 5,
+      "post": {
+        "date": "2027-01-01",
+        "time": "18:00"
+      },
+      "theme": {
+        "bg": "#f3f1fa",
+        "ink": "#16131f",
+        "muted": "#6e6880",
+        "card": "#ffffff",
+        "line": "#e2ddf0",
+        "accent": "#6a4cdb",
+        "accentSoft": "#ebe5fb",
+        "dark": false
+      },
+      "music": {
+        "bpm": 92,
+        "key": "C",
+        "mood": "reflective"
+      },
+      "lines": {
+        "l1": {
+          "emo": "[reflexivo, calmo]",
+          "tts": "Primeiro dia do ano. Três coisas que trabalhar com í-á no dia a dia do time me ensinou.",
+          "caption": "Primeiro dia do ano. 3 coisas que trabalhar com IA no dia a dia do time me ensinou."
+        },
+        "l2": {
+          "emo": "[descontraído]",
+          "tts": "Um: a í-á escreve rápido. Mas quem responde pelo código continua sendo a gente. Revisão de código não é opcional.",
+          "caption": "1. A IA escreve rápido, mas quem responde pelo código é a gente. Code review não é opcional."
+        },
+        "l3": {
+          "emo": "[firme, com ênfase]",
+          "tts": "Dois: teste virou o freio. Quanto mais rápido a í-á gera código, mais importante é ter teste pra segurar.",
+          "caption": "2. Teste virou o freio: quanto mais rápido a IA gera, mais teste pra segurar."
+        },
+        "l4": {
+          "emo": "[surpreso, animado]",
+          "tts": "E três, o que mais me surpreendeu: a í-á não substitui o time. Ela tira o trabalho repetitivo da frente, pra gente pensar no produto.",
+          "caption": "3. A IA não substitui o time: tira o repetitivo da frente, pra gente pensar no produto."
+        },
+        "l5": {
+          "emo": "[caloroso, inspirado]",
+          "tts": "Que dois mil e vinte e sete seja de mais produto e menos tarefa repetida. E pra você: o que a í-á mudou no seu trabalho?",
+          "caption": "Que 2027 seja de mais produto e menos tarefa repetida. O que a IA mudou no seu trabalho?"
+        }
+      },
+      "scenes": [
+        {
+          "type": "hook",
+          "lines": [
+            "l1"
+          ],
+          "props": {
+            "eyebrow": "IA sem hype · EP 05",
+            "title": "3 lições de usar IA *no time*",
+            "sub": "3 lessons from using AI with my team."
+          }
+        },
+        {
+          "type": "lesson",
+          "lines": [
+            "l2"
+          ],
+          "transition": "slide",
+          "props": {
+            "n": "01",
+            "title": "Quem responde pelo código *é a gente*",
+            "visual": "review"
+          }
+        },
+        {
+          "type": "lesson",
+          "lines": [
+            "l3"
+          ],
+          "transition": "push",
+          "props": {
+            "n": "02",
+            "title": "Teste virou o *freio*",
+            "visual": "tests"
+          }
+        },
+        {
+          "type": "lesson",
+          "lines": [
+            "l4"
+          ],
+          "transition": "cover",
+          "props": {
+            "n": "03",
+            "title": "IA tira o repetitivo. O time pensa no *produto*.",
+            "visual": "focus"
+          }
+        },
+        {
+          "type": "cta",
+          "lines": [
+            "l5"
+          ],
+          "transition": "circle",
+          "props": {
+            "question": "O que a IA mudou no *seu trabalho*?",
+            "checks": [],
+            "en": "What did AI change in your work this year?",
+            "reply": "Menos tarefa chata 🙌"
+          }
+        }
+      ]
+    }
+  ]
+}

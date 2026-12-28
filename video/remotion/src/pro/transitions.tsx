@@ -12,7 +12,7 @@ const out = Easing.bezier(0.16, 1, 0.3, 1);
 const Curtain: React.FC<Props> = ({ children, presentationDirection: d, presentationProgress: p }) => {
   if (d === "exiting") {
     const e = io(p);
-    return <AbsoluteFill style={{ zIndex: 2, transform: `translateY(${-e * 100}%)`, boxShadow: "0 40px 80px rgba(0,0,0,0.25)" }}>{children}</AbsoluteFill>;
+    return <AbsoluteFill style={{ zIndex: p > 0 && p < 1 ? 2 : undefined, transform: `translateY(${-e * 100}%)`, boxShadow: "0 40px 80px rgba(0,0,0,0.25)" }}>{children}</AbsoluteFill>;
   }
   const e = out(p);
   return <AbsoluteFill style={{ transform: `scale(${1.08 - e * 0.08})`, filter: `blur(${(1 - e) * 6}px)` }}>{children}</AbsoluteFill>;
@@ -46,7 +46,7 @@ const Cover: React.FC<Props> = ({ children, presentationDirection: d, presentati
     return <AbsoluteFill style={{ transform: `scale(${1 - e * 0.08})`, filter: `brightness(${1 - e * 0.25})`, borderRadius: e * 40, overflow: "hidden" }}>{children}</AbsoluteFill>;
   }
   return (
-    <AbsoluteFill style={{ zIndex: 2, transform: `translateY(${(1 - e) * 100}%)`, borderRadius: (1 - e) * 48, overflow: "hidden", boxShadow: "0 -30px 60px rgba(0,0,0,0.12)" }}>
+    <AbsoluteFill style={{ zIndex: p > 0 && p < 1 ? 2 : undefined, transform: `translateY(${(1 - e) * 100}%)`, borderRadius: (1 - e) * 48, overflow: "hidden", boxShadow: "0 -30px 60px rgba(0,0,0,0.12)" }}>
       {children}
     </AbsoluteFill>
   );
