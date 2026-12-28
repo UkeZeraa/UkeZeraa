@@ -27,8 +27,8 @@
       "lines": {
         "l1": {
           "emo": "[curioso e provocativo]",
-          "tts": "Seu chatbot com í-á é bom... ou só parece bom?",
-          "caption": "Seu chatbot com IA é bom… ou só parece bom?"
+          "tts": "Seu chatbot com inteligência artificial é bom... ou só parece bom?",
+          "caption": "Seu chatbot com inteligência artificial é bom… ou só parece bom?"
         },
         "l2": {
           "emo": "[descontraído, meio rindo]",
@@ -236,8 +236,8 @@
       "lines": {
         "l1": {
           "emo": "[confiante e provocativo]",
-          "tts": "Você não precisa treinar uma í-á pra ela conhecer a sua empresa.",
-          "caption": "Você não precisa treinar uma IA pra ela conhecer a sua empresa."
+          "tts": "Você não precisa treinar uma inteligência artificial pra ela conhecer a sua empresa.",
+          "caption": "Você não precisa treinar uma inteligência artificial pra ela conhecer a sua empresa."
         },
         "l2": {
           "emo": "[descontraído]",
@@ -251,8 +251,8 @@
         },
         "l4": {
           "emo": "[animado]",
-          "tts": "Rág é prova com consulta: a í-á busca o documento certo na hora e responde com base nele.",
-          "caption": "RAG é prova com consulta: a IA busca o documento certo na hora e responde com base nele."
+          "tts": "Rág é prova com consulta: a inteligência artificial busca o documento certo na hora e responde com base nele.",
+          "caption": "RAG é prova com consulta: a inteligência artificial busca o documento certo na hora e responde com base nele."
         },
         "l5": {
           "emo": "[empolgado, com ênfase]",
@@ -261,8 +261,8 @@
         },
         "l6": {
           "emo": "[ponderado]",
-          "tts": "O fáin túning brilha quando você quer mudar o jeito da í-á responder: o tom, o formato. Não o que ela sabe.",
-          "caption": "Fine-tuning brilha quando você quer mudar o jeito de responder: tom, formato. Não o que ela sabe."
+          "tts": "O fáin túning brilha quando você quer mudar o jeito dela responder: o tom, o formato. Não o que ela sabe.",
+          "caption": "Fine-tuning brilha quando você quer mudar o jeito dela responder: tom, formato. Não o que ela sabe."
         },
         "l7": {
           "emo": "[curioso, convidativo]",
@@ -404,8 +404,8 @@
         },
         "l4": {
           "emo": "[animado, empolgado]",
-          "tts": "E em cima disso vem o resto: funil de vendas, painéis, e atendimento no uótsáp com í-á, orquestrado pelo ene oito ene.",
-          "caption": "Em cima disso: funil de vendas, painéis e atendimento no WhatsApp com IA, orquestrado pelo n8n."
+          "tts": "E em cima disso vem o resto: funil de vendas, painéis, e atendimento no uótsáp com inteligência artificial, orquestrado pelo ene oito ene.",
+          "caption": "Em cima disso: funil de vendas, painéis e atendimento no WhatsApp com inteligência artificial, orquestrado pelo n8n."
         },
         "l5": {
           "emo": "[reflexivo, sério]",
@@ -558,13 +558,13 @@
       "lines": {
         "l1": {
           "emo": "[animado, festivo]",
-          "tts": "Último dia do ano. Bora fechar a conta da sua í-á?",
-          "caption": "Último dia do ano. Bora fechar a conta da sua IA?"
+          "tts": "Último dia do ano. Bora fechar a conta da sua inteligência artificial?",
+          "caption": "Último dia do ano. Bora fechar a conta da sua inteligência artificial?"
         },
         "l2": {
           "emo": "[descontraído]",
-          "tts": "Quando o agente de í-á sai caro, quase nunca é culpa do modelo. É do jeito que ele é usado.",
-          "caption": "Quando o agente de IA sai caro, quase nunca é culpa do modelo. É do jeito que ele é usado."
+          "tts": "Quando um agente de inteligência artificial sai caro, quase nunca é culpa do modelo. É do jeito que ele é usado.",
+          "caption": "Quando um agente de inteligência artificial sai caro, quase nunca é culpa do modelo. É do jeito que ele é usado."
         },
         "l3": {
           "emo": "[explicando, animado]",
@@ -583,8 +583,8 @@
         },
         "l6": {
           "emo": "[caloroso, festivo]",
-          "tts": "A meta pra dois mil e vinte e sete é ter uma <stress>í-á</stress> que se paga. Feliz ano novo!",
-          "caption": "A meta pra 2027 é ter uma IA que se paga. Feliz ano novo!"
+          "tts": "A meta pra dois mil e vinte e sete é ter uma inteligência artificial que se paga. Feliz ano novo!",
+          "caption": "A meta pra 2027 é ter uma inteligência artificial que se paga. Feliz ano novo!"
         }
       },
       "scenes": [
@@ -693,28 +693,28 @@
       "lines": {
         "l1": {
           "emo": "[reflexivo, calmo]",
-          "tts": "Primeiro dia do ano. Três coisas que trabalhar com í-á no dia a dia do time me ensinou.",
-          "caption": "Primeiro dia do ano. 3 coisas que trabalhar com IA no dia a dia do time me ensinou."
+          "tts": "Primeiro dia do ano. Três coisas que trabalhar com inteligência artificial no dia a dia do time me ensinou.",
+          "caption": "Primeiro dia do ano. 3 coisas que trabalhar com inteligência artificial no dia a dia do time me ensinou."
         },
         "l2": {
           "emo": "[descontraído]",
-          "tts": "Um: a í-á escreve rápido. Mas quem responde pelo código continua sendo a gente. Revisão de código não é opcional.",
-          "caption": "1. A IA escreve rápido, mas quem responde pelo código é a gente. Code review não é opcional."
+          "tts": "Um: a inteligência artificial escreve rápido. Mas quem responde pelo código continua sendo a gente. Revisão de código não é opcional.",
+          "caption": "1. A inteligência artificial escreve rápido, mas quem responde pelo código é a gente. Code review não é opcional."
         },
         "l3": {
           "emo": "[firme, com ênfase]",
-          "tts": "Dois: teste virou o freio. Quanto mais rápido a í-á gera código, mais importante é ter teste pra segurar.",
-          "caption": "2. Teste virou o freio: quanto mais rápido a IA gera, mais teste pra segurar."
+          "tts": "Dois: teste virou o freio. Quanto mais rápido o código é gerado, mais importante é ter teste pra segurar.",
+          "caption": "2. Teste virou o freio: quanto mais rápido o código é gerado, mais teste pra segurar."
         },
         "l4": {
           "emo": "[surpreso, animado]",
-          "tts": "E três, o que mais me surpreendeu: a í-á não substitui o time. Ela tira o trabalho repetitivo da frente, pra gente pensar no produto.",
-          "caption": "3. A IA não substitui o time: tira o repetitivo da frente, pra gente pensar no produto."
+          "tts": "E três, o que mais me surpreendeu: a inteligência artificial não substitui o time. Ela tira o trabalho repetitivo da frente, pra gente pensar no produto.",
+          "caption": "3. A inteligência artificial não substitui o time: tira o repetitivo da frente, pra gente pensar no produto."
         },
         "l5": {
           "emo": "[caloroso, inspirado]",
-          "tts": "Que dois mil e vinte e sete seja de mais produto e menos tarefa repetida. E pra você: o que a í-á mudou no seu trabalho?",
-          "caption": "Que 2027 seja de mais produto e menos tarefa repetida. O que a IA mudou no seu trabalho?"
+          "tts": "Que dois mil e vinte e sete seja de mais produto e menos tarefa repetida. E pra você: o que a inteligência artificial mudou no seu trabalho?",
+          "caption": "Que 2027 seja de mais produto e menos tarefa repetida. O que a inteligência artificial mudou no seu trabalho?"
         }
       },
       "scenes": [

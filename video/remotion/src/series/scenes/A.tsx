@@ -222,19 +222,19 @@ export const Cta: React.FC<SP> = ({ s, th }) => {
         </div>
       ) : null}
       <Card th={th} style={{ position: "absolute", left: 72, right: 72, top: checks.length ? 830 : 700, padding: "28px 34px", display: "flex", alignItems: "center", gap: 26, opacity: tween(f, s.beats.card, s.beats.card + 5, 0, 1), transform: `translateY(${(1 - card) * 40}px)` }}>
-        <div style={{ width: 92, height: 92, borderRadius: 99, background: th.accent, color: "#fff", display: "grid", placeItems: "center", fontFamily: PF.sans, fontWeight: 800, fontSize: 38 }}>FH</div>
-        <div>
-          <div style={{ fontFamily: PF.sans, fontWeight: 800, fontSize: 40, letterSpacing: "-0.03em", color: th.ink }}>Felipe Holanda</div>
-          <div style={{ fontFamily: PF.sans, fontWeight: 500, fontSize: 28, color: th.muted }}>Full Stack Developer</div>
-        </div>
-        <div style={{ marginLeft: "auto", display: "flex", gap: 12 }}>
-          {["💬 Comente", "🔖 Salve"].map((t) => (
-            <span key={t} style={{ padding: "12px 20px", borderRadius: 999, background: th.accentSoft, color: th.accent, fontFamily: PF.sans, fontWeight: 700, fontSize: 26 }}>{t}</span>
-          ))}
+        <div style={{ flex: "none", width: 96, height: 96, borderRadius: 99, background: th.accent, color: "#fff", display: "grid", placeItems: "center", fontFamily: PF.sans, fontWeight: 800, fontSize: 38 }}>KP</div>
+        <div style={{ flex: 1 }}>
+          <div style={{ fontFamily: PF.sans, fontWeight: 800, fontSize: 42, letterSpacing: "-0.03em", color: th.ink }}>Kaique Pires</div>
+          <div style={{ marginTop: 4, fontFamily: PF.sans, fontWeight: 500, fontSize: 27, lineHeight: 1.25, color: th.muted }}>Desenvolvedor e orquestrador de inteligência artificial</div>
+          <div style={{ marginTop: 14, display: "flex", gap: 12 }}>
+            {["💬 Comente", "🔖 Salve"].map((t) => (
+              <span key={t} style={{ padding: "10px 18px", borderRadius: 999, background: th.accentSoft, color: th.accent, fontFamily: PF.sans, fontWeight: 700, fontSize: 24 }}>{t}</span>
+            ))}
+          </div>
         </div>
       </Card>
       {s.props.reply && f >= s.beats.comment ? (
-        <div style={{ position: "absolute", right: 90, top: checks.length ? 990 : 860, padding: "16px 24px", borderRadius: "24px 24px 6px 24px", background: th.ink, color: th.bg, fontFamily: PF.sans, fontWeight: 600, fontSize: 30, transform: `scale(${cm}) rotate(${(1 - cm) * 6}deg)`, transformOrigin: "100% 100%" }}>
+        <div style={{ position: "absolute", right: 90, top: checks.length ? 1040 : 900, padding: "16px 24px", borderRadius: "24px 24px 6px 24px", background: th.ink, color: th.bg, fontFamily: PF.sans, fontWeight: 600, fontSize: 30, transform: `scale(${cm}) rotate(${(1 - cm) * 6}deg)`, transformOrigin: "100% 100%" }}>
           {s.props.reply}
         </div>
       ) : null}

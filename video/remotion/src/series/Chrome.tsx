@@ -40,7 +40,7 @@ export const Frame: React.FC<{ th: Theme; ep: number; total: number }> = ({ th, 
         <span>
           IA sem hype <span style={{ color: th.accent }}>·</span> EP {String(ep).padStart(2, "0")}
         </span>
-        <span style={{ letterSpacing: "0.02em", textTransform: "none", fontWeight: 600 }}>Felipe Holanda</span>
+        <span style={{ letterSpacing: "0.02em", textTransform: "none", fontWeight: 600 }}>Kaique Pires</span>
       </div>
       <div style={{ position: "absolute", left: 72, right: 72, top: 86, height: 4, borderRadius: 4, background: th.line }}>
         <div style={{ width: `${p * 100}%`, height: "100%", borderRadius: 4, background: th.accent }} />
